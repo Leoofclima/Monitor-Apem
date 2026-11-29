@@ -20489,3 +20489,107 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[29/11/2026 14:41:55] NOVA MANOBRA:
+Navio: VALENTINE
+Manobra: Atracação
+Data/Hora: 29/11/26 16:47
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: ISS**
+--------------------------------------------------
+[29/11/2026 14:41:55] NOVA MANOBRA:
+Navio: GLOBAL PIONEER
+Manobra: Desatracação
+Data/Hora: 29/11/26 16:47
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LBH BRASIL**
+--------------------------------------------------
+[29/11/2026 14:41:55] NOVA MANOBRA:
+Navio: PRESANELLA
+Manobra: Atracação
+Data/Hora: 29/11/26 16:47
+De: PONTO ALPHA
+Para/Berço: PIER 3 SUL
+Agência: ISS**
+--------------------------------------------------
+[29/11/2026 14:41:55] NOVA MANOBRA:
+Navio: AMAZON PIONEER
+Manobra: Desatracação
+Data/Hora: 29/11/26 21:19
+De: ALUMAR 2
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
+[29/11/2026 14:41:55] NOVA MANOBRA:
+Navio: FORTE DE SAO FELIPE
+Manobra: Atracação
+Data/Hora: 29/11/26 21:49
+De: PONTO ALPHA
+Para/Berço: ALUMAR 2
+Agência: ORION RODOS**
+--------------------------------------------------
+[29/11/2026 14:41:55] NOVA MANOBRA:
+Navio: ELKA DELPHI
+Manobra: Atracação
+Data/Hora: 29/11/26 22:34
+De: PONTO ALPHA
+Para/Berço: 108
+Agência: NORTH STAR**
+--------------------------------------------------
+[29/11/2026 14:41:55] NOVA MANOBRA:
+Navio: HORIZON ARMONIA
+Manobra: Atracação
+Data/Hora: 30/11/26 11:19
+De: BOIA 19-24
+Para/Berço: 108 EXT
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[29/11/2026 14:41:55] MANOBRA CONCLUÍDA (navio atracou):
+Navio: AYTEN CEBI
+Manobra: Atracação
+Data/Hora: 29/11/26 06:00 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 100
+Agência: ALPHAMAR**
+--------------------------------------------------
+[29/11/2026 14:41:55] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: GLORY NAVIGATOR
+Manobra: Desatracação
+Data/Hora: 29/11/26 04:59
+De: 103/NORTE
+Para/Berço: ILHA DO MEDO
+Agência: CARGONAVE**
+--------------------------------------------------
+[29/11/2026 14:41:55] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: YUAN HAI SI LU
+Manobra: Desatracação
+Data/Hora: 29/11/26 08:51
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[29/11/2026 14:41:55] MANOBRA CONCLUÍDA (navio atracou):
+Navio: MINERAL TANZANIA
+Manobra: Atracação
+Data/Hora: 29/11/26 11:25 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[29/11/2026 14:41:55] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: ORE SHANTOU
+Manobra: Desatracação
+Data/Hora: 29/11/26 08:51
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[29/11/2026 14:41:55] MANOBRA CONCLUÍDA (navio atracou):
+Navio: SARONIC WIND
+Manobra: Atracação
+Data/Hora: 29/11/26 12:30 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: 106
+Agência: WILSON SONS **
+--------------------------------------------------
