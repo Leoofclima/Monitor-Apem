@@ -20437,3 +20437,55 @@ De: PONTO ALPHA
 Para/Berço: 99
 Agência: NORTH STAR**
 --------------------------------------------------
+[29/11/2026 06:03:41] NOVA MANOBRA:
+Navio: YUAN HAI SI LU
+Manobra: Desatracação
+Data/Hora: 29/11/26 08:51
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[29/11/2026 06:03:41] NOVA MANOBRA:
+Navio: MINERAL TANZANIA
+Manobra: Atracação
+Data/Hora: 29/11/26 08:51
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[29/11/2026 06:03:41] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: ORE SHANTOU
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 29/11/26 03:59
+Agora: 29/11/26 08:51
+Agência: ISS**
+--------------------------------------------------
+[29/11/2026 06:03:41] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: SEA ESPIRITO SANTO
+Manobra: Desatracação
+Data/Hora: 28/11/26 20:08
+De: PIER 1
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[29/11/2026 06:03:41] MANOBRA CONCLUÍDA (navio atracou):
+Navio: ORE SHANDONG
+Manobra: Atracação
+Data/Hora: 28/11/26 23:00 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[29/11/2026 06:03:41] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — SAO EBBA permanece no fundeio
+
+Navio: SAO EBBA
+Manobra: Atracação (cancelada)
+Previsão anterior: 29/11/26 04:29
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
