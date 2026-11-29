@@ -20381,3 +20381,59 @@ De: 99
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[28/11/2026 22:27:29] NOVA MANOBRA:
+Navio: ORE SHANTOU
+Manobra: Desatracação
+Data/Hora: 29/11/26 03:59
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[28/11/2026 22:27:29] NOVA MANOBRA:
+Navio: AYTEN CEBI
+Manobra: Atracação
+Data/Hora: 29/11/26 03:59
+De: BOIA 19-24
+Para/Berço: 100
+Agência: ALPHAMAR**
+--------------------------------------------------
+[28/11/2026 22:27:29] NOVA MANOBRA:
+Navio: SAO EBBA
+Manobra: Atracação
+Data/Hora: 29/11/26 04:29
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[28/11/2026 22:27:29] NOVA MANOBRA:
+Navio: GLORY NAVIGATOR
+Manobra: Desatracação
+Data/Hora: 29/11/26 04:59
+De: 103/NORTE
+Para/Berço: ILHA DO MEDO
+Agência: CARGONAVE**
+--------------------------------------------------
+[28/11/2026 22:27:29] NOVA MANOBRA:
+Navio: SARONIC WIND
+Manobra: Atracação
+Data/Hora: 29/11/26 10:21
+De: PONTO ALPHA
+Para/Berço: 106
+Agência: WILSON SONS **
+--------------------------------------------------
+[28/11/2026 22:27:29] MANOBRA CONCLUÍDA (navio atracou):
+Navio: GEORGE ISLAND
+Manobra: Atracação
+Data/Hora: 28/11/26 18:30 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 NORTE
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[28/11/2026 22:27:29] MANOBRA CONCLUÍDA (navio atracou):
+Navio: AVRA
+Manobra: Atracação
+Data/Hora: 28/11/26 18:30 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: 99
+Agência: NORTH STAR**
+--------------------------------------------------
