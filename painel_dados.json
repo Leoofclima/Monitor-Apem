@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "29/11/2026 20:20:47",
+  "atualizado_em": "30/11/2026 01:22:05",
   "base": {
     "lat": -2.66098123540369,
     "lon": -44.356990008636686,
@@ -16,9 +16,9 @@
       "lon": -44.081833,
       "data_fundeio": "14/11/26",
       "hora_fundeio": "18:49",
-      "tempo_fundeado_horas": 361.5,
+      "tempo_fundeado_horas": 366.6,
       "previsao_atracacao": "29/11/2026 22:34",
-      "tempo_restante_horas": 2.2
+      "tempo_restante_horas": -2.8
     },
     {
       "area": "AREA 3",
@@ -30,7 +30,7 @@
       "lon": -44.1825,
       "data_fundeio": "05/11/26",
       "hora_fundeio": "01:58",
-      "tempo_fundeado_horas": 594.4,
+      "tempo_fundeado_horas": 599.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -44,7 +44,7 @@
       "lon": -44.158167,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "17:57",
-      "tempo_fundeado_horas": 218.4,
+      "tempo_fundeado_horas": 223.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -58,7 +58,7 @@
       "lon": -44.151333,
       "data_fundeio": "28/11/26",
       "hora_fundeio": "10:32",
-      "tempo_fundeado_horas": 33.8,
+      "tempo_fundeado_horas": 38.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -72,23 +72,9 @@
       "lon": -44.194667,
       "data_fundeio": "28/11/26",
       "hora_fundeio": "15:38",
-      "tempo_fundeado_horas": 28.7,
+      "tempo_fundeado_horas": 33.7,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
-    },
-    {
-      "area": "AREA 3",
-      "nome": "FORTE DE SAO FELIPE",
-      "bandeira": "Brazil",
-      "imo": "9482263",
-      "agencia": "ORION RODOS**",
-      "lat": -2.148,
-      "lon": -44.124333,
-      "data_fundeio": "29/11/26",
-      "hora_fundeio": "14:39",
-      "tempo_fundeado_horas": 5.7,
-      "previsao_atracacao": "29/11/2026 21:49",
-      "tempo_restante_horas": 1.5
     },
     {
       "area": "AREA 4",
@@ -100,7 +86,7 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 685.3,
+      "tempo_fundeado_horas": 690.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -114,7 +100,7 @@
       "lon": -44.290333,
       "data_fundeio": "19/11/26",
       "hora_fundeio": "06:00",
-      "tempo_fundeado_horas": 254.3,
+      "tempo_fundeado_horas": 259.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -128,7 +114,7 @@
       "lon": -44.236,
       "data_fundeio": "19/11/26",
       "hora_fundeio": "07:26",
-      "tempo_fundeado_horas": 252.9,
+      "tempo_fundeado_horas": 257.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -142,7 +128,7 @@
       "lon": -44.323667,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "04:00",
-      "tempo_fundeado_horas": 232.3,
+      "tempo_fundeado_horas": 237.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -156,9 +142,9 @@
       "lon": -44.3065,
       "data_fundeio": "21/11/26",
       "hora_fundeio": "22:16",
-      "tempo_fundeado_horas": 190.1,
-      "previsao_atracacao": null,
-      "tempo_restante_horas": null
+      "tempo_fundeado_horas": 195.1,
+      "previsao_atracacao": "30/11/2026 05:51",
+      "tempo_restante_horas": 4.5
     },
     {
       "area": "AREA 4",
@@ -170,7 +156,7 @@
       "lon": -44.2825,
       "data_fundeio": "22/11/26",
       "hora_fundeio": "15:00",
-      "tempo_fundeado_horas": 173.3,
+      "tempo_fundeado_horas": 178.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -184,7 +170,7 @@
       "lon": -44.206167,
       "data_fundeio": "24/11/26",
       "hora_fundeio": "14:30",
-      "tempo_fundeado_horas": 125.8,
+      "tempo_fundeado_horas": 130.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -198,7 +184,7 @@
       "lon": -44.267667,
       "data_fundeio": "26/11/26",
       "hora_fundeio": "04:05",
-      "tempo_fundeado_horas": 88.3,
+      "tempo_fundeado_horas": 93.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -212,7 +198,7 @@
       "lon": -44.311333,
       "data_fundeio": "27/11/26",
       "hora_fundeio": "23:00",
-      "tempo_fundeado_horas": 45.3,
+      "tempo_fundeado_horas": 50.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -226,23 +212,9 @@
       "lon": -44.242,
       "data_fundeio": "27/11/26",
       "hora_fundeio": "23:30",
-      "tempo_fundeado_horas": 44.8,
+      "tempo_fundeado_horas": 49.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
-    },
-    {
-      "area": "AREA 4",
-      "nome": "VALENTINE",
-      "bandeira": "CYPRUS",
-      "imo": "9585596",
-      "agencia": "ISS**",
-      "lat": -2.388833,
-      "lon": -44.252833,
-      "data_fundeio": "28/11/26",
-      "hora_fundeio": "00:16",
-      "tempo_fundeado_horas": 44.1,
-      "previsao_atracacao": "29/11/2026 16:47",
-      "tempo_restante_horas": -3.6
     },
     {
       "area": "AREA 4",
@@ -254,7 +226,7 @@
       "lon": -44.265,
       "data_fundeio": "28/11/26",
       "hora_fundeio": "12:54",
-      "tempo_fundeado_horas": 31.4,
+      "tempo_fundeado_horas": 36.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -268,7 +240,7 @@
       "lon": -44.283833,
       "data_fundeio": "28/11/26",
       "hora_fundeio": "18:01",
-      "tempo_fundeado_horas": 26.3,
+      "tempo_fundeado_horas": 31.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -282,9 +254,9 @@
       "lon": -44.274167,
       "data_fundeio": "29/11/26",
       "hora_fundeio": "06:55",
-      "tempo_fundeado_horas": 13.4,
-      "previsao_atracacao": null,
-      "tempo_restante_horas": null
+      "tempo_fundeado_horas": 18.5,
+      "previsao_atracacao": "30/11/2026 05:51",
+      "tempo_restante_horas": 4.5
     },
     {
       "area": "AREA 4",
@@ -296,7 +268,7 @@
       "lon": -44.271833,
       "data_fundeio": "29/11/26",
       "hora_fundeio": "15:35",
-      "tempo_fundeado_horas": 4.8,
+      "tempo_fundeado_horas": 9.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -310,7 +282,7 @@
       "lon": -44.252,
       "data_fundeio": "29/11/26",
       "hora_fundeio": "18:04",
-      "tempo_fundeado_horas": 2.3,
+      "tempo_fundeado_horas": 7.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -324,7 +296,21 @@
       "lon": -44.262167,
       "data_fundeio": "29/11/26",
       "hora_fundeio": "18:54",
-      "tempo_fundeado_horas": 1.4,
+      "tempo_fundeado_horas": 6.5,
+      "previsao_atracacao": null,
+      "tempo_restante_horas": null
+    },
+    {
+      "area": "AREA 4",
+      "nome": "HORIZON THEONI",
+      "bandeira": "MALTA",
+      "imo": "9407407",
+      "agencia": "WILHELMSEN PORT**",
+      "lat": -2.411167,
+      "lon": -44.265333,
+      "data_fundeio": "29/11/26",
+      "hora_fundeio": "23:00",
+      "tempo_fundeado_horas": 2.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -338,7 +324,7 @@
       "lon": -44.345167,
       "data_fundeio": "31/10/26",
       "hora_fundeio": "10:05",
-      "tempo_fundeado_horas": 706.3,
+      "tempo_fundeado_horas": 711.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -352,9 +338,9 @@
       "lon": -44.358333,
       "data_fundeio": "28/11/26",
       "hora_fundeio": "05:30",
-      "tempo_fundeado_horas": 38.8,
+      "tempo_fundeado_horas": 43.9,
       "previsao_atracacao": "30/11/2026 11:19",
-      "tempo_restante_horas": 15.0
+      "tempo_restante_horas": 9.9
     },
     {
       "area": "AREA 5",
@@ -366,9 +352,9 @@
       "lon": -44.353833,
       "data_fundeio": "29/11/26",
       "hora_fundeio": "06:32",
-      "tempo_fundeado_horas": 13.8,
+      "tempo_fundeado_horas": 18.8,
       "previsao_atracacao": "30/11/2026 05:51",
-      "tempo_restante_horas": 9.5
+      "tempo_restante_horas": 4.5
     },
     {
       "area": "AREA 5",
@@ -380,41 +366,43 @@
       "lon": -44.3465,
       "data_fundeio": "29/11/26",
       "hora_fundeio": "19:31",
-      "tempo_fundeado_horas": 0.8,
-      "previsao_atracacao": null,
-      "tempo_restante_horas": null
-    },
-    {
-      "area": "ILHA DO MEDO",
-      "nome": "GLOBAL PIONEER",
-      "bandeira": "COREIA DO SUL",
-      "imo": "9713052",
-      "agencia": "LBH BRASIL**",
-      "lat": null,
-      "lon": null,
-      "data_fundeio": "29/11/26",
-      "hora_fundeio": "17:30",
-      "tempo_fundeado_horas": 2.8,
+      "tempo_fundeado_horas": 5.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     }
   ],
   "rota_sugerida": [
     {
-      "area": "AREA 5",
-      "nome": "HORIZON ARMONIA",
-      "bandeira": "LIBERIA",
-      "imo": "9407354",
-      "agencia": "WILHELMSEN PORT**",
-      "lat": -2.414167,
-      "lon": -44.358333,
-      "data_fundeio": "28/11/26",
-      "hora_fundeio": "05:30",
-      "tempo_fundeado_horas": 38.8,
-      "previsao_atracacao": "30/11/2026 11:19",
-      "tempo_restante_horas": 15.0,
+      "area": "AREA 4",
+      "nome": "KOCIEWIE",
+      "bandeira": "BAHAMAS",
+      "imo": "9423798",
+      "agencia": "ORION RODOS**",
+      "lat": -2.443167,
+      "lon": -44.3065,
+      "data_fundeio": "21/11/26",
+      "hora_fundeio": "22:16",
+      "tempo_fundeado_horas": 195.1,
+      "previsao_atracacao": "30/11/2026 05:51",
+      "tempo_restante_horas": 4.5,
       "ordem": 1,
-      "distancia_trecho_km": 28.5
+      "distancia_trecho_km": 26.6
+    },
+    {
+      "area": "AREA 4",
+      "nome": "AMIS NATURE",
+      "bandeira": "LIBERIA",
+      "imo": "9787974",
+      "agencia": "ZYON",
+      "lat": -2.434333,
+      "lon": -44.274167,
+      "data_fundeio": "29/11/26",
+      "hora_fundeio": "06:55",
+      "tempo_fundeado_horas": 18.5,
+      "previsao_atracacao": "30/11/2026 05:51",
+      "tempo_restante_horas": 4.5,
+      "ordem": 2,
+      "distancia_trecho_km": 3.7
     },
     {
       "area": "AREA 5",
@@ -426,10 +414,26 @@
       "lon": -44.353833,
       "data_fundeio": "29/11/26",
       "hora_fundeio": "06:32",
-      "tempo_fundeado_horas": 13.8,
+      "tempo_fundeado_horas": 18.8,
       "previsao_atracacao": "30/11/2026 05:51",
-      "tempo_restante_horas": 9.5,
-      "ordem": 2,
+      "tempo_restante_horas": 4.5,
+      "ordem": 3,
+      "distancia_trecho_km": 9.7
+    },
+    {
+      "area": "AREA 5",
+      "nome": "HORIZON ARMONIA",
+      "bandeira": "LIBERIA",
+      "imo": "9407354",
+      "agencia": "WILHELMSEN PORT**",
+      "lat": -2.414167,
+      "lon": -44.358333,
+      "data_fundeio": "28/11/26",
+      "hora_fundeio": "05:30",
+      "tempo_fundeado_horas": 43.9,
+      "previsao_atracacao": "30/11/2026 11:19",
+      "tempo_restante_horas": 9.9,
+      "ordem": 4,
       "distancia_trecho_km": 1.9
     },
     {
@@ -442,11 +446,11 @@
       "lon": -44.345167,
       "data_fundeio": "31/10/26",
       "hora_fundeio": "10:05",
-      "tempo_fundeado_horas": 706.3,
+      "tempo_fundeado_horas": 711.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 3,
-      "distancia_trecho_km": 2.3
+      "ordem": 5,
+      "distancia_trecho_km": 4.2
     },
     {
       "area": "AREA 5",
@@ -458,10 +462,10 @@
       "lon": -44.3465,
       "data_fundeio": "29/11/26",
       "hora_fundeio": "19:31",
-      "tempo_fundeado_horas": 0.8,
+      "tempo_fundeado_horas": 5.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 4,
+      "ordem": 6,
       "distancia_trecho_km": 1.0
     },
     {
@@ -474,27 +478,11 @@
       "lon": -44.311333,
       "data_fundeio": "27/11/26",
       "hora_fundeio": "23:00",
-      "tempo_fundeado_horas": 45.3,
+      "tempo_fundeado_horas": 50.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 5,
+      "ordem": 7,
       "distancia_trecho_km": 7.8
-    },
-    {
-      "area": "AREA 4",
-      "nome": "KOCIEWIE",
-      "bandeira": "BAHAMAS",
-      "imo": "9423798",
-      "agencia": "ORION RODOS**",
-      "lat": -2.443167,
-      "lon": -44.3065,
-      "data_fundeio": "21/11/26",
-      "hora_fundeio": "22:16",
-      "tempo_fundeado_horas": 190.1,
-      "previsao_atracacao": null,
-      "tempo_restante_horas": null,
-      "ordem": 6,
-      "distancia_trecho_km": 1.5
     },
     {
       "area": "AREA 4",
@@ -506,11 +494,11 @@
       "lon": -44.323667,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "04:00",
-      "tempo_fundeado_horas": 232.3,
+      "tempo_fundeado_horas": 237.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 7,
-      "distancia_trecho_km": 1.9
+      "ordem": 8,
+      "distancia_trecho_km": 2.0
     },
     {
       "area": "AREA 4",
@@ -522,10 +510,10 @@
       "lon": -44.290333,
       "data_fundeio": "19/11/26",
       "hora_fundeio": "06:00",
-      "tempo_fundeado_horas": 254.3,
+      "tempo_fundeado_horas": 259.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 8,
+      "ordem": 9,
       "distancia_trecho_km": 4.2
     },
     {
@@ -538,43 +526,11 @@
       "lon": -44.283833,
       "data_fundeio": "28/11/26",
       "hora_fundeio": "18:01",
-      "tempo_fundeado_horas": 26.3,
-      "previsao_atracacao": null,
-      "tempo_restante_horas": null,
-      "ordem": 9,
-      "distancia_trecho_km": 1.1
-    },
-    {
-      "area": "AREA 4",
-      "nome": "AMIS NATURE",
-      "bandeira": "LIBERIA",
-      "imo": "9787974",
-      "agencia": "ZYON",
-      "lat": -2.434333,
-      "lon": -44.274167,
-      "data_fundeio": "29/11/26",
-      "hora_fundeio": "06:55",
-      "tempo_fundeado_horas": 13.4,
+      "tempo_fundeado_horas": 31.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 10,
       "distancia_trecho_km": 1.1
-    },
-    {
-      "area": "AREA 4",
-      "nome": "IOANNIS ZAFIRAKIS",
-      "bandeira": "BAHAMAS",
-      "imo": "9890587",
-      "agencia": "WILHELMSEN PORT**",
-      "lat": -2.426333,
-      "lon": -44.262167,
-      "data_fundeio": "29/11/26",
-      "hora_fundeio": "18:54",
-      "tempo_fundeado_horas": 1.4,
-      "previsao_atracacao": null,
-      "tempo_restante_horas": null,
-      "ordem": 11,
-      "distancia_trecho_km": 1.6
     },
     {
       "area": "AREA 4",
@@ -586,11 +542,27 @@
       "lon": -44.2825,
       "data_fundeio": "22/11/26",
       "hora_fundeio": "15:00",
-      "tempo_fundeado_horas": 173.3,
+      "tempo_fundeado_horas": 178.4,
+      "previsao_atracacao": null,
+      "tempo_restante_horas": null,
+      "ordem": 11,
+      "distancia_trecho_km": 1.8
+    },
+    {
+      "area": "AREA 4",
+      "nome": "HORIZON THEONI",
+      "bandeira": "MALTA",
+      "imo": "9407407",
+      "agencia": "WILHELMSEN PORT**",
+      "lat": -2.411167,
+      "lon": -44.265333,
+      "data_fundeio": "29/11/26",
+      "hora_fundeio": "23:00",
+      "tempo_fundeado_horas": 2.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 12,
-      "distancia_trecho_km": 2.5
+      "distancia_trecho_km": 2.0
     },
     {
       "area": "AREA 4",
@@ -602,11 +574,11 @@
       "lon": -44.267667,
       "data_fundeio": "26/11/26",
       "hora_fundeio": "04:05",
-      "tempo_fundeado_horas": 88.3,
+      "tempo_fundeado_horas": 93.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 13,
-      "distancia_trecho_km": 2.3
+      "distancia_trecho_km": 0.9
     },
     {
       "area": "AREA 4",
@@ -618,7 +590,7 @@
       "lon": -44.271833,
       "data_fundeio": "29/11/26",
       "hora_fundeio": "15:35",
-      "tempo_fundeado_horas": 4.8,
+      "tempo_fundeado_horas": 9.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 14,
@@ -634,7 +606,7 @@
       "lon": -44.265,
       "data_fundeio": "28/11/26",
       "hora_fundeio": "12:54",
-      "tempo_fundeado_horas": 31.4,
+      "tempo_fundeado_horas": 36.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 15,
@@ -650,7 +622,7 @@
       "lon": -44.252,
       "data_fundeio": "29/11/26",
       "hora_fundeio": "18:04",
-      "tempo_fundeado_horas": 2.3,
+      "tempo_fundeado_horas": 7.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 16,
@@ -666,7 +638,7 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 685.3,
+      "tempo_fundeado_horas": 690.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 17,
@@ -682,11 +654,27 @@
       "lon": -44.242,
       "data_fundeio": "27/11/26",
       "hora_fundeio": "23:30",
-      "tempo_fundeado_horas": 44.8,
+      "tempo_fundeado_horas": 49.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 18,
       "distancia_trecho_km": 1.0
+    },
+    {
+      "area": "AREA 4",
+      "nome": "IOANNIS ZAFIRAKIS",
+      "bandeira": "BAHAMAS",
+      "imo": "9890587",
+      "agencia": "WILHELMSEN PORT**",
+      "lat": -2.426333,
+      "lon": -44.262167,
+      "data_fundeio": "29/11/26",
+      "hora_fundeio": "18:54",
+      "tempo_fundeado_horas": 6.5,
+      "previsao_atracacao": null,
+      "tempo_restante_horas": null,
+      "ordem": 19,
+      "distancia_trecho_km": 3.2
     },
     {
       "area": "AREA 4",
@@ -698,11 +686,11 @@
       "lon": -44.236,
       "data_fundeio": "19/11/26",
       "hora_fundeio": "07:26",
-      "tempo_fundeado_horas": 252.9,
+      "tempo_fundeado_horas": 257.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 19,
-      "distancia_trecho_km": 4.1
+      "ordem": 20,
+      "distancia_trecho_km": 6.9
     },
     {
       "area": "AREA 4",
@@ -714,10 +702,10 @@
       "lon": -44.206167,
       "data_fundeio": "24/11/26",
       "hora_fundeio": "14:30",
-      "tempo_fundeado_horas": 125.8,
+      "tempo_fundeado_horas": 130.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 20,
+      "ordem": 21,
       "distancia_trecho_km": 4.0
     },
     {
@@ -730,10 +718,10 @@
       "lon": -44.194667,
       "data_fundeio": "28/11/26",
       "hora_fundeio": "15:38",
-      "tempo_fundeado_horas": 28.7,
+      "tempo_fundeado_horas": 33.7,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 21,
+      "ordem": 22,
       "distancia_trecho_km": 15.2
     },
     {
@@ -746,10 +734,10 @@
       "lon": -44.1825,
       "data_fundeio": "05/11/26",
       "hora_fundeio": "01:58",
-      "tempo_fundeado_horas": 594.4,
+      "tempo_fundeado_horas": 599.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 22,
+      "ordem": 23,
       "distancia_trecho_km": 1.9
     },
     {
@@ -762,10 +750,10 @@
       "lon": -44.158167,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "17:57",
-      "tempo_fundeado_horas": 218.4,
+      "tempo_fundeado_horas": 223.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 23,
+      "ordem": 24,
       "distancia_trecho_km": 4.8
     },
     {
@@ -778,42 +766,14 @@
       "lon": -44.151333,
       "data_fundeio": "28/11/26",
       "hora_fundeio": "10:32",
-      "tempo_fundeado_horas": 33.8,
+      "tempo_fundeado_horas": 38.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 24,
+      "ordem": 25,
       "distancia_trecho_km": 1.7
     }
   ],
   "navios_atracando_em_breve": [
-    {
-      "area": "AREA 4",
-      "nome": "VALENTINE",
-      "bandeira": "CYPRUS",
-      "imo": "9585596",
-      "agencia": "ISS**",
-      "lat": -2.388833,
-      "lon": -44.252833,
-      "data_fundeio": "28/11/26",
-      "hora_fundeio": "00:16",
-      "tempo_fundeado_horas": 44.1,
-      "previsao_atracacao": "29/11/2026 16:47",
-      "tempo_restante_horas": -3.6
-    },
-    {
-      "area": "AREA 3",
-      "nome": "FORTE DE SAO FELIPE",
-      "bandeira": "Brazil",
-      "imo": "9482263",
-      "agencia": "ORION RODOS**",
-      "lat": -2.148,
-      "lon": -44.124333,
-      "data_fundeio": "29/11/26",
-      "hora_fundeio": "14:39",
-      "tempo_fundeado_horas": 5.7,
-      "previsao_atracacao": "29/11/2026 21:49",
-      "tempo_restante_horas": 1.5
-    },
     {
       "area": "AREA 2",
       "nome": "ELKA DELPHI",
@@ -824,9 +784,9 @@
       "lon": -44.081833,
       "data_fundeio": "14/11/26",
       "hora_fundeio": "18:49",
-      "tempo_fundeado_horas": 361.5,
+      "tempo_fundeado_horas": 366.6,
       "previsao_atracacao": "29/11/2026 22:34",
-      "tempo_restante_horas": 2.2
+      "tempo_restante_horas": -2.8
     }
   ],
   "navios_atracados": [
@@ -839,7 +799,7 @@
       "agencia": "OCEANMAR**",
       "data_atracacao": "21/11/26",
       "hora_atracacao": "07:25",
-      "tempo_atracado_horas": 204.9,
+      "tempo_atracado_horas": 210.0,
       "previsao_desatracacao": null
     },
     {
@@ -851,20 +811,20 @@
       "agencia": "SHIPPING PROTECTION **",
       "data_atracacao": "15/11/26",
       "hora_atracacao": "17:52",
-      "tempo_atracado_horas": 338.5,
+      "tempo_atracado_horas": 343.5,
       "previsao_desatracacao": null
     },
     {
       "terminal": "ALUMAR",
-      "berco": "ALUMAR 2",
-      "nome": "AMAZON PIONEER",
-      "bandeira": "BRASIL",
-      "imo": "9991094",
+      "berco": "PONTO ALPHA",
+      "nome": "FORTE DE SAO FELIPE",
+      "bandeira": "Brazil",
+      "imo": "9482263",
       "agencia": "ORION RODOS**",
-      "data_atracacao": "27/11/26",
-      "hora_atracacao": "10:25",
-      "tempo_atracado_horas": 57.9,
-      "previsao_desatracacao": "29/11/2026 21:19"
+      "data_atracacao": "30/11/26",
+      "hora_atracacao": "00:15",
+      "tempo_atracado_horas": 1.1,
+      "previsao_desatracacao": null
     },
     {
       "terminal": "ITAQUI",
@@ -875,7 +835,7 @@
       "agencia": "ALPHAMAR**",
       "data_atracacao": "29/11/26",
       "hora_atracacao": "06:00",
-      "tempo_atracado_horas": 14.3,
+      "tempo_atracado_horas": 19.4,
       "previsao_desatracacao": null
     },
     {
@@ -887,8 +847,8 @@
       "agencia": "WILHELMSEN PORT**",
       "data_atracacao": "28/11/26",
       "hora_atracacao": "09:10",
-      "tempo_atracado_horas": 35.2,
-      "previsao_desatracacao": null
+      "tempo_atracado_horas": 40.2,
+      "previsao_desatracacao": "30/11/2026 05:51"
     },
     {
       "terminal": "ITAQUI",
@@ -899,7 +859,7 @@
       "agencia": "WAYPOINT (SÃO LUIS)*",
       "data_atracacao": "27/11/26",
       "hora_atracacao": "05:10",
-      "tempo_atracado_horas": 63.2,
+      "tempo_atracado_horas": 68.2,
       "previsao_desatracacao": null
     },
     {
@@ -911,8 +871,8 @@
       "agencia": "GEM**",
       "data_atracacao": "27/11/26",
       "hora_atracacao": "08:30",
-      "tempo_atracado_horas": 59.8,
-      "previsao_desatracacao": null
+      "tempo_atracado_horas": 64.9,
+      "previsao_desatracacao": "30/11/2026 05:51"
     },
     {
       "terminal": "ITAQUI",
@@ -923,7 +883,7 @@
       "agencia": "WILSON SONS **",
       "data_atracacao": "29/11/26",
       "hora_atracacao": "12:30",
-      "tempo_atracado_horas": 7.8,
+      "tempo_atracado_horas": 12.9,
       "previsao_desatracacao": null
     },
     {
@@ -935,7 +895,7 @@
       "agencia": "NORTH STAR**",
       "data_atracacao": "28/11/26",
       "hora_atracacao": "18:30",
-      "tempo_atracado_horas": 25.8,
+      "tempo_atracado_horas": 30.9,
       "previsao_desatracacao": "30/11/2026 05:51"
     },
     {
@@ -947,7 +907,7 @@
       "agencia": "LMA SHIPPING **",
       "data_atracacao": "28/11/26",
       "hora_atracacao": "23:00",
-      "tempo_atracado_horas": 21.3,
+      "tempo_atracado_horas": 26.4,
       "previsao_desatracacao": null
     },
     {
@@ -959,7 +919,31 @@
       "agencia": "LMA SHIPPING **",
       "data_atracacao": "28/11/26",
       "hora_atracacao": "18:30",
-      "tempo_atracado_horas": 25.8,
+      "tempo_atracado_horas": 30.9,
+      "previsao_desatracacao": null
+    },
+    {
+      "terminal": "VALE",
+      "berco": "PIER 3 SUL",
+      "nome": "PRESANELLA",
+      "bandeira": "LIBERIA",
+      "imo": "9446611",
+      "agencia": "ISS**",
+      "data_atracacao": "29/11/26",
+      "hora_atracacao": "19:34",
+      "tempo_atracado_horas": 5.8,
+      "previsao_desatracacao": null
+    },
+    {
+      "terminal": "VALE",
+      "berco": "PIER 4 NORTE",
+      "nome": "VALENTINE",
+      "bandeira": "CYPRUS",
+      "imo": "9585596",
+      "agencia": "ISS**",
+      "data_atracacao": "29/11/26",
+      "hora_atracacao": "20:19",
+      "tempo_atracado_horas": 5.1,
       "previsao_desatracacao": null
     },
     {
@@ -971,19 +955,7 @@
       "agencia": "WILHELMSEN PORT**",
       "data_atracacao": "29/11/26",
       "hora_atracacao": "11:25",
-      "tempo_atracado_horas": 8.9,
-      "previsao_desatracacao": null
-    },
-    {
-      "terminal": "VALE",
-      "berco": "PONTO ALPHA",
-      "nome": "PRESANELLA",
-      "bandeira": "LIBERIA",
-      "imo": "9446611",
-      "agencia": "ISS**",
-      "data_atracacao": "29/11/26",
-      "hora_atracacao": "19:34",
-      "tempo_atracado_horas": 0.8,
+      "tempo_atracado_horas": 14.0,
       "previsao_desatracacao": null
     }
   ]

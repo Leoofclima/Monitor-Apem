@@ -20609,3 +20609,67 @@ De: 99
 Para/Berço: ILHA DO MEDO
 Agência: NORTH STAR**
 --------------------------------------------------
+[30/11/2026 01:22:04] NOVA MANOBRA:
+Navio: AMIS NATURE
+Manobra: Atracação
+Data/Hora: 30/11/26 05:51
+De: BOIA 19-24
+Para/Berço: 101/SUL
+Agência: ZYON
+--------------------------------------------------
+[30/11/2026 01:22:04] NOVA MANOBRA:
+Navio: MYKONOS SEAS
+Manobra: Desatracação
+Data/Hora: 30/11/26 05:51
+De: 101/SUL
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[30/11/2026 01:22:04] NOVA MANOBRA:
+Navio: KOCIEWIE
+Manobra: Atracação
+Data/Hora: 30/11/26 05:51
+De: BOIA 19-24
+Para/Berço: 105
+Agência: ORION RODOS**
+--------------------------------------------------
+[30/11/2026 01:22:04] NOVA MANOBRA:
+Navio: KWAI KWAI
+Manobra: Desatracação
+Data/Hora: 30/11/26 05:51
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: GEM**
+--------------------------------------------------
+[30/11/2026 01:22:04] MANOBRA CONCLUÍDA (navio atracou):
+Navio: VALENTINE
+Manobra: Atracação
+Data/Hora: 29/11/26 20:19 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: ISS**
+--------------------------------------------------
+[30/11/2026 01:22:04] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: GLOBAL PIONEER
+Manobra: Desatracação
+Data/Hora: 29/11/26 16:47
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LBH BRASIL**
+--------------------------------------------------
+[30/11/2026 01:22:04] MANOBRA CONCLUÍDA (navio atracou):
+Navio: PRESANELLA
+Manobra: Atracação
+Data/Hora: 29/11/26 19:34 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 SUL
+Agência: ISS**
+--------------------------------------------------
+[30/11/2026 01:22:04] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: AMAZON PIONEER
+Manobra: Desatracação
+Data/Hora: 29/11/26 21:19
+De: ALUMAR 2
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
