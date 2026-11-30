@@ -1,11 +1,12 @@
 {
-  "FORTE DE SAO FELIPE | 29/11/26 | 21:49 | EA | ALUMAR 2": "Navio: FORTE DE SAO FELIPE\nManobra: Atracação\nData/Hora: 29/11/26 21:49\nDe: PONTO ALPHA\nPara/Berço: ALUMAR 2\nAgência: ORION RODOS**",
-  "ELKA DELPHI | 29/11/26 | 22:34 | EA | 108": "Navio: ELKA DELPHI\nManobra: Atracação\nData/Hora: 29/11/26 22:34\nDe: PONTO ALPHA\nPara/Berço: 108\nAgência: NORTH STAR**",
-  "AMIS NATURE | 30/11/26 | 05:51 | EA | 101/SUL": "Navio: AMIS NATURE\nManobra: Atracação\nData/Hora: 30/11/26 05:51\nDe: BOIA 19-24\nPara/Berço: 101/SUL\nAgência: ZYON",
-  "MYKONOS SEAS | 30/11/26 | 05:51 | DS | ILHA DO MEDO": "Navio: MYKONOS SEAS\nManobra: Desatracação\nData/Hora: 30/11/26 05:51\nDe: 101/SUL\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
-  "AVRA | 30/11/26 | 05:51 | DS | ILHA DO MEDO": "Navio: AVRA\nManobra: Desatracação\nData/Hora: 30/11/26 05:51\nDe: 99\nPara/Berço: ILHA DO MEDO\nAgência: NORTH STAR**",
-  "KOCIEWIE | 30/11/26 | 05:51 | EA | 105": "Navio: KOCIEWIE\nManobra: Atracação\nData/Hora: 30/11/26 05:51\nDe: BOIA 19-24\nPara/Berço: 105\nAgência: ORION RODOS**",
-  "SOUNION | 30/11/26 | 05:51 | EA | 99": "Navio: SOUNION\nManobra: Atracação\nData/Hora: 30/11/26 05:51\nDe: BOIA 19-24\nPara/Berço: 99\nAgência: ORION RODOS**",
-  "KWAI KWAI | 30/11/26 | 05:51 | DS | ILHA DO MEDO": "Navio: KWAI KWAI\nManobra: Desatracação\nData/Hora: 30/11/26 05:51\nDe: 105\nPara/Berço: ILHA DO MEDO\nAgência: GEM**",
-  "HORIZON ARMONIA | 30/11/26 | 11:19 | EA | 108 EXT": "Navio: HORIZON ARMONIA\nManobra: Atracação\nData/Hora: 30/11/26 11:19\nDe: BOIA 19-24\nPara/Berço: 108 EXT\nAgência: WILHELMSEN PORT**"
+  "HORIZON ARMONIA | 30/11/26 | 11:19 | EA | 108 EXT": "Navio: HORIZON ARMONIA\nManobra: Atracação\nData/Hora: 30/11/26 11:19\nDe: BOIA 19-24\nPara/Berço: 108 EXT\nAgência: WILHELMSEN PORT**",
+  "VALENTINE | 30/11/26 | 17:16 | DS | ILHA DO MEDO": "Navio: VALENTINE\nManobra: Desatracação\nData/Hora: 30/11/26 17:16\nDe: PIER 4 NORTE\nPara/Berço: ILHA DO MEDO\nAgência: ISS**",
+  "ORE SHANDONG | 30/11/26 | 17:46 | DS | ILHA DO MEDO": "Navio: ORE SHANDONG\nManobra: Desatracação\nData/Hora: 30/11/26 17:46\nDe: PIER 1\nPara/Berço: ILHA DO MEDO\nAgência: LMA SHIPPING **",
+  "NAVIOS BUENA VENTURA | 30/11/26 | 17:46 | EA | PIER 4 NORTE": "Navio: NAVIOS BUENA VENTURA\nManobra: Atracação\nData/Hora: 30/11/26 17:46\nDe: PONTO ALPHA\nPara/Berço: PIER 4 NORTE\nAgência: ISS**",
+  "SAO EBBA | 30/11/26 | 17:46 | EA | PIER 1": "Navio: SAO EBBA\nManobra: Atracação\nData/Hora: 30/11/26 17:46\nDe: PONTO ALPHA\nPara/Berço: PIER 1\nAgência: LMA SHIPPING **",
+  "GOUVERNEUR | 30/11/26 | 22:04 | EA | PIER 3 NORTE": "Navio: GOUVERNEUR\nManobra: Atracação\nData/Hora: 30/11/26 22:04\nDe: PONTO ALPHA\nPara/Berço: PIER 3 NORTE\nAgência: WILHELMSEN PORT**",
+  "MINERAL TANZANIA | 30/11/26 | 22:04 | DS | ILHA DO MEDO": "Navio: MINERAL TANZANIA\nManobra: Desatracação\nData/Hora: 30/11/26 22:04\nDe: PIER 4 SUL\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
+  "BOKM SHANGHAI | 30/11/26 | 22:04 | EA | PIER 4 SUL": "Navio: BOKM SHANGHAI\nManobra: Atracação\nData/Hora: 30/11/26 22:04\nDe: PONTO ALPHA\nPara/Berço: PIER 4 SUL\nAgência: WILHELMSEN PORT**",
+  "GEORGE ISLAND | 30/11/26 | 22:04 | DS | ILHA DO MEDO": "Navio: GEORGE ISLAND\nManobra: Desatracação\nData/Hora: 30/11/26 22:04\nDe: PIER 3 NORTE\nPara/Berço: ILHA DO MEDO\nAgência: LMA SHIPPING **",
+  "BARBOSA LIMA SOBRINHO | 01/12/26 | 06:19 | EA | 104": "Navio: BARBOSA LIMA SOBRINHO\nManobra: Atracação\nData/Hora: 01/12/26 06:19\nDe: BOIA 19-24\nPara/Berço: 104\nAgência: WILHELMSEN PORT**"
 }
