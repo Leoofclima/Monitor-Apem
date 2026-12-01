@@ -323,37 +323,6 @@ def enriquecer_fundeados_com_previsao(navios_fundeados, atual_dados):
     return navios_fundeados
 
 
-def montar_atracados_para_painel(navios_atracados_detalhado, atual_dados):
-    """Prepara a lista de navios atracados (Itaqui, Vale, Alumar...) para a
-    aba "Atracados" do painel: quanto tempo cada um está atracado e, se
-    houver, a desatracação prevista nas Manobras Previstas.
-    """
-    agora = agora_br()
-
-    desatracacoes = {}
-    for dados in atual_dados.values():
-        if dados["tipo"].strip().upper() != "DS":
-            continue
-        dt = parse_data_hora_apem(dados["data"], dados["hora"])
-        if dt is None:
-            continue
-        nome = dados["nome"].strip().upper()
-        if nome not in desatracacoes or dt < desatracacoes[nome]:
-            desatracacoes[nome] = dt
-
-    lista = []
-    for navio in navios_atracados_detalhado:
-        item = dict(navio)
-        dt_atracacao = parse_data_hora_apem(navio.get("data_atracacao"), navio.get("hora_atracacao"))
-        item["tempo_atracado_horas"] = (
-            round((agora - dt_atracacao).total_seconds() / 3600, 1) if dt_atracacao else None
-        )
-        dt_ds = desatracacoes.get(navio["nome"])
-        item["previsao_desatracacao"] = dt_ds.strftime("%d/%m/%Y %H:%M") if dt_ds else None
-        lista.append(item)
-    return lista
-
-
 # Pontos do canal navegável de saída da base até o mar aberto (fornecidos
 # pelo usuário, que conhece a região). Usado só na PRIMEIRA perna da rota
 # (saindo da base), pra não desenhar/calcular uma linha reta que atravesse
@@ -840,7 +809,6 @@ def main():
         "navios_fundeados": navios_fundeados,
         "rota_sugerida": rota_sugerida,
         "navios_atracando_em_breve": navios_atracando_em_breve,
-        "navios_atracados": montar_atracados_para_painel(navios_atracados_detalhado, atual_dados),
     }
     with open(PAINEL_FILE, "w", encoding="utf-8") as f:
         json.dump(painel, f, ensure_ascii=False, indent=2)
