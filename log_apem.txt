@@ -20929,3 +20929,11 @@ De: 108 EXT
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[01/12/2026 18:00:25] NOVA MANOBRA:
+Navio: KOCIEWIE
+Manobra: Desatracação
+Data/Hora: 02/12/26 07:55
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
