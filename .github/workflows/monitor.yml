@@ -2,8 +2,8 @@ name: Monitor APEM
 
 on:
   schedule:
-    - cron: '*/10 * * * *'   # o GitHub atrasa/pula muito este agendamento; o disparo confiável vem do Supabase
-  workflow_dispatch:          # usado pelo Supabase (a cada 10 min) e pelo botão "Run workflow"
+    - cron: '*/30 * * * *'   # reserva: o GitHub atrasa/pula muito; o disparo confiável vem do Supabase
+  workflow_dispatch:          # usado pelo Supabase (a cada 30 min) e pelo botão "Run workflow"
 
 permissions:
   contents: write
