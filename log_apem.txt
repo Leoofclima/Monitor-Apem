@@ -20889,3 +20889,43 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[01/12/2026 16:00:20] NOVA MANOBRA:
+Navio: MEGHNA HOPE
+Manobra: Atracação
+Data/Hora: 01/12/26 19:19
+De: BOIA 19-24
+Para/Berço: 100
+Agência: FERTIMPORT - S.L **
+--------------------------------------------------
+[01/12/2026 16:00:20] NOVA MANOBRA:
+Navio: AYTEN CEBI
+Manobra: Desatracação
+Data/Hora: 01/12/26 19:19
+De: 100
+Para/Berço: ILHA DO MEDO
+Agência: ALPHAMAR**
+--------------------------------------------------
+[01/12/2026 16:00:20] NOVA MANOBRA:
+Navio: ARACARI ARROW
+Manobra: Atracação
+Data/Hora: 01/12/26 19:19
+De: BOIA 19-24
+Para/Berço: 99
+Agência: ROCHAMAR**
+--------------------------------------------------
+[01/12/2026 16:00:20] MANOBRA CONCLUÍDA (navio atracou):
+Navio: BARBOSA LIMA SOBRINHO
+Manobra: Atracação
+Data/Hora: 01/12/26 08:30 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 104
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[01/12/2026 16:00:20] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: HORIZON ARMONIA
+Manobra: Desatracação
+Data/Hora: 01/12/26 11:51
+De: 108 EXT
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
