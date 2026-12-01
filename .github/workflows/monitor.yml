@@ -2,15 +2,21 @@ name: Monitor APEM
 
 on:
   schedule:
-    - cron: '*/10 * * * *'   # roda a cada 10 minutos
-  workflow_dispatch:          # permite rodar manualmente pelo site do GitHub
+    - cron: '*/10 * * * *'   # o GitHub atrasa/pula muito este agendamento; o disparo confiável vem do Supabase
+  workflow_dispatch:          # usado pelo Supabase (a cada 10 min) e pelo botão "Run workflow"
 
 permissions:
   contents: write
 
+# Nunca roda duas vezes ao mesmo tempo (agendamento do GitHub + disparo do Supabase)
+concurrency:
+  group: monitor-apem
+  cancel-in-progress: false
+
 jobs:
   monitor:
     runs-on: ubuntu-latest
+    timeout-minutes: 8
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -38,4 +44,9 @@ jobs:
           touch log_apem.txt historico_atracacoes.csv painel_dados.json
           git add apem_state.json log_apem.txt historico_atracacoes.csv painel_dados.json
           git diff --quiet --cached || git commit -m "Atualiza estado das manobras"
-          git push
+          # Se alguém subiu um arquivo (ex: index.html) enquanto o robô rodava,
+          # junta as mudanças antes de enviar, em vez de falhar.
+          for tentativa in 1 2 3; do
+            git pull --rebase --autostash origin main && git push origin HEAD:main && break
+            sleep 5
+          done
