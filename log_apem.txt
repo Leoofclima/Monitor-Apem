@@ -20833,3 +20833,59 @@ De: PIER 1
 Para/Berço: ILHA DO MEDO
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[01/12/2026 03:18:55] NOVA MANOBRA:
+Navio: HORIZON ARMONIA
+Manobra: Desatracação
+Data/Hora: 01/12/26 11:51
+De: 108 EXT
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[01/12/2026 03:18:55] MANOBRA CONCLUÍDA (navio atracou):
+Navio: SAO EBBA
+Manobra: Atracação
+Data/Hora: 30/11/26 20:30 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[01/12/2026 03:18:55] MANOBRA CONCLUÍDA (navio atracou):
+Navio: NAVIOS BUENA VENTURA
+Manobra: Atracação
+Data/Hora: 30/11/26 21:00 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: ISS**
+--------------------------------------------------
+[01/12/2026 03:18:55] MANOBRA CONCLUÍDA (navio atracou):
+Navio: GOUVERNEUR
+Manobra: Atracação
+Data/Hora: 01/12/26 01:19 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 NORTE
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[01/12/2026 03:18:55] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: GEORGE ISLAND
+Manobra: Desatracação
+Data/Hora: 30/11/26 22:04
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[01/12/2026 03:18:55] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: MINERAL TANZANIA
+Manobra: Desatracação
+Data/Hora: 30/11/26 22:04
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[01/12/2026 03:18:55] MANOBRA CONCLUÍDA (navio atracou):
+Navio: BOKM SHANGHAI
+Manobra: Atracação
+Data/Hora: 01/12/26 00:49 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: WILHELMSEN PORT**
+--------------------------------------------------

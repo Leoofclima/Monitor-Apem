@@ -1,9 +1,4 @@
 {
-  "SAO EBBA | 30/11/26 | 17:46 | EA | PIER 1": "Navio: SAO EBBA\nManobra: Atracação\nData/Hora: 30/11/26 17:46\nDe: PONTO ALPHA\nPara/Berço: PIER 1\nAgência: LMA SHIPPING **",
-  "NAVIOS BUENA VENTURA | 30/11/26 | 17:46 | EA | PIER 4 NORTE": "Navio: NAVIOS BUENA VENTURA\nManobra: Atracação\nData/Hora: 30/11/26 17:46\nDe: PONTO ALPHA\nPara/Berço: PIER 4 NORTE\nAgência: ISS**",
-  "GOUVERNEUR | 30/11/26 | 22:04 | EA | PIER 3 NORTE": "Navio: GOUVERNEUR\nManobra: Atracação\nData/Hora: 30/11/26 22:04\nDe: PONTO ALPHA\nPara/Berço: PIER 3 NORTE\nAgência: WILHELMSEN PORT**",
-  "GEORGE ISLAND | 30/11/26 | 22:04 | DS | ILHA DO MEDO": "Navio: GEORGE ISLAND\nManobra: Desatracação\nData/Hora: 30/11/26 22:04\nDe: PIER 3 NORTE\nPara/Berço: ILHA DO MEDO\nAgência: LMA SHIPPING **",
-  "MINERAL TANZANIA | 30/11/26 | 22:04 | DS | ILHA DO MEDO": "Navio: MINERAL TANZANIA\nManobra: Desatracação\nData/Hora: 30/11/26 22:04\nDe: PIER 4 SUL\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
-  "BOKM SHANGHAI | 30/11/26 | 22:04 | EA | PIER 4 SUL": "Navio: BOKM SHANGHAI\nManobra: Atracação\nData/Hora: 30/11/26 22:04\nDe: PONTO ALPHA\nPara/Berço: PIER 4 SUL\nAgência: WILHELMSEN PORT**",
-  "BARBOSA LIMA SOBRINHO | 01/12/26 | 06:19 | EA | 104": "Navio: BARBOSA LIMA SOBRINHO\nManobra: Atracação\nData/Hora: 01/12/26 06:19\nDe: BOIA 19-24\nPara/Berço: 104\nAgência: WILHELMSEN PORT**"
+  "BARBOSA LIMA SOBRINHO | 01/12/26 | 06:19 | EA | 104": "Navio: BARBOSA LIMA SOBRINHO\nManobra: Atracação\nData/Hora: 01/12/26 06:19\nDe: BOIA 19-24\nPara/Berço: 104\nAgência: WILHELMSEN PORT**",
+  "HORIZON ARMONIA | 01/12/26 | 11:51 | DS | ILHA DO MEDO": "Navio: HORIZON ARMONIA\nManobra: Desatracação\nData/Hora: 01/12/26 11:51\nDe: 108 EXT\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**"
 }
