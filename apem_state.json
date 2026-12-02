@@ -1,9 +1,8 @@
 {
   "CL BEIJING | 02/12/26 | 11:57 | EA | 105": "Navio: CL BEIJING\nManobra: Atracação\nData/Hora: 02/12/26 11:57\nDe: BOIA 19-24\nPara/Berço: 105\nAgência: FERTIMPORT - S.L **",
-  "NAVIOS BUENA VENTURA | 02/12/26 | 11:57 | DS | ILHA DO MEDO": "Navio: NAVIOS BUENA VENTURA\nManobra: Desatracação\nData/Hora: 02/12/26 11:57\nDe: PIER 4 NORTE\nPara/Berço: ILHA DO MEDO\nAgência: ISS**",
-  "NAVIOS BONHEUR | 02/12/26 | 11:57 | EA | PIER 4 NORTE": "Navio: NAVIOS BONHEUR\nManobra: Atracação\nData/Hora: 02/12/26 11:57\nDe: PONTO ALPHA\nPara/Berço: PIER 4 NORTE\nAgência: WILHELMSEN PORT**",
   "HORIZON THEONI | 02/12/26 | 11:57 | EA | 104": "Navio: HORIZON THEONI\nManobra: Atracação\nData/Hora: 02/12/26 11:57\nDe: BOIA 19-24\nPara/Berço: 104\nAgência: WILHELMSEN PORT**",
   "SARONIC WIND | 02/12/26 | 12:57 | DS | ILHA DO MEDO": "Navio: SARONIC WIND\nManobra: Desatracação\nData/Hora: 02/12/26 12:57\nDe: 106\nPara/Berço: ILHA DO MEDO\nAgência: WILSON SONS **",
   "MINERAL SLOVENSKO | 02/12/26 | 19:57 | EA | PIER 1": "Navio: MINERAL SLOVENSKO\nManobra: Atracação\nData/Hora: 02/12/26 19:57\nDe: PONTO ALPHA\nPara/Berço: PIER 1\nAgência: LMA SHIPPING **",
-  "SAO EBBA | 02/12/26 | 19:57 | DS | ILHA DO MEDO": "Navio: SAO EBBA\nManobra: Desatracação\nData/Hora: 02/12/26 19:57\nDe: PIER 1\nPara/Berço: ILHA DO MEDO\nAgência: LMA SHIPPING **"
+  "SAO EBBA | 02/12/26 | 19:57 | DS | ILHA DO MEDO": "Navio: SAO EBBA\nManobra: Desatracação\nData/Hora: 02/12/26 19:57\nDe: PIER 1\nPara/Berço: ILHA DO MEDO\nAgência: LMA SHIPPING **",
+  "ETHRA DIAMOND | 02/12/26 | 20:00 | SS | ILHA DO MEDO": "Navio: ETHRA DIAMOND\nManobra: SS\nData/Hora: 02/12/26 20:00\nDe: AREA 7B.2\nPara/Berço: ILHA DO MEDO\nAgência: SHIPPING PROTECTION **"
 }
