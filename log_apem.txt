@@ -21025,3 +21025,21 @@ De: 101/SUL
 Para/Berço: ILHA DO MEDO
 Agência: ZYON
 --------------------------------------------------
+[02/12/2026 06:00:20] DESATRACAÇÃO ADIADA (navio ainda encontrado em Navios Atracados):
+Navio: NAVIOS BUENA VENTURA
+Manobra: Desatracação
+Data/Hora: 02/12/26 06:55
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[02/12/2026 06:00:20] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — NAVIOS BONHEUR permanece no fundeio
+
+Navio: NAVIOS BONHEUR
+Manobra: Atracação (cancelada)
+Previsão anterior: 02/12/26 07:25
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
