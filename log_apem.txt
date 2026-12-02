@@ -21099,3 +21099,27 @@ De: PONTO ALPHA
 Para/Berço: PIER 3 SUL
 Agência: ISS**
 --------------------------------------------------
+[02/12/2026 13:00:23] NOVA MANOBRA:
+Navio: MINERAL SLOVENSKO
+Manobra: Atracação
+Data/Hora: 02/12/26 19:57
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[02/12/2026 13:00:23] NOVA MANOBRA:
+Navio: SAO EBBA
+Manobra: Desatracação
+Data/Hora: 02/12/26 19:57
+De: PIER 1
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[02/12/2026 13:00:23] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: BARBOSA LIMA SOBRINHO
+Manobra: Desatracação
+Data/Hora: 02/12/26 11:27
+De: 104
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
