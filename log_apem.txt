@@ -20937,3 +20937,67 @@ De: 105
 Para/Berço: ILHA DO MEDO
 Agência: ORION RODOS**
 --------------------------------------------------
+[01/12/2026 22:00:23] NOVA MANOBRA:
+Navio: NAVIOS BUENA VENTURA
+Manobra: Desatracação
+Data/Hora: 02/12/26 06:55
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[01/12/2026 22:00:23] NOVA MANOBRA:
+Navio: NAVIOS BONHEUR
+Manobra: Atracação
+Data/Hora: 02/12/26 07:25
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[01/12/2026 22:00:23] NOVA MANOBRA:
+Navio: THESEUS
+Manobra: Atracação
+Data/Hora: 02/12/26 07:25
+De: PONTO ALPHA
+Para/Berço: PIER 3 SUL
+Agência: ISS**
+--------------------------------------------------
+[01/12/2026 22:00:23] NOVA MANOBRA:
+Navio: PRESANELLA
+Manobra: Desatracação
+Data/Hora: 02/12/26 07:25
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[01/12/2026 22:00:23] NOVA MANOBRA:
+Navio: BARBOSA LIMA SOBRINHO
+Manobra: Desatracação
+Data/Hora: 02/12/26 11:27
+De: 104
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[01/12/2026 22:00:23] NOVA MANOBRA:
+Navio: CL BEIJING
+Manobra: Atracação
+Data/Hora: 02/12/26 11:57
+De: BOIA 19-24
+Para/Berço: 105
+Agência: FERTIMPORT - S.L **
+--------------------------------------------------
+[01/12/2026 22:00:23] NOVA MANOBRA:
+Navio: HORIZON THEONI
+Manobra: Atracação
+Data/Hora: 02/12/26 11:57
+De: BOIA 19-24
+Para/Berço: 104
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[01/12/2026 22:00:23] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: AYTEN CEBI
+Manobra: Desatracação
+Data/Hora: 01/12/26 19:19
+De: 100
+Para/Berço: ILHA DO MEDO
+Agência: ALPHAMAR**
+--------------------------------------------------

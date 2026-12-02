@@ -1,6 +1,12 @@
 {
   "MEGHNA HOPE | 01/12/26 | 19:19 | EA | 100": "Navio: MEGHNA HOPE\nManobra: Atracação\nData/Hora: 01/12/26 19:19\nDe: BOIA 19-24\nPara/Berço: 100\nAgência: FERTIMPORT - S.L **",
-  "AYTEN CEBI | 01/12/26 | 19:19 | DS | ILHA DO MEDO": "Navio: AYTEN CEBI\nManobra: Desatracação\nData/Hora: 01/12/26 19:19\nDe: 100\nPara/Berço: ILHA DO MEDO\nAgência: ALPHAMAR**",
   "ARACARI ARROW | 01/12/26 | 19:19 | EA | 99": "Navio: ARACARI ARROW\nManobra: Atracação\nData/Hora: 01/12/26 19:19\nDe: BOIA 19-24\nPara/Berço: 99\nAgência: ROCHAMAR**",
-  "KOCIEWIE | 02/12/26 | 07:55 | DS | ILHA DO MEDO": "Navio: KOCIEWIE\nManobra: Desatracação\nData/Hora: 02/12/26 07:55\nDe: 105\nPara/Berço: ILHA DO MEDO\nAgência: ORION RODOS**"
+  "NAVIOS BUENA VENTURA | 02/12/26 | 06:55 | DS | ILHA DO MEDO": "Navio: NAVIOS BUENA VENTURA\nManobra: Desatracação\nData/Hora: 02/12/26 06:55\nDe: PIER 4 NORTE\nPara/Berço: ILHA DO MEDO\nAgência: ISS**",
+  "NAVIOS BONHEUR | 02/12/26 | 07:25 | EA | PIER 4 NORTE": "Navio: NAVIOS BONHEUR\nManobra: Atracação\nData/Hora: 02/12/26 07:25\nDe: PONTO ALPHA\nPara/Berço: PIER 4 NORTE\nAgência: WILHELMSEN PORT**",
+  "THESEUS | 02/12/26 | 07:25 | EA | PIER 3 SUL": "Navio: THESEUS\nManobra: Atracação\nData/Hora: 02/12/26 07:25\nDe: PONTO ALPHA\nPara/Berço: PIER 3 SUL\nAgência: ISS**",
+  "PRESANELLA | 02/12/26 | 07:25 | DS | ILHA DO MEDO": "Navio: PRESANELLA\nManobra: Desatracação\nData/Hora: 02/12/26 07:25\nDe: PIER 3 SUL\nPara/Berço: ILHA DO MEDO\nAgência: ISS**",
+  "KOCIEWIE | 02/12/26 | 07:55 | DS | ILHA DO MEDO": "Navio: KOCIEWIE\nManobra: Desatracação\nData/Hora: 02/12/26 07:55\nDe: 105\nPara/Berço: ILHA DO MEDO\nAgência: ORION RODOS**",
+  "BARBOSA LIMA SOBRINHO | 02/12/26 | 11:27 | DS | ILHA DO MEDO": "Navio: BARBOSA LIMA SOBRINHO\nManobra: Desatracação\nData/Hora: 02/12/26 11:27\nDe: 104\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
+  "CL BEIJING | 02/12/26 | 11:57 | EA | 105": "Navio: CL BEIJING\nManobra: Atracação\nData/Hora: 02/12/26 11:57\nDe: BOIA 19-24\nPara/Berço: 105\nAgência: FERTIMPORT - S.L **",
+  "HORIZON THEONI | 02/12/26 | 11:57 | EA | 104": "Navio: HORIZON THEONI\nManobra: Atracação\nData/Hora: 02/12/26 11:57\nDe: BOIA 19-24\nPara/Berço: 104\nAgência: WILHELMSEN PORT**"
 }
