@@ -21067,3 +21067,27 @@ De: 106
 Para/Berço: ILHA DO MEDO
 Agência: WILSON SONS **
 --------------------------------------------------
+[02/12/2026 10:30:20] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: PRESANELLA
+Manobra: Desatracação
+Data/Hora: 02/12/26 07:25
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[02/12/2026 10:30:20] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: AMIS NATURE
+Manobra: Desatracação
+Data/Hora: 02/12/26 07:55
+De: 101/SUL
+Para/Berço: ILHA DO MEDO
+Agência: ZYON
+--------------------------------------------------
+[02/12/2026 10:30:20] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: KOCIEWIE
+Manobra: Desatracação
+Data/Hora: 02/12/26 07:55
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------

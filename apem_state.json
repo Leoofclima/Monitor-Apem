@@ -1,11 +1,8 @@
 {
-  "PRESANELLA | 02/12/26 | 07:25 | DS | ILHA DO MEDO": "Navio: PRESANELLA\nManobra: Desatracação\nData/Hora: 02/12/26 07:25\nDe: PIER 3 SUL\nPara/Berço: ILHA DO MEDO\nAgência: ISS**",
   "THESEUS | 02/12/26 | 07:25 | EA | PIER 3 SUL": "Navio: THESEUS\nManobra: Atracação\nData/Hora: 02/12/26 07:25\nDe: PONTO ALPHA\nPara/Berço: PIER 3 SUL\nAgência: ISS**",
-  "AMIS NATURE | 02/12/26 | 07:55 | DS | ILHA DO MEDO": "Navio: AMIS NATURE\nManobra: Desatracação\nData/Hora: 02/12/26 07:55\nDe: 101/SUL\nPara/Berço: ILHA DO MEDO\nAgência: ZYON",
-  "KOCIEWIE | 02/12/26 | 07:55 | DS | ILHA DO MEDO": "Navio: KOCIEWIE\nManobra: Desatracação\nData/Hora: 02/12/26 07:55\nDe: 105\nPara/Berço: ILHA DO MEDO\nAgência: ORION RODOS**",
   "BARBOSA LIMA SOBRINHO | 02/12/26 | 11:27 | DS | ILHA DO MEDO": "Navio: BARBOSA LIMA SOBRINHO\nManobra: Desatracação\nData/Hora: 02/12/26 11:27\nDe: 104\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
-  "CL BEIJING | 02/12/26 | 11:57 | EA | 105": "Navio: CL BEIJING\nManobra: Atracação\nData/Hora: 02/12/26 11:57\nDe: BOIA 19-24\nPara/Berço: 105\nAgência: FERTIMPORT - S.L **",
   "HORIZON THEONI | 02/12/26 | 11:57 | EA | 104": "Navio: HORIZON THEONI\nManobra: Atracação\nData/Hora: 02/12/26 11:57\nDe: BOIA 19-24\nPara/Berço: 104\nAgência: WILHELMSEN PORT**",
+  "CL BEIJING | 02/12/26 | 11:57 | EA | 105": "Navio: CL BEIJING\nManobra: Atracação\nData/Hora: 02/12/26 11:57\nDe: BOIA 19-24\nPara/Berço: 105\nAgência: FERTIMPORT - S.L **",
   "NAVIOS BUENA VENTURA | 02/12/26 | 11:57 | DS | ILHA DO MEDO": "Navio: NAVIOS BUENA VENTURA\nManobra: Desatracação\nData/Hora: 02/12/26 11:57\nDe: PIER 4 NORTE\nPara/Berço: ILHA DO MEDO\nAgência: ISS**",
   "NAVIOS BONHEUR | 02/12/26 | 11:57 | EA | PIER 4 NORTE": "Navio: NAVIOS BONHEUR\nManobra: Atracação\nData/Hora: 02/12/26 11:57\nDe: PONTO ALPHA\nPara/Berço: PIER 4 NORTE\nAgência: WILHELMSEN PORT**",
   "SARONIC WIND | 02/12/26 | 12:57 | DS | ILHA DO MEDO": "Navio: SARONIC WIND\nManobra: Desatracação\nData/Hora: 02/12/26 12:57\nDe: 106\nPara/Berço: ILHA DO MEDO\nAgência: WILSON SONS **"
