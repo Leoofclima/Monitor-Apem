@@ -21059,3 +21059,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[02/12/2026 07:00:25] NOVA MANOBRA:
+Navio: SARONIC WIND
+Manobra: Desatracação
+Data/Hora: 02/12/26 12:57
+De: 106
+Para/Berço: ILHA DO MEDO
+Agência: WILSON SONS **
+--------------------------------------------------
