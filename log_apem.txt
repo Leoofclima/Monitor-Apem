@@ -21171,3 +21171,19 @@ De: 106
 Para/Berço: ILHA DO MEDO
 Agência: WILSON SONS **
 --------------------------------------------------
+[02/12/2026 18:00:23] NOVA MANOBRA:
+Navio: XIN RUI OCEAN
+Manobra: Atracação
+Data/Hora: 03/12/26 00:17
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[02/12/2026 18:00:23] NOVA MANOBRA:
+Navio: BOKM SHANGHAI
+Manobra: Desatracação
+Data/Hora: 03/12/26 00:17
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
