@@ -21147,3 +21147,27 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[02/12/2026 17:30:22] MANOBRA CONCLUÍDA (navio atracou):
+Navio: CL BEIJING
+Manobra: Atracação
+Data/Hora: 02/12/26 14:00 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 105
+Agência: FERTIMPORT - S.L **
+--------------------------------------------------
+[02/12/2026 17:30:22] MANOBRA CONCLUÍDA (navio atracou):
+Navio: HORIZON THEONI
+Manobra: Atracação
+Data/Hora: 02/12/26 14:10 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 104
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[02/12/2026 17:30:22] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: SARONIC WIND
+Manobra: Desatracação
+Data/Hora: 02/12/26 12:57
+De: 106
+Para/Berço: ILHA DO MEDO
+Agência: WILSON SONS **
+--------------------------------------------------
