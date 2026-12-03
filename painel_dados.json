@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "03/12/2026 05:30:20",
+  "atualizado_em": "03/12/2026 06:00:20",
   "base": {
     "lat": -2.66098123540369,
     "lon": -44.356990008636686,
@@ -16,7 +16,7 @@
       "lon": -44.1825,
       "data_fundeio": "05/11/26",
       "hora_fundeio": "01:58",
-      "tempo_fundeado_horas": 675.5,
+      "tempo_fundeado_horas": 676.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -30,7 +30,7 @@
       "lon": -44.158167,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "17:57",
-      "tempo_fundeado_horas": 299.6,
+      "tempo_fundeado_horas": 300.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -44,7 +44,7 @@
       "lon": -44.194667,
       "data_fundeio": "28/11/26",
       "hora_fundeio": "15:38",
-      "tempo_fundeado_horas": 109.9,
+      "tempo_fundeado_horas": 110.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -58,7 +58,7 @@
       "lon": -44.149667,
       "data_fundeio": "01/12/26",
       "hora_fundeio": "08:20",
-      "tempo_fundeado_horas": 45.2,
+      "tempo_fundeado_horas": 45.7,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -72,7 +72,7 @@
       "lon": -44.1675,
       "data_fundeio": "01/12/26",
       "hora_fundeio": "14:20",
-      "tempo_fundeado_horas": 39.2,
+      "tempo_fundeado_horas": 39.7,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -86,7 +86,7 @@
       "lon": -44.172833,
       "data_fundeio": "01/12/26",
       "hora_fundeio": "20:16",
-      "tempo_fundeado_horas": 33.2,
+      "tempo_fundeado_horas": 33.7,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -100,7 +100,7 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 766.5,
+      "tempo_fundeado_horas": 767.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -114,7 +114,7 @@
       "lon": -44.323667,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "04:00",
-      "tempo_fundeado_horas": 313.5,
+      "tempo_fundeado_horas": 314.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -128,7 +128,7 @@
       "lon": -44.2825,
       "data_fundeio": "22/11/26",
       "hora_fundeio": "15:00",
-      "tempo_fundeado_horas": 254.5,
+      "tempo_fundeado_horas": 255.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -142,7 +142,7 @@
       "lon": -44.206167,
       "data_fundeio": "24/11/26",
       "hora_fundeio": "14:30",
-      "tempo_fundeado_horas": 207.0,
+      "tempo_fundeado_horas": 207.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -156,7 +156,7 @@
       "lon": -44.265,
       "data_fundeio": "28/11/26",
       "hora_fundeio": "12:54",
-      "tempo_fundeado_horas": 112.6,
+      "tempo_fundeado_horas": 113.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -170,7 +170,7 @@
       "lon": -44.262167,
       "data_fundeio": "29/11/26",
       "hora_fundeio": "18:54",
-      "tempo_fundeado_horas": 82.6,
+      "tempo_fundeado_horas": 83.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -184,7 +184,21 @@
       "lon": -44.292167,
       "data_fundeio": "01/12/26",
       "hora_fundeio": "06:00",
-      "tempo_fundeado_horas": 47.5,
+      "tempo_fundeado_horas": 48.0,
+      "previsao_atracacao": null,
+      "tempo_restante_horas": null
+    },
+    {
+      "area": "AREA 4",
+      "nome": "WU YING STAR",
+      "bandeira": "BAHAMAS",
+      "imo": "9398163",
+      "agencia": "ISS**",
+      "lat": -2.401833,
+      "lon": -44.267167,
+      "data_fundeio": "03/12/26",
+      "hora_fundeio": "01:06",
+      "tempo_fundeado_horas": 4.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -198,7 +212,7 @@
       "lon": -44.345167,
       "data_fundeio": "31/10/26",
       "hora_fundeio": "10:05",
-      "tempo_fundeado_horas": 787.4,
+      "tempo_fundeado_horas": 787.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -212,7 +226,7 @@
       "lon": -44.3435,
       "data_fundeio": "02/12/26",
       "hora_fundeio": "02:13",
-      "tempo_fundeado_horas": 27.3,
+      "tempo_fundeado_horas": 27.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     }
@@ -228,7 +242,7 @@
       "lon": -44.323667,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "04:00",
-      "tempo_fundeado_horas": 313.5,
+      "tempo_fundeado_horas": 314.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 1,
@@ -244,7 +258,7 @@
       "lon": -44.292167,
       "data_fundeio": "01/12/26",
       "hora_fundeio": "06:00",
-      "tempo_fundeado_horas": 47.5,
+      "tempo_fundeado_horas": 48.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 2,
@@ -260,7 +274,7 @@
       "lon": -44.2825,
       "data_fundeio": "22/11/26",
       "hora_fundeio": "15:00",
-      "tempo_fundeado_horas": 254.5,
+      "tempo_fundeado_horas": 255.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 3,
@@ -268,19 +282,19 @@
     },
     {
       "area": "AREA 4",
-      "nome": "IOANNIS ZAFIRAKIS",
+      "nome": "WU YING STAR",
       "bandeira": "BAHAMAS",
-      "imo": "9890587",
-      "agencia": "WILHELMSEN PORT**",
-      "lat": -2.426333,
-      "lon": -44.262167,
-      "data_fundeio": "29/11/26",
-      "hora_fundeio": "18:54",
-      "tempo_fundeado_horas": 82.6,
+      "imo": "9398163",
+      "agencia": "ISS**",
+      "lat": -2.401833,
+      "lon": -44.267167,
+      "data_fundeio": "03/12/26",
+      "hora_fundeio": "01:06",
+      "tempo_fundeado_horas": 4.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 4,
-      "distancia_trecho_km": 2.5
+      "distancia_trecho_km": 2.4
     },
     {
       "area": "AREA 4",
@@ -292,11 +306,11 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 766.5,
+      "tempo_fundeado_horas": 767.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 5,
-      "distancia_trecho_km": 3.6
+      "distancia_trecho_km": 2.4
     },
     {
       "area": "AREA 4",
@@ -308,11 +322,27 @@
       "lon": -44.265,
       "data_fundeio": "28/11/26",
       "hora_fundeio": "12:54",
-      "tempo_fundeado_horas": 112.6,
+      "tempo_fundeado_horas": 113.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 6,
       "distancia_trecho_km": 3.5
+    },
+    {
+      "area": "AREA 4",
+      "nome": "IOANNIS ZAFIRAKIS",
+      "bandeira": "BAHAMAS",
+      "imo": "9890587",
+      "agencia": "WILHELMSEN PORT**",
+      "lat": -2.426333,
+      "lon": -44.262167,
+      "data_fundeio": "29/11/26",
+      "hora_fundeio": "18:54",
+      "tempo_fundeado_horas": 83.1,
+      "previsao_atracacao": null,
+      "tempo_restante_horas": null,
+      "ordem": 7,
+      "distancia_trecho_km": 5.9
     },
     {
       "area": "AREA 4",
@@ -324,11 +354,11 @@
       "lon": -44.206167,
       "data_fundeio": "24/11/26",
       "hora_fundeio": "14:30",
-      "tempo_fundeado_horas": 207.0,
+      "tempo_fundeado_horas": 207.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 7,
-      "distancia_trecho_km": 7.1
+      "ordem": 8,
+      "distancia_trecho_km": 10.6
     },
     {
       "area": "AREA 3",
@@ -340,10 +370,10 @@
       "lon": -44.194667,
       "data_fundeio": "28/11/26",
       "hora_fundeio": "15:38",
-      "tempo_fundeado_horas": 109.9,
+      "tempo_fundeado_horas": 110.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 8,
+      "ordem": 9,
       "distancia_trecho_km": 15.2
     },
     {
@@ -356,10 +386,10 @@
       "lon": -44.1825,
       "data_fundeio": "05/11/26",
       "hora_fundeio": "01:58",
-      "tempo_fundeado_horas": 675.5,
+      "tempo_fundeado_horas": 676.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 9,
+      "ordem": 10,
       "distancia_trecho_km": 1.9
     },
     {
@@ -372,10 +402,10 @@
       "lon": -44.172833,
       "data_fundeio": "01/12/26",
       "hora_fundeio": "20:16",
-      "tempo_fundeado_horas": 33.2,
+      "tempo_fundeado_horas": 33.7,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 10,
+      "ordem": 11,
       "distancia_trecho_km": 1.1
     },
     {
@@ -388,10 +418,10 @@
       "lon": -44.1675,
       "data_fundeio": "01/12/26",
       "hora_fundeio": "14:20",
-      "tempo_fundeado_horas": 39.2,
+      "tempo_fundeado_horas": 39.7,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 11,
+      "ordem": 12,
       "distancia_trecho_km": 2.4
     },
     {
@@ -404,10 +434,10 @@
       "lon": -44.158167,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "17:57",
-      "tempo_fundeado_horas": 299.6,
+      "tempo_fundeado_horas": 300.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 12,
+      "ordem": 13,
       "distancia_trecho_km": 1.9
     },
     {
@@ -420,10 +450,10 @@
       "lon": -44.149667,
       "data_fundeio": "01/12/26",
       "hora_fundeio": "08:20",
-      "tempo_fundeado_horas": 45.2,
+      "tempo_fundeado_horas": 45.7,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 13,
+      "ordem": 14,
       "distancia_trecho_km": 2.4
     },
     {
@@ -436,10 +466,10 @@
       "lon": -44.3435,
       "data_fundeio": "02/12/26",
       "hora_fundeio": "02:13",
-      "tempo_fundeado_horas": 27.3,
+      "tempo_fundeado_horas": 27.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 14,
+      "ordem": 15,
       "distancia_trecho_km": 29.0
     },
     {
@@ -452,10 +482,10 @@
       "lon": -44.345167,
       "data_fundeio": "31/10/26",
       "hora_fundeio": "10:05",
-      "tempo_fundeado_horas": 787.4,
+      "tempo_fundeado_horas": 787.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 15,
+      "ordem": 16,
       "distancia_trecho_km": 2.0
     }
   ],
