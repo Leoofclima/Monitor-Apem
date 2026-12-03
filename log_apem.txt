@@ -21299,3 +21299,19 @@ De: BOIA 19-24
 Para/Berço: 101/SUL
 Agência: LBH BRASIL**
 --------------------------------------------------
+[03/12/2026 09:00:24] NOVA MANOBRA:
+Navio: NAVIOS BONHEUR
+Manobra: Desatracação
+Data/Hora: 03/12/26 12:57
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[03/12/2026 09:00:24] NOVA MANOBRA:
+Navio: WU YING STAR
+Manobra: Atracação
+Data/Hora: 03/12/26 12:57
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: ISS**
+--------------------------------------------------
