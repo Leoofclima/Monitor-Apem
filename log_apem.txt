@@ -21393,3 +21393,21 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: ISS**
 --------------------------------------------------
+[03/12/2026 17:30:19] NOVA MANOBRA:
+Navio: ARACARI ARROW
+Manobra: Desatracação
+Data/Hora: 03/12/26 21:32
+De: 99
+Para/Berço: ILHA DO MEDO
+Agência: ROCHAMAR**
+--------------------------------------------------
+[03/12/2026 17:30:19] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: ECO ALNIC
+Manobra: Atracação
+Berço: 101/SUL
+Antes: 03/12/26 21:02
+Agora: 03/12/26 21:32
+Agência: LBH BRASIL**
+--------------------------------------------------
