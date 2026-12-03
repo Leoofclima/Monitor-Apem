@@ -21203,3 +21203,19 @@ De: AREA 7B.2
 Para/Berço: ILHA DO MEDO
 Agência: SHIPPING PROTECTION **
 --------------------------------------------------
+[02/12/2026 23:00:22] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: SAO EBBA
+Manobra: Desatracação
+Data/Hora: 02/12/26 19:57
+De: PIER 1
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[02/12/2026 23:00:22] MANOBRA CONCLUÍDA (navio atracou):
+Navio: MINERAL SLOVENSKO
+Manobra: Atracação
+Data/Hora: 02/12/26 22:47 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: LMA SHIPPING **
+--------------------------------------------------
