@@ -21283,3 +21283,11 @@ De: BOIA 19-24
 Para/Berço: PIER 3 NORTE
 Agência: ORION RODOS**
 --------------------------------------------------
+[03/12/2026 07:30:20] NOVA MANOBRA:
+Navio: ELKA DELPHI
+Manobra: Desatracação
+Data/Hora: 03/12/26 13:57
+De: 108
+Para/Berço: ILHA DO MEDO
+Agência: NORTH STAR**
+--------------------------------------------------
