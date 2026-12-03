@@ -21235,3 +21235,19 @@ De: PONTO ALPHA
 Para/Berço: PIER 1
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[03/12/2026 02:00:24] NOVA MANOBRA:
+Navio: GOUVERNEUR
+Manobra: Desatracação
+Data/Hora: 03/12/26 08:31
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[03/12/2026 02:00:24] NOVA MANOBRA:
+Navio: TROMBETAS
+Manobra: Atracação
+Data/Hora: 03/12/26 08:31
+De: BOIA 19-24
+Para/Berço: PIER 3 NORTE
+Agência: ORION RODOS**
+--------------------------------------------------
