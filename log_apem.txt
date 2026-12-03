@@ -21375,3 +21375,11 @@ De: BOIA 19-24
 Para/Berço: PIER 3 NORTE
 Agência: ORION RODOS**
 --------------------------------------------------
+[03/12/2026 16:00:21] NOVA MANOBRA:
+Navio: ETHRA DIAMOND
+Manobra: SS
+Data/Hora: 03/12/26 18:46
+De: AREA 7B.2
+Para/Berço: ILHA DO MEDO
+Agência: SHIPPING PROTECTION **
+--------------------------------------------------
