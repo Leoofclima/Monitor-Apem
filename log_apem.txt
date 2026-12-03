@@ -21359,3 +21359,19 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: ISS**
 --------------------------------------------------
+[03/12/2026 14:53:57] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: NAVIOS BONHEUR
+Manobra: Desatracação
+Data/Hora: 03/12/26 12:57
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[03/12/2026 14:53:57] MANOBRA CONCLUÍDA (navio atracou):
+Navio: TROMBETAS
+Manobra: Atracação
+Data/Hora: 03/12/26 14:40 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: PIER 3 NORTE
+Agência: ORION RODOS**
+--------------------------------------------------
