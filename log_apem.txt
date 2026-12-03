@@ -21315,3 +21315,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: ISS**
 --------------------------------------------------
+[03/12/2026 10:00:23] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: GOUVERNEUR
+Manobra: Desatracação
+Data/Hora: 03/12/26 08:31
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
