@@ -21333,3 +21333,21 @@ Antes: 03/12/26 13:57
 Agora: 03/12/26 20:32
 Agência: NORTH STAR**
 --------------------------------------------------
+[03/12/2026 11:00:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: OCEAN NISA
+Manobra: Atracação
+Data/Hora: 03/12/26 10:15 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: 106
+Agência: ISS**
+--------------------------------------------------
+[03/12/2026 11:00:21] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — WU YING STAR permanece no fundeio
+
+Navio: WU YING STAR
+Manobra: Atracação (cancelada)
+Previsão anterior: 03/12/26 12:57
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: ISS**
+--------------------------------------------------
