@@ -21227,3 +21227,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 1
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[03/12/2026 00:00:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: MINERAL SLOVENSKO
+Manobra: Atracação
+Data/Hora: 02/12/26 23:21 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: LMA SHIPPING **
+--------------------------------------------------
