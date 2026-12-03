@@ -21251,3 +21251,11 @@ De: BOIA 19-24
 Para/Berço: PIER 3 NORTE
 Agência: ORION RODOS**
 --------------------------------------------------
+[03/12/2026 03:00:33] MANOBRA CANCELADA/SUMIU (não encontrado em Navios Atracados nem Fundeados):
+Navio: TROMBETAS
+Manobra: Atracação
+Data/Hora: 03/12/26 08:31
+De: BOIA 19-24
+Para/Berço: PIER 3 NORTE
+Agência: ORION RODOS**
+--------------------------------------------------
