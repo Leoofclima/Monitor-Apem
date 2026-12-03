@@ -21275,3 +21275,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[03/12/2026 07:00:20] NOVA MANOBRA:
+Navio: TROMBETAS
+Manobra: Atracação
+Data/Hora: 03/12/26 12:57
+De: BOIA 19-24
+Para/Berço: PIER 3 NORTE
+Agência: ORION RODOS**
+--------------------------------------------------
