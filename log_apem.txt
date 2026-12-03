@@ -21351,3 +21351,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: ISS**
 --------------------------------------------------
+[03/12/2026 12:00:21] NOVA MANOBRA:
+Navio: WU YING STAR
+Manobra: Atracação
+Data/Hora: 03/12/26 21:02
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: ISS**
+--------------------------------------------------
