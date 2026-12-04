@@ -21537,3 +21537,27 @@ De: PIER 3 SUL
 Para/Berço: ILHA DO MEDO
 Agência: ISS**
 --------------------------------------------------
+[04/12/2026 13:30:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: WU YING STAR
+Manobra: Atracação
+Data/Hora: 04/12/26 12:55 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: ISS**
+--------------------------------------------------
+[04/12/2026 13:30:21] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: MINERAL SLOVENSKO
+Manobra: Desatracação
+Data/Hora: 04/12/26 09:32
+De: PIER 1
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[04/12/2026 13:30:21] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: XIN RUI OCEAN
+Manobra: Desatracação
+Data/Hora: 04/12/26 09:32
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
