@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "03/12/2026 22:00:30",
+  "atualizado_em": "03/12/2026 22:30:20",
   "base": {
     "lat": -2.66098123540369,
     "lon": -44.356990008636686,
@@ -16,7 +16,7 @@
       "lon": -44.1825,
       "data_fundeio": "05/11/26",
       "hora_fundeio": "01:58",
-      "tempo_fundeado_horas": 692.0,
+      "tempo_fundeado_horas": 692.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -30,7 +30,7 @@
       "lon": -44.158167,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "17:57",
-      "tempo_fundeado_horas": 316.1,
+      "tempo_fundeado_horas": 316.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -44,7 +44,7 @@
       "lon": -44.194667,
       "data_fundeio": "28/11/26",
       "hora_fundeio": "15:38",
-      "tempo_fundeado_horas": 126.4,
+      "tempo_fundeado_horas": 126.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -58,7 +58,7 @@
       "lon": -44.149667,
       "data_fundeio": "01/12/26",
       "hora_fundeio": "08:20",
-      "tempo_fundeado_horas": 61.7,
+      "tempo_fundeado_horas": 62.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -72,7 +72,7 @@
       "lon": -44.1675,
       "data_fundeio": "01/12/26",
       "hora_fundeio": "14:20",
-      "tempo_fundeado_horas": 55.7,
+      "tempo_fundeado_horas": 56.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -86,7 +86,7 @@
       "lon": -44.172833,
       "data_fundeio": "01/12/26",
       "hora_fundeio": "20:16",
-      "tempo_fundeado_horas": 49.7,
+      "tempo_fundeado_horas": 50.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -100,7 +100,21 @@
       "lon": -44.202667,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "09:42",
-      "tempo_fundeado_horas": 12.3,
+      "tempo_fundeado_horas": 12.8,
+      "previsao_atracacao": null,
+      "tempo_restante_horas": null
+    },
+    {
+      "area": "AREA 3",
+      "nome": "PEPPINO",
+      "bandeira": "MALTA",
+      "imo": "9586708",
+      "agencia": "ORION RODOS**",
+      "lat": -2.150833,
+      "lon": -44.153167,
+      "data_fundeio": "03/12/26",
+      "hora_fundeio": "22:00",
+      "tempo_fundeado_horas": 0.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -114,7 +128,7 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 783.0,
+      "tempo_fundeado_horas": 783.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -128,7 +142,7 @@
       "lon": -44.323667,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "04:00",
-      "tempo_fundeado_horas": 330.0,
+      "tempo_fundeado_horas": 330.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -142,7 +156,7 @@
       "lon": -44.2825,
       "data_fundeio": "22/11/26",
       "hora_fundeio": "15:00",
-      "tempo_fundeado_horas": 271.0,
+      "tempo_fundeado_horas": 271.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -156,7 +170,7 @@
       "lon": -44.206167,
       "data_fundeio": "24/11/26",
       "hora_fundeio": "14:30",
-      "tempo_fundeado_horas": 223.5,
+      "tempo_fundeado_horas": 224.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -170,7 +184,7 @@
       "lon": -44.265,
       "data_fundeio": "28/11/26",
       "hora_fundeio": "12:54",
-      "tempo_fundeado_horas": 129.1,
+      "tempo_fundeado_horas": 129.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -184,7 +198,7 @@
       "lon": -44.262167,
       "data_fundeio": "29/11/26",
       "hora_fundeio": "18:54",
-      "tempo_fundeado_horas": 99.1,
+      "tempo_fundeado_horas": 99.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -198,7 +212,7 @@
       "lon": -44.292167,
       "data_fundeio": "01/12/26",
       "hora_fundeio": "06:00",
-      "tempo_fundeado_horas": 64.0,
+      "tempo_fundeado_horas": 64.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -212,7 +226,7 @@
       "lon": -44.267167,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "01:06",
-      "tempo_fundeado_horas": 20.9,
+      "tempo_fundeado_horas": 21.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -226,7 +240,7 @@
       "lon": -44.285,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "09:03",
-      "tempo_fundeado_horas": 13.0,
+      "tempo_fundeado_horas": 13.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -240,9 +254,9 @@
       "lon": -44.292333,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "13:55",
-      "tempo_fundeado_horas": 8.1,
+      "tempo_fundeado_horas": 8.6,
       "previsao_atracacao": "03/12/2026 21:32",
-      "tempo_restante_horas": -0.5
+      "tempo_restante_horas": -1.0
     },
     {
       "area": "AREA 5",
@@ -254,7 +268,7 @@
       "lon": -44.345167,
       "data_fundeio": "31/10/26",
       "hora_fundeio": "10:05",
-      "tempo_fundeado_horas": 803.9,
+      "tempo_fundeado_horas": 804.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -268,7 +282,7 @@
       "lon": -44.3435,
       "data_fundeio": "02/12/26",
       "hora_fundeio": "02:13",
-      "tempo_fundeado_horas": 43.8,
+      "tempo_fundeado_horas": 44.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -282,7 +296,35 @@
       "lon": -44.35,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "16:22",
-      "tempo_fundeado_horas": 5.6,
+      "tempo_fundeado_horas": 6.1,
+      "previsao_atracacao": null,
+      "tempo_restante_horas": null
+    },
+    {
+      "area": "AREA 5",
+      "nome": "CAMELLIA DREAM",
+      "bandeira": "JAPAN",
+      "imo": "9568017",
+      "agencia": "LMA SHIPPING **",
+      "lat": -2.4135,
+      "lon": -44.358,
+      "data_fundeio": "03/12/26",
+      "hora_fundeio": "22:20",
+      "tempo_fundeado_horas": 0.2,
+      "previsao_atracacao": null,
+      "tempo_restante_horas": null
+    },
+    {
+      "area": "ILHA DO MEDO",
+      "nome": "ELKA DELPHI",
+      "bandeira": "LIBERIA",
+      "imo": "9705902",
+      "agencia": "NORTH STAR**",
+      "lat": null,
+      "lon": null,
+      "data_fundeio": "03/12/26",
+      "hora_fundeio": "21:32",
+      "tempo_fundeado_horas": 1.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     }
@@ -298,7 +340,7 @@
       "lon": -44.323667,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "04:00",
-      "tempo_fundeado_horas": 330.0,
+      "tempo_fundeado_horas": 330.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 1,
@@ -314,7 +356,7 @@
       "lon": -44.285,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "09:03",
-      "tempo_fundeado_horas": 13.0,
+      "tempo_fundeado_horas": 13.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 2,
@@ -330,7 +372,7 @@
       "lon": -44.2825,
       "data_fundeio": "22/11/26",
       "hora_fundeio": "15:00",
-      "tempo_fundeado_horas": 271.0,
+      "tempo_fundeado_horas": 271.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 3,
@@ -346,7 +388,7 @@
       "lon": -44.292167,
       "data_fundeio": "01/12/26",
       "hora_fundeio": "06:00",
-      "tempo_fundeado_horas": 64.0,
+      "tempo_fundeado_horas": 64.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 4,
@@ -362,7 +404,7 @@
       "lon": -44.267167,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "01:06",
-      "tempo_fundeado_horas": 20.9,
+      "tempo_fundeado_horas": 21.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 5,
@@ -378,7 +420,7 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 783.0,
+      "tempo_fundeado_horas": 783.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 6,
@@ -394,7 +436,7 @@
       "lon": -44.265,
       "data_fundeio": "28/11/26",
       "hora_fundeio": "12:54",
-      "tempo_fundeado_horas": 129.1,
+      "tempo_fundeado_horas": 129.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 7,
@@ -410,7 +452,7 @@
       "lon": -44.262167,
       "data_fundeio": "29/11/26",
       "hora_fundeio": "18:54",
-      "tempo_fundeado_horas": 99.1,
+      "tempo_fundeado_horas": 99.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 8,
@@ -426,11 +468,27 @@
       "lon": -44.35,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "16:22",
-      "tempo_fundeado_horas": 5.6,
+      "tempo_fundeado_horas": 6.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 9,
       "distancia_trecho_km": 10.2
+    },
+    {
+      "area": "AREA 5",
+      "nome": "CAMELLIA DREAM",
+      "bandeira": "JAPAN",
+      "imo": "9568017",
+      "agencia": "LMA SHIPPING **",
+      "lat": -2.4135,
+      "lon": -44.358,
+      "data_fundeio": "03/12/26",
+      "hora_fundeio": "22:20",
+      "tempo_fundeado_horas": 0.2,
+      "previsao_atracacao": null,
+      "tempo_restante_horas": null,
+      "ordem": 10,
+      "distancia_trecho_km": 1.7
     },
     {
       "area": "AREA 5",
@@ -442,11 +500,11 @@
       "lon": -44.345167,
       "data_fundeio": "31/10/26",
       "hora_fundeio": "10:05",
-      "tempo_fundeado_horas": 803.9,
+      "tempo_fundeado_horas": 804.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 10,
-      "distancia_trecho_km": 2.5
+      "ordem": 11,
+      "distancia_trecho_km": 4.1
     },
     {
       "area": "AREA 5",
@@ -458,10 +516,10 @@
       "lon": -44.3435,
       "data_fundeio": "02/12/26",
       "hora_fundeio": "02:13",
-      "tempo_fundeado_horas": 43.8,
+      "tempo_fundeado_horas": 44.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 11,
+      "ordem": 12,
       "distancia_trecho_km": 2.0
     },
     {
@@ -474,10 +532,10 @@
       "lon": -44.206167,
       "data_fundeio": "24/11/26",
       "hora_fundeio": "14:30",
-      "tempo_fundeado_horas": 223.5,
+      "tempo_fundeado_horas": 224.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 12,
+      "ordem": 13,
       "distancia_trecho_km": 15.3
     },
     {
@@ -490,10 +548,10 @@
       "lon": -44.202667,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "09:42",
-      "tempo_fundeado_horas": 12.3,
+      "tempo_fundeado_horas": 12.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 13,
+      "ordem": 14,
       "distancia_trecho_km": 11.9
     },
     {
@@ -506,10 +564,10 @@
       "lon": -44.194667,
       "data_fundeio": "28/11/26",
       "hora_fundeio": "15:38",
-      "tempo_fundeado_horas": 126.4,
+      "tempo_fundeado_horas": 126.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 14,
+      "ordem": 15,
       "distancia_trecho_km": 3.4
     },
     {
@@ -522,10 +580,10 @@
       "lon": -44.1825,
       "data_fundeio": "05/11/26",
       "hora_fundeio": "01:58",
-      "tempo_fundeado_horas": 692.0,
+      "tempo_fundeado_horas": 692.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 15,
+      "ordem": 16,
       "distancia_trecho_km": 1.9
     },
     {
@@ -538,10 +596,10 @@
       "lon": -44.172833,
       "data_fundeio": "01/12/26",
       "hora_fundeio": "20:16",
-      "tempo_fundeado_horas": 49.7,
+      "tempo_fundeado_horas": 50.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 16,
+      "ordem": 17,
       "distancia_trecho_km": 1.1
     },
     {
@@ -554,10 +612,10 @@
       "lon": -44.1675,
       "data_fundeio": "01/12/26",
       "hora_fundeio": "14:20",
-      "tempo_fundeado_horas": 55.7,
+      "tempo_fundeado_horas": 56.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 17,
+      "ordem": 18,
       "distancia_trecho_km": 2.4
     },
     {
@@ -570,11 +628,27 @@
       "lon": -44.158167,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "17:57",
-      "tempo_fundeado_horas": 316.1,
+      "tempo_fundeado_horas": 316.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 18,
+      "ordem": 19,
       "distancia_trecho_km": 1.9
+    },
+    {
+      "area": "AREA 3",
+      "nome": "PEPPINO",
+      "bandeira": "MALTA",
+      "imo": "9586708",
+      "agencia": "ORION RODOS**",
+      "lat": -2.150833,
+      "lon": -44.153167,
+      "data_fundeio": "03/12/26",
+      "hora_fundeio": "22:00",
+      "tempo_fundeado_horas": 0.5,
+      "previsao_atracacao": null,
+      "tempo_restante_horas": null,
+      "ordem": 20,
+      "distancia_trecho_km": 1.8
     },
     {
       "area": "AREA 3",
@@ -586,11 +660,11 @@
       "lon": -44.149667,
       "data_fundeio": "01/12/26",
       "hora_fundeio": "08:20",
-      "tempo_fundeado_horas": 61.7,
+      "tempo_fundeado_horas": 62.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 19,
-      "distancia_trecho_km": 2.4
+      "ordem": 21,
+      "distancia_trecho_km": 3.9
     }
   ],
   "navios_atracando_em_breve": [
@@ -604,9 +678,9 @@
       "lon": -44.292333,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "13:55",
-      "tempo_fundeado_horas": 8.1,
+      "tempo_fundeado_horas": 8.6,
       "previsao_atracacao": "03/12/2026 21:32",
-      "tempo_restante_horas": -0.5
+      "tempo_restante_horas": -1.0
     }
   ]
 }
