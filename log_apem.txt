@@ -21633,3 +21633,23 @@ De: AREA 3
 Para/Berço: AREA 7
 Agência: SHIPPING PROTECTION **
 --------------------------------------------------
+[04/12/2026 19:00:20] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: MARAN MARINER
+Manobra: Atracação
+Berço: PIER 3 SUL
+Antes: 04/12/26 22:01
+Agora: 05/12/26 00:53
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[04/12/2026 19:00:20] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: THESEUS
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 04/12/26 22:01
+Agora: 05/12/26 00:53
+Agência: ISS**
+--------------------------------------------------
