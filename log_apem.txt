@@ -21625,3 +21625,11 @@ De: PONTO ALPHA
 Para/Berço: 108
 Agência: NORTH STAR**
 --------------------------------------------------
+[04/12/2026 18:00:22] NOVA MANOBRA:
+Navio: ETHRA DIAMOND
+Manobra: SF
+Data/Hora: 05/12/26 05:30
+De: AREA 3
+Para/Berço: AREA 7
+Agência: SHIPPING PROTECTION **
+--------------------------------------------------
