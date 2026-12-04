@@ -21443,3 +21443,43 @@ De: BOIA 19-24
 Para/Berço: 101/SUL
 Agência: LBH BRASIL**
 --------------------------------------------------
+[04/12/2026 01:00:20] NOVA MANOBRA:
+Navio: WU YING STAR
+Manobra: Atracação
+Data/Hora: 04/12/26 09:32
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: ISS**
+--------------------------------------------------
+[04/12/2026 01:00:20] NOVA MANOBRA:
+Navio: MARAN MARINER
+Manobra: Atracação
+Data/Hora: 04/12/26 09:32
+De: PONTO ALPHA
+Para/Berço: PIER 3 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[04/12/2026 01:00:20] NOVA MANOBRA:
+Navio: MINERAL SLOVENSKO
+Manobra: Desatracação
+Data/Hora: 04/12/26 09:32
+De: PIER 1
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[04/12/2026 01:00:20] NOVA MANOBRA:
+Navio: XIN RUI OCEAN
+Manobra: Desatracação
+Data/Hora: 04/12/26 09:32
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[04/12/2026 01:00:20] NOVA MANOBRA:
+Navio: THESEUS
+Manobra: Desatracação
+Data/Hora: 04/12/26 09:32
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
