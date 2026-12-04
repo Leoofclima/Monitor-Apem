@@ -21419,3 +21419,19 @@ De: AREA 7B.2
 Para/Berço: ILHA DO MEDO
 Agência: SHIPPING PROTECTION **
 --------------------------------------------------
+[03/12/2026 23:30:22] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: ELKA DELPHI
+Manobra: Desatracação
+Data/Hora: 03/12/26 20:32
+De: 108
+Para/Berço: ILHA DO MEDO
+Agência: NORTH STAR**
+--------------------------------------------------
+[03/12/2026 23:30:22] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: ARACARI ARROW
+Manobra: Desatracação
+Data/Hora: 03/12/26 21:32
+De: 99
+Para/Berço: ILHA DO MEDO
+Agência: ROCHAMAR**
+--------------------------------------------------
