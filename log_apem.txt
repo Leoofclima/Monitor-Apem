@@ -21411,3 +21411,11 @@ Antes: 03/12/26 21:02
 Agora: 03/12/26 21:32
 Agência: LBH BRASIL**
 --------------------------------------------------
+[03/12/2026 22:00:29] MANOBRA CANCELADA/SUMIU (não encontrado em Navios Atracados):
+Navio: ETHRA DIAMOND
+Manobra: SS
+Data/Hora: 03/12/26 18:46
+De: AREA 7B.2
+Para/Berço: ILHA DO MEDO
+Agência: SHIPPING PROTECTION **
+--------------------------------------------------
