@@ -21435,3 +21435,11 @@ De: 99
 Para/Berço: ILHA DO MEDO
 Agência: ROCHAMAR**
 --------------------------------------------------
+[04/12/2026 00:00:23] MANOBRA CONCLUÍDA (navio atracou):
+Navio: ECO ALNIC
+Manobra: Atracação
+Data/Hora: 03/12/26 23:40 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 101/SUL
+Agência: LBH BRASIL**
+--------------------------------------------------
