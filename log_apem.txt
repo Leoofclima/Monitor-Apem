@@ -21519,3 +21519,21 @@ De: PONTO ALPHA
 Para/Berço: 108
 Agência: NORTH STAR**
 --------------------------------------------------
+[04/12/2026 10:30:25] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — MARAN MARINER permanece no fundeio
+
+Navio: MARAN MARINER
+Manobra: Atracação (cancelada)
+Previsão anterior: 04/12/26 13:53
+De: PONTO ALPHA
+Para/Berço: PIER 3 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[04/12/2026 10:30:25] DESATRACAÇÃO ADIADA (navio ainda encontrado em Navios Atracados):
+Navio: THESEUS
+Manobra: Desatracação
+Data/Hora: 04/12/26 13:53
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
