@@ -21483,3 +21483,23 @@ De: PIER 3 SUL
 Para/Berço: ILHA DO MEDO
 Agência: ISS**
 --------------------------------------------------
+[04/12/2026 03:30:18] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: THESEUS
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 04/12/26 09:32
+Agora: 04/12/26 13:53
+Agência: ISS**
+--------------------------------------------------
+[04/12/2026 03:30:18] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — MARAN MARINER permanece no fundeio
+
+Navio: MARAN MARINER
+Manobra: Atracação (cancelada)
+Previsão anterior: 04/12/26 09:32
+De: PONTO ALPHA
+Para/Berço: PIER 3 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
