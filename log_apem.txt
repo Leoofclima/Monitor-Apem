@@ -21593,3 +21593,35 @@ De: PONTO ALPHA
 Para/Berço: PIER 3 SUL
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[04/12/2026 17:00:19] NOVA MANOBRA:
+Navio: PAN MARGARET
+Manobra: Atracação
+Data/Hora: 04/12/26 22:01
+De: PONTO ALPHA
+Para/Berço: PIER 3 NORTE
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[04/12/2026 17:00:19] NOVA MANOBRA:
+Navio: TROMBETAS
+Manobra: Desatracação
+Data/Hora: 04/12/26 22:01
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
+[04/12/2026 17:00:19] NOVA MANOBRA:
+Navio: HORIZON THEONI
+Manobra: Desatracação
+Data/Hora: 04/12/26 22:31
+De: 104
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[04/12/2026 17:00:19] MANOBRA CONCLUÍDA (navio atracou):
+Navio: IONIAN NAVIGATOR
+Manobra: Atracação
+Data/Hora: 04/12/26 16:30 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: 108
+Agência: NORTH STAR**
+--------------------------------------------------
