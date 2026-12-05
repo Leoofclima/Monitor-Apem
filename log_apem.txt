@@ -21841,3 +21841,11 @@ De: BOIA 19-24
 Para/Berço: 100
 Agência: WAYPOINT (SÃO LUIS)*
 --------------------------------------------------
+[05/12/2026 11:00:25] NOVA MANOBRA:
+Navio: OCEAN NISA
+Manobra: Desatracação
+Data/Hora: 05/12/26 15:42
+De: 106
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
