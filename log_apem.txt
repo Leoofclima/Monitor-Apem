@@ -21981,3 +21981,19 @@ De: PONTO ALPHA
 Para/Berço: ALUMAR 1
 Agência: GAC**
 --------------------------------------------------
+[05/12/2026 19:30:21] NOVA MANOBRA:
+Navio: XIN YU
+Manobra: Desatracação
+Data/Hora: 06/12/26 03:12
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[05/12/2026 19:30:21] NOVA MANOBRA:
+Navio: CAMELLIA DREAM
+Manobra: Atracação
+Data/Hora: 06/12/26 03:12
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: LMA SHIPPING **
+--------------------------------------------------
