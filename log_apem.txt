@@ -21867,3 +21867,37 @@ Antes: 05/12/26 22:23
 Agora: 05/12/26 23:23
 Agência: WAYPOINT (SÃO LUIS)*
 --------------------------------------------------
+[05/12/2026 13:30:21] NOVA MANOBRA:
+Navio: MEGHNA HOPE
+Manobra: Desatracação
+Data/Hora: 05/12/26 23:23
+De: 100
+Para/Berço: ILHA DO MEDO
+Agência: FERTIMPORT - S.L **
+--------------------------------------------------
+[05/12/2026 13:30:21] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: THESEUS
+Manobra: Desatracação
+Data/Hora: 05/12/26 10:25
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[05/12/2026 13:30:21] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — YUAN ZHEN HAI permanece no fundeio
+
+Navio: YUAN ZHEN HAI
+Manobra: Atracação (cancelada)
+Previsão anterior: 05/12/26 14:42
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[05/12/2026 13:30:21] DESATRACAÇÃO ADIADA (navio ainda encontrado em Navios Atracados):
+Navio: WU YING STAR
+Manobra: Desatracação
+Data/Hora: 05/12/26 14:42
+De: PIER 1
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
