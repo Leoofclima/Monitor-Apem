@@ -21783,3 +21783,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[05/12/2026 05:30:19] MANOBRA CONCLUÍDA (navio atracou):
+Navio: XIN YU
+Manobra: Atracação
+Data/Hora: 05/12/26 04:50 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
