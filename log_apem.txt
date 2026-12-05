@@ -21817,3 +21817,11 @@ Antes: 05/12/26 10:55
 Agora: 05/12/26 14:42
 Agência: WAYPOINT (SÃO LUIS)*
 --------------------------------------------------
+[05/12/2026 09:30:27] NOVA MANOBRA:
+Navio: SUNNY VICTORY
+Manobra: Atracação
+Data/Hora: 05/12/26 15:27
+De: PONTO ALPHA
+Para/Berço: ALUMAR 1
+Agência: GAC**
+--------------------------------------------------
