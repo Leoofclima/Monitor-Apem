@@ -21973,3 +21973,11 @@ De: BOIA 19-24
 Para/Berço: 106
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[05/12/2026 18:30:27] MANOBRA CONCLUÍDA (navio atracou):
+Navio: SUNNY VICTORY
+Manobra: Atracação
+Data/Hora: 05/12/26 17:55 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: ALUMAR 1
+Agência: GAC**
+--------------------------------------------------
