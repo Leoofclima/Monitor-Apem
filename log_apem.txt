@@ -21965,3 +21965,11 @@ De: AREA 3
 Para/Berço: AREA 3
 Agência: SHIPPING PROTECTION **
 --------------------------------------------------
+[05/12/2026 18:00:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: ALFIOS
+Manobra: Atracação
+Data/Hora: 05/12/26 17:30 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 106
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
