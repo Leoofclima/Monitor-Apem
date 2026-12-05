@@ -21833,3 +21833,11 @@ De: AREA 3
 Para/Berço: AREA 3
 Agência: SHIPPING PROTECTION **
 --------------------------------------------------
+[05/12/2026 10:30:18] NOVA MANOBRA:
+Navio: UM MINATO
+Manobra: Atracação
+Data/Hora: 05/12/26 22:23
+De: BOIA 19-24
+Para/Berço: 100
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
