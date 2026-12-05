@@ -21941,3 +21941,19 @@ De: PONTO ALPHA
 Para/Berço: PIER 1
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[05/12/2026 16:30:25] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: LM ATHENA
+Manobra: Desatracação
+Data/Hora: 05/12/26 14:42
+De: 102/CENTRO
+Para/Berço: ILHA DO MEDO
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
+[05/12/2026 16:30:25] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: OCEAN NISA
+Manobra: Desatracação
+Data/Hora: 05/12/26 15:42
+De: 106
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
