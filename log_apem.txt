@@ -21755,3 +21755,23 @@ De: BOIA 19-24
 Para/Berço: 105
 Agência: NAABSA
 --------------------------------------------------
+[05/12/2026 02:30:16] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: MARAN MARINER
+Manobra: Atracação
+Berço: PIER 3 SUL
+Antes: 05/12/26 02:23
+Agora: 05/12/26 10:25
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[05/12/2026 02:30:16] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: THESEUS
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 05/12/26 02:23
+Agora: 05/12/26 10:25
+Agência: ISS**
+--------------------------------------------------
