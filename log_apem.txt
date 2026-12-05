@@ -21901,3 +21901,19 @@ De: PIER 1
 Para/Berço: ILHA DO MEDO
 Agência: ISS**
 --------------------------------------------------
+[05/12/2026 14:00:19] MANOBRA CONCLUÍDA (navio atracou):
+Navio: WOOYANG EREBOR
+Manobra: Atracação
+Data/Hora: 05/12/26 13:15 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[05/12/2026 14:00:19] MANOBRA CONCLUÍDA (navio atracou):
+Navio: MARAN MARINER
+Manobra: Atracação
+Data/Hora: 05/12/26 13:10 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
