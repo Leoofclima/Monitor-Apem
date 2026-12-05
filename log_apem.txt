@@ -21917,3 +21917,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 3 SUL
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[05/12/2026 15:30:20] NOVA MANOBRA:
+Navio: CLEAROCEAN MELODY
+Manobra: Atracação
+Data/Hora: 06/12/26 03:12
+De: BOIA 19-24
+Para/Berço: 104
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
