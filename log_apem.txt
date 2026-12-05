@@ -21687,3 +21687,31 @@ Agência: SHIPPING PROTECTION **
 --------------------------------------------------
 [04/12/2026 23:00:38] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7c96bbe84c80>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[04/12/2026 23:30:20] NOVA MANOBRA:
+Navio: LM ATHENA
+Manobra: Desatracação
+Data/Hora: 05/12/26 10:55
+De: 102/CENTRO
+Para/Berço: ILHA DO MEDO
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
+[04/12/2026 23:30:20] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: MARAN MARINER
+Manobra: Atracação
+Berço: PIER 3 SUL
+Antes: 05/12/26 00:53
+Agora: 05/12/26 02:23
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[04/12/2026 23:30:20] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: THESEUS
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 05/12/26 00:53
+Agora: 05/12/26 02:23
+Agência: ISS**
+--------------------------------------------------
