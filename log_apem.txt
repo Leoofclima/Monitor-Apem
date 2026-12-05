@@ -21685,3 +21685,5 @@ De: AREA 3
 Para/Berço: AREA 3
 Agência: SHIPPING PROTECTION **
 --------------------------------------------------
+[04/12/2026 23:00:38] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7c96bbe84c80>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
+--------------------------------------------------
