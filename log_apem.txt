@@ -21715,3 +21715,27 @@ Antes: 05/12/26 00:53
 Agora: 05/12/26 02:23
 Agência: ISS**
 --------------------------------------------------
+[05/12/2026 00:00:18] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: TROMBETAS
+Manobra: Desatracação
+Data/Hora: 04/12/26 22:01
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
+[05/12/2026 00:00:18] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: HORIZON THEONI
+Manobra: Desatracação
+Data/Hora: 04/12/26 22:31
+De: 104
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[05/12/2026 00:00:18] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: CL BEIJING
+Manobra: Desatracação
+Data/Hora: 04/12/26 22:31
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: FERTIMPORT - S.L **
+--------------------------------------------------
