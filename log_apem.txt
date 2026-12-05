@@ -21775,3 +21775,11 @@ Antes: 05/12/26 02:23
 Agora: 05/12/26 10:25
 Agência: ISS**
 --------------------------------------------------
+[05/12/2026 04:00:20] NOVA MANOBRA:
+Navio: WOOYANG EREBOR
+Manobra: Atracação
+Data/Hora: 05/12/26 10:25
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
