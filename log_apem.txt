@@ -21857,3 +21857,13 @@ De: BOIA 19-24
 Para/Berço: 106
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[05/12/2026 12:00:17] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: UM MINATO
+Manobra: Atracação
+Berço: 100
+Antes: 05/12/26 22:23
+Agora: 05/12/26 23:23
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
