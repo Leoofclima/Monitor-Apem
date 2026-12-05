@@ -21825,3 +21825,11 @@ De: PONTO ALPHA
 Para/Berço: ALUMAR 1
 Agência: GAC**
 --------------------------------------------------
+[05/12/2026 10:00:22] NOVA MANOBRA:
+Navio: ETHRA DIAMOND
+Manobra: SF
+Data/Hora: 05/12/26 15:00
+De: AREA 3
+Para/Berço: AREA 3
+Agência: SHIPPING PROTECTION **
+--------------------------------------------------
