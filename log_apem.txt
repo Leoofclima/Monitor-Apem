@@ -21739,3 +21739,19 @@ De: 105
 Para/Berço: ILHA DO MEDO
 Agência: FERTIMPORT - S.L **
 --------------------------------------------------
+[05/12/2026 00:30:22] MANOBRA CONCLUÍDA (navio atracou):
+Navio: PAN MARGARET
+Manobra: Atracação
+Data/Hora: 05/12/26 00:01 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 NORTE
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[05/12/2026 00:30:22] MANOBRA CONCLUÍDA (navio atracou):
+Navio: ASTRA N
+Manobra: Atracação
+Data/Hora: 05/12/26 00:05 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 105
+Agência: NAABSA
+--------------------------------------------------
