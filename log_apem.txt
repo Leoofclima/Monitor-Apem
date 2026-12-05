@@ -21957,3 +21957,11 @@ De: 106
 Para/Berço: ILHA DO MEDO
 Agência: ISS**
 --------------------------------------------------
+[05/12/2026 17:30:19] MANOBRA CANCELADA/SUMIU (não encontrado em Navios Atracados):
+Navio: ETHRA DIAMOND
+Manobra: SF
+Data/Hora: 05/12/26 15:00
+De: AREA 3
+Para/Berço: AREA 3
+Agência: SHIPPING PROTECTION **
+--------------------------------------------------
