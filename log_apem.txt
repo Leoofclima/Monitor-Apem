@@ -21677,3 +21677,11 @@ De: AREA 3
 Para/Berço: AREA 7
 Agência: SHIPPING PROTECTION **
 --------------------------------------------------
+[04/12/2026 22:00:17] MANOBRA CANCELADA/SUMIU (não encontrado em Navios Atracados):
+Navio: ETHRA DIAMOND
+Manobra: SF
+Data/Hora: 05/12/26 05:30
+De: AREA 3
+Para/Berço: AREA 3
+Agência: SHIPPING PROTECTION **
+--------------------------------------------------
