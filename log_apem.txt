@@ -21849,3 +21849,11 @@ De: 106
 Para/Berço: ILHA DO MEDO
 Agência: ISS**
 --------------------------------------------------
+[05/12/2026 11:30:16] NOVA MANOBRA:
+Navio: ALFIOS
+Manobra: Atracação
+Data/Hora: 05/12/26 16:12
+De: BOIA 19-24
+Para/Berço: 106
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
