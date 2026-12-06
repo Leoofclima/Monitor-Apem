@@ -22161,3 +22161,11 @@ De: 101/SUL
 Para/Berço: ILHA DO MEDO
 Agência: LBH BRASIL**
 --------------------------------------------------
+[06/12/2026 18:00:25] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: ASTRA N
+Manobra: Desatracação
+Data/Hora: 06/12/26 15:23
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: NAABSA
+--------------------------------------------------
