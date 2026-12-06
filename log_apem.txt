@@ -22153,3 +22153,11 @@ De: PIER 3 NORTE
 Para/Berço: ILHA DO MEDO
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[06/12/2026 17:00:14] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: ECO ALNIC
+Manobra: Desatracação
+Data/Hora: 06/12/26 15:23
+De: 101/SUL
+Para/Berço: ILHA DO MEDO
+Agência: LBH BRASIL**
+--------------------------------------------------
