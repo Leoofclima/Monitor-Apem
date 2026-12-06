@@ -22089,3 +22089,11 @@ De: 105
 Para/Berço: ILHA DO MEDO
 Agência: NAABSA
 --------------------------------------------------
+[06/12/2026 12:30:19] NOVA MANOBRA:
+Navio: OSCAR NIEMEYER
+Manobra: Atracação
+Data/Hora: 07/12/26 11:57
+De: BOIA 19-24
+Para/Berço: 102/CENTRO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
