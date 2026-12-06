@@ -22073,3 +22073,11 @@ De: 101/SUL
 Para/Berço: ILHA DO MEDO
 Agência: LBH BRASIL**
 --------------------------------------------------
+[06/12/2026 09:30:21] DESATRACAÇÃO ADIADA (navio ainda encontrado em Navios Atracados):
+Navio: ASTRA N
+Manobra: Desatracação
+Data/Hora: 06/12/26 11:42
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: NAABSA
+--------------------------------------------------
