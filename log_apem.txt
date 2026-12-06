@@ -22137,3 +22137,11 @@ De: PONTO ALPHA
 Para/Berço: ALUMAR 2
 Agência: WILSON SONS **
 --------------------------------------------------
+[06/12/2026 16:00:18] NOVA MANOBRA:
+Navio: PHOENIX II
+Manobra: Atracação
+Data/Hora: 06/12/26 23:10
+De: PONTO ALPHA
+Para/Berço: 106
+Agência: NORTH STAR**
+--------------------------------------------------
