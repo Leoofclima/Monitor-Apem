@@ -22057,3 +22057,11 @@ De: BOIA 19-24
 Para/Berço: 100
 Agência: WAYPOINT (SÃO LUIS)*
 --------------------------------------------------
+[06/12/2026 06:00:18] MANOBRA CONCLUÍDA (navio atracou):
+Navio: CLEAROCEAN MELODY
+Manobra: Atracação
+Data/Hora: 06/12/26 05:00 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: 104
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
