@@ -22081,3 +22081,11 @@ De: 105
 Para/Berço: ILHA DO MEDO
 Agência: NAABSA
 --------------------------------------------------
+[06/12/2026 10:00:18] NOVA MANOBRA:
+Navio: ASTRA N
+Manobra: Desatracação
+Data/Hora: 06/12/26 15:23
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: NAABSA
+--------------------------------------------------
