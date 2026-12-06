@@ -22041,3 +22041,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 1
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[06/12/2026 03:00:19] NOVA MANOBRA:
+Navio: ASTRA N
+Manobra: Desatracação
+Data/Hora: 06/12/26 11:42
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: NAABSA
+--------------------------------------------------
