@@ -22145,3 +22145,11 @@ De: PONTO ALPHA
 Para/Berço: 106
 Agência: NORTH STAR**
 --------------------------------------------------
+[06/12/2026 16:30:18] NOVA MANOBRA:
+Navio: PAN MARGARET
+Manobra: Desatracação
+Data/Hora: 06/12/26 23:40
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
