@@ -22065,3 +22065,11 @@ De: PONTO ALPHA
 Para/Berço: 104
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[06/12/2026 09:00:28] NOVA MANOBRA:
+Navio: ECO ALNIC
+Manobra: Desatracação
+Data/Hora: 06/12/26 15:23
+De: 101/SUL
+Para/Berço: ILHA DO MEDO
+Agência: LBH BRASIL**
+--------------------------------------------------
