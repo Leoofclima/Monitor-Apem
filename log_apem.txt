@@ -22033,3 +22033,11 @@ De: 100
 Para/Berço: ILHA DO MEDO
 Agência: FERTIMPORT - S.L **
 --------------------------------------------------
+[06/12/2026 02:00:18] MANOBRA CONCLUÍDA (navio atracou):
+Navio: YUAN ZHEN HAI
+Manobra: Atracação
+Data/Hora: 06/12/26 01:20 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
