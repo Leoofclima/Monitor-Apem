@@ -21997,3 +21997,39 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[06/12/2026 01:30:21] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: XIN YU
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 06/12/26 03:12
+Agora: 06/12/26 10:42
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[06/12/2026 01:30:21] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: CAMELLIA DREAM
+Manobra: Atracação
+Berço: PIER 4 NORTE
+Antes: 06/12/26 03:12
+Agora: 06/12/26 11:12
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[06/12/2026 01:30:21] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: WU YING STAR
+Manobra: Desatracação
+Data/Hora: 05/12/26 22:53
+De: PIER 1
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[06/12/2026 01:30:21] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: MEGHNA HOPE
+Manobra: Desatracação
+Data/Hora: 05/12/26 23:23
+De: 100
+Para/Berço: ILHA DO MEDO
+Agência: FERTIMPORT - S.L **
+--------------------------------------------------
