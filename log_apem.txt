@@ -22373,3 +22373,35 @@ De: PIER 4 NORTE
 Para/Berço: ILHA DO MEDO
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[07/12/2026 19:00:19] NOVA MANOBRA:
+Navio: SUNNY VICTORY
+Manobra: Desatracação
+Data/Hora: 08/12/26 01:04
+De: ALUMAR 1
+Para/Berço: ILHA DO MEDO
+Agência: GAC**
+--------------------------------------------------
+[07/12/2026 19:00:19] NOVA MANOBRA:
+Navio: CLEAN JUSTICE
+Manobra: Atracação
+Data/Hora: 08/12/26 05:23
+De: PONTO ALPHA
+Para/Berço: ALUMAR 1
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[07/12/2026 19:00:19] MANOBRA CONCLUÍDA (navio atracou):
+Navio: SHIN SUMA
+Manobra: Atracação
+Data/Hora: 07/12/26 18:05 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: LACHMANN**
+--------------------------------------------------
+[07/12/2026 19:00:19] MANOBRA CONCLUÍDA (navio atracou):
+Navio: YASA RUBY
+Manobra: Atracação
+Data/Hora: 07/12/26 18:00 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 105
+Agência: ORION RODOS**
+--------------------------------------------------
