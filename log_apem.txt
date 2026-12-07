@@ -22291,3 +22291,21 @@ De: PONTO ALPHA
 Para/Berço: ALUMAR 2
 Agência: WILSON SONS **
 --------------------------------------------------
+[07/12/2026 11:30:23] NOVA MANOBRA:
+Navio: YASA RUBY
+Manobra: Atracação
+Data/Hora: 07/12/26 16:04
+De: BOIA 19-24
+Para/Berço: 105
+Agência: ORION RODOS**
+--------------------------------------------------
+[07/12/2026 11:30:23] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — OSCAR NIEMEYER permanece no fundeio
+
+Navio: OSCAR NIEMEYER
+Manobra: Atracação (cancelada)
+Previsão anterior: 07/12/26 11:57
+De: BOIA 19-24
+Para/Berço: 102/CENTRO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
