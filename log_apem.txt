@@ -22201,3 +22201,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 3 SUL
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[06/12/2026 22:00:23] NOVA MANOBRA:
+Navio: CHANG SHOU STAR
+Manobra: Atracação
+Data/Hora: 07/12/26 03:57
+De: PONTO ALPHA
+Para/Berço: PIER 3 NORTE
+Agência: ISS**
+--------------------------------------------------
