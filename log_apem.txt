@@ -22235,3 +22235,11 @@ De: PIER 3 NORTE
 Para/Berço: ILHA DO MEDO
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[07/12/2026 02:00:22] MANOBRA CONCLUÍDA (navio atracou):
+Navio: PHOENIX II
+Manobra: Atracação
+Data/Hora: 07/12/26 01:10 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 106
+Agência: NORTH STAR**
+--------------------------------------------------
