@@ -22185,3 +22185,19 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: ISS**
 --------------------------------------------------
+[06/12/2026 21:30:22] NOVA MANOBRA:
+Navio: MARAN MARINER
+Manobra: Desatracação
+Data/Hora: 07/12/26 03:57
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[06/12/2026 21:30:22] NOVA MANOBRA:
+Navio: BERGE MERU
+Manobra: Atracação
+Data/Hora: 07/12/26 03:57
+De: PONTO ALPHA
+Para/Berço: PIER 3 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
