@@ -22357,3 +22357,19 @@ De: BOIA 19-24
 Para/Berço: 102/CENTRO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[07/12/2026 18:00:19] NOVA MANOBRA:
+Navio: HORIZON THEANO
+Manobra: Atracação
+Data/Hora: 08/12/26 18:14
+De: BOIA 19-24
+Para/Berço: 106
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[07/12/2026 18:00:19] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: CAMELLIA DREAM
+Manobra: Desatracação
+Data/Hora: 07/12/26 16:04
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
