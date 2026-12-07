@@ -22243,3 +22243,11 @@ De: BOIA 19-24
 Para/Berço: 106
 Agência: NORTH STAR**
 --------------------------------------------------
+[07/12/2026 03:30:15] MANOBRA CONCLUÍDA (navio atracou):
+Navio: FIRST ROBIN
+Manobra: Atracação
+Data/Hora: 07/12/26 02:30 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: ISS**
+--------------------------------------------------
