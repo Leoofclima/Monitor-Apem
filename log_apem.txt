@@ -22251,3 +22251,43 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: ISS**
 --------------------------------------------------
+[07/12/2026 08:00:15] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: MARAN MARINER
+Manobra: Desatracação
+Data/Hora: 07/12/26 03:57
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[07/12/2026 08:00:15] MANOBRA CONCLUÍDA (navio atracou):
+Navio: BERGE MERU
+Manobra: Atracação
+Data/Hora: 07/12/26 06:05 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[07/12/2026 08:00:15] MANOBRA CONCLUÍDA (navio atracou):
+Navio: CHANG SHOU STAR
+Manobra: Atracação
+Data/Hora: 07/12/26 06:15 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 NORTE
+Agência: ISS**
+--------------------------------------------------
+[07/12/2026 08:00:15] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: FORTE DE SAO FELIPE
+Manobra: Desatracação
+Data/Hora: 07/12/26 04:12
+De: ALUMAR 2
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
+[07/12/2026 08:00:15] MANOBRA CONCLUÍDA (navio atracou):
+Navio: GLORY TOM
+Manobra: Atracação
+Data/Hora: 07/12/26 07:30 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: ALUMAR 2
+Agência: WILSON SONS **
+--------------------------------------------------
