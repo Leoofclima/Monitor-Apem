@@ -22615,3 +22615,27 @@ De: BOIA 19-24
 Para/Berço: ALUMAR 1
 Agência: WILSON SONS **
 --------------------------------------------------
+[08/12/2026 19:30:20] MANOBRA CONCLUÍDA (navio atracou):
+Navio: OSCAR NIEMEYER
+Manobra: Atracação
+Data/Hora: 08/12/26 18:25 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 102/CENTRO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[08/12/2026 19:30:20] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: GLORY TOM
+Manobra: Desatracação
+Data/Hora: 08/12/26 16:59
+De: ALUMAR 2
+Para/Berço: ILHA DO MEDO
+Agência: WILSON SONS **
+--------------------------------------------------
+[08/12/2026 19:30:20] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: PHOENIX II
+Manobra: Desatracação
+Data/Hora: 08/12/26 17:44
+De: 106
+Para/Berço: ILHA DO MEDO
+Agência: NORTH STAR**
+--------------------------------------------------
