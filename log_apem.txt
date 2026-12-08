@@ -22583,3 +22583,19 @@ De: BOIA 19-24
 Para/Berço: 104
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[08/12/2026 18:00:24] NOVA MANOBRA:
+Navio: NGM GLORY
+Manobra: Desatracação
+Data/Hora: 09/12/26 05:12
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[08/12/2026 18:00:24] NOVA MANOBRA:
+Navio: GLOBAL DREAM
+Manobra: Atracação
+Data/Hora: 09/12/26 05:12
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
