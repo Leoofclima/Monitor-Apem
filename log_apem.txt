@@ -22599,3 +22599,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[08/12/2026 18:30:25] NOVA MANOBRA:
+Navio: CLEAN JUSTICE
+Manobra: Desatracação
+Data/Hora: 09/12/26 06:27
+De: ALUMAR 1
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
