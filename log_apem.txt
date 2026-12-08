@@ -22479,3 +22479,19 @@ De: 108
 Para/Berço: ILHA DO MEDO
 Agência: NORTH STAR**
 --------------------------------------------------
+[08/12/2026 04:00:17] MANOBRA CONCLUÍDA (navio atracou):
+Navio: EREIKOUSSA
+Manobra: Atracação
+Data/Hora: 08/12/26 02:55 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[08/12/2026 04:00:17] MANOBRA CONCLUÍDA (navio atracou):
+Navio: NGM GLORY
+Manobra: Atracação
+Data/Hora: 08/12/26 03:00 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
