@@ -22439,3 +22439,35 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[08/12/2026 02:30:20] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: FIRST ROBIN
+Manobra: Desatracação
+Data/Hora: 07/12/26 23:49
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[08/12/2026 02:30:20] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: YUAN ZHEN HAI
+Manobra: Desatracação
+Data/Hora: 08/12/26 00:19
+De: PIER 1
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[08/12/2026 02:30:20] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: UM MINATO
+Manobra: Desatracação
+Data/Hora: 08/12/26 00:49
+De: 100
+Para/Berço: ILHA DO MEDO
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
+[08/12/2026 02:30:20] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: SUNNY VICTORY
+Manobra: Desatracação
+Data/Hora: 08/12/26 01:04
+De: ALUMAR 1
+Para/Berço: ILHA DO MEDO
+Agência: GAC**
+--------------------------------------------------
