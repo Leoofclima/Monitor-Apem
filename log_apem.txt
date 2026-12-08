@@ -22511,3 +22511,19 @@ De: 108
 Para/Berço: ILHA DO MEDO
 Agência: NORTH STAR**
 --------------------------------------------------
+[08/12/2026 11:00:20] NOVA MANOBRA:
+Navio: PHOENIX II
+Manobra: Desatracação
+Data/Hora: 08/12/26 17:44
+De: 106
+Para/Berço: ILHA DO MEDO
+Agência: NORTH STAR**
+--------------------------------------------------
+[08/12/2026 11:00:20] NOVA MANOBRA:
+Navio: HORIZON EKAVI
+Manobra: Atracação
+Data/Hora: 08/12/26 18:14
+De: BOIA 19-24
+Para/Berço: 108
+Agência: NORTH STAR**
+--------------------------------------------------
