@@ -22527,3 +22527,19 @@ De: BOIA 19-24
 Para/Berço: 108
 Agência: NORTH STAR**
 --------------------------------------------------
+[08/12/2026 12:30:19] NOVA MANOBRA:
+Navio: GLORY TOM
+Manobra: Desatracação
+Data/Hora: 08/12/26 16:59
+De: ALUMAR 2
+Para/Berço: ILHA DO MEDO
+Agência: WILSON SONS **
+--------------------------------------------------
+[08/12/2026 12:30:19] NOVA MANOBRA:
+Navio: AMAZON COURAGE
+Manobra: Atracação
+Data/Hora: 08/12/26 17:29
+De: PONTO ALPHA
+Para/Berço: ALUMAR 2
+Agência: ORION RODOS**
+--------------------------------------------------
