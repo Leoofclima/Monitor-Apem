@@ -22703,3 +22703,27 @@ De: PIER 1
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[09/12/2026 07:30:19] NOVA MANOBRA:
+Navio: LOXANDRA
+Manobra: Atracação
+Data/Hora: 09/12/26 13:08
+De: BOIA 19-24
+Para/Berço: PIER 3 NORTE
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[09/12/2026 07:30:19] NOVA MANOBRA:
+Navio: CHANG SHOU STAR
+Manobra: Desatracação
+Data/Hora: 09/12/26 13:08
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[09/12/2026 07:30:19] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: NGM GLORY
+Manobra: Desatracação
+Data/Hora: 09/12/26 05:12
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
