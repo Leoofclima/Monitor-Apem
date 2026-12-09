@@ -22875,3 +22875,11 @@ De: PONTO ALPHA
 Para/Berço: 104
 Agência: GAC**
 --------------------------------------------------
+[09/12/2026 19:30:20] NOVA MANOBRA:
+Navio: PACIFIC SEAGULL
+Manobra: Atracação
+Data/Hora: 10/12/26 05:49
+De: PONTO ALPHA
+Para/Berço: 101/SUL
+Agência: ORION RODOS**
+--------------------------------------------------
