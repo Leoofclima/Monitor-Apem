@@ -124,6 +124,22 @@
 
   .toolbar button:hover{ border-color:var(--brass); color:var(--brass); }
 
+  .toolbar-check{
+    display:flex;
+    align-items:center;
+    gap:7px;
+    border:1px solid var(--line);
+    color:var(--text);
+    font-family:'JetBrains Mono', monospace;
+    font-size:11px;
+    padding:5px 10px;
+    border-radius:2px;
+    cursor:pointer;
+    user-select:none;
+  }
+  .toolbar-check:hover{ border-color:var(--brass); }
+  .toolbar-check input{ width:14px; height:14px; margin:0; accent-color:#45B26B; cursor:pointer; }
+
   .layout{
     flex:1;
     display:grid;
@@ -443,6 +459,7 @@
   </div>
 
   <div class="toolbar">
+    <label class="toolbar-check"><input type="checkbox" id="chk-rota" checked> Mostrar rota</label>
     <button id="btn-toggle-mapa">Ocultar mapa</button>
     <button id="btn-copiar">Copiar lista</button>
     <button id="btn-toggle-em-breve">Ocultar "atracando em breve" no mapa</button>
@@ -453,10 +470,11 @@
 
     <div class="sidebar">
       <div class="sidebar-header">
-        <div class="sidebar-title">Rota sugerida</div>
+        <div class="sidebar-title" id="rota-titulo">Rota sugerida</div>
         <div class="sidebar-sub" id="rota-sub">Equilíbrio entre distância e tempo restante de fundeio</div>
 
-        <div class="filtro-datas">
+        <!-- Filtro de datas oculto por enquanto. Para reativar, apague o style="display:none". -->
+        <div class="filtro-datas" style="display:none;">
           <label>Saída
             <input type="datetime-local" id="data-saida">
           </label>
@@ -517,6 +535,9 @@ const LIMITE_DESATUALIZADO_MIN = 25; // avisa se não atualizar há mais que iss
 
 let mapaGlobal = null;
 let camadaRota = null;
+let marcadorBase = null;
+let rotaVisivel = false; // padrão: rota desligada; só liga se a pessoa marcou "Mostrar rota"
+try{ rotaVisivel = localStorage.getItem('sentinela_rota') === 'on'; }catch(e){}
 let camadaEmBreve = null;
 let marcadoresPorNome = {};
 let dadosAtuais = null;
@@ -883,9 +904,9 @@ function inicializarMapa(dados){
     iconSize: [14, 14],
     iconAnchor: [7, 7],
   });
-  L.marker([dados.base.lat, dados.base.lon], { icon: iconeBase })
-    .addTo(mapaGlobal)
+  marcadorBase = L.marker([dados.base.lat, dados.base.lon], { icon: iconeBase })
     .bindPopup(`<b>${dados.base.nome}</b><br>Ponto de partida`);
+  if (rotaVisivel) marcadorBase.addTo(mapaGlobal);
 
   camadaRota = L.layerGroup().addTo(mapaGlobal);
   camadaEmBreve = L.layerGroup().addTo(mapaGlobal);
@@ -904,7 +925,7 @@ function iconeNavio(cor, corBorda){
 // Ângulo (graus) para a proa do ícone apontar para a base.
 // O desenho original tem a proa para baixo, por isso o "- 90".
 function anguloParaBase(lat, lon){
-  if (!dadosAtuais || !dadosAtuais.base) return 0;
+  if (!rotaVisivel || !dadosAtuais || !dadosAtuais.base) return 0;
   const dx = (dadosAtuais.base.lon - lon) * Math.cos(lat * Math.PI / 180);
   const dy = -(dadosAtuais.base.lat - lat); // na tela o y cresce para baixo
   return Math.atan2(dy, dx) * 180 / Math.PI - 90;
@@ -938,7 +959,9 @@ function desenharRota(listaNavios){
   marcadoresPorNome = {};
 
   let pontosRota = [];
-  if (listaNavios.length > 0){
+  if (!rotaVisivel){
+    pontosRota = [];
+  } else if (listaNavios.length > 0){
     const primeiro = listaNavios[0];
     pontosRota = pontosViaCanal(dadosAtuais.base.lat, dadosAtuais.base.lon, primeiro.lat, primeiro.lon);
   } else {
@@ -959,17 +982,17 @@ function desenharRota(listaNavios){
         `Agência: ${navio.agencia || '—'}<br>` +
         `IMO: ${navio.imo || '—'}<br>` +
         `${textoUrgencia(navio.tempo_restante_horas)}<br>` +
-        `${navio.distancia_trecho_km} km do ponto anterior<br>` +
+        (navio.distancia_trecho_km != null ? `${navio.distancia_trecho_km} km do ponto anterior<br>` : '') +
         `<a class="popup-link" href="${linkMarineTraffic(navio)}" target="_blank" rel="noopener">Ver ao vivo no MarineTraffic ↗</a>`
       );
 
     marcadoresPorNome[navio.nome] = marcador;
-    if (indice > 0){
+    if (indice > 0 || !rotaVisivel){
       pontosRota.push([navio.lat, navio.lon]);
     }
   });
 
-  if (pontosRota.length > 1){
+  if (rotaVisivel && pontosRota.length > 1){
     L.polyline(pontosRota, { color: '#45B26B', weight: 2, opacity: 0.7, dashArray: '6 6' }).addTo(camadaRota);
   }
 
@@ -1049,7 +1072,7 @@ function montarListaRota(listaNavios){
           ${navio.nome}
         </div>
         <div class="rota-meta">
-          <span>${navio.distancia_trecho_km} km</span>
+          ${navio.distancia_trecho_km != null ? `<span>${navio.distancia_trecho_km} km</span>` : ''}
           <span class="${classeUrgencia(navio.tempo_restante_horas)}">${textoUrgencia(navio.tempo_restante_horas)}</span>
         </div>
         ${formatarAvisoRetorno(navio)}
@@ -1149,7 +1172,14 @@ function atualizarSelecaoInfo(){
 
 function recalcularRota(){
   const escolhidos = poolAtual.filter((n) => selecionados.has(n.nome));
-  ultimaRotaCalculada = montarRotaCliente(dadosAtuais.base.lat, dadosAtuais.base.lon, escolhidos);
+  if (rotaVisivel){
+    ultimaRotaCalculada = montarRotaCliente(dadosAtuais.base.lat, dadosAtuais.base.lon, escolhidos);
+  } else {
+    // Sem rota: lista pelo tempo que falta para atracar (quem sai antes primeiro; sem previsão por último)
+    ultimaRotaCalculada = escolhidos
+      .map((n) => ({ ...n, distancia_trecho_km: null }))
+      .sort((a, b) => (a.tempo_restante_horas ?? Infinity) - (b.tempo_restante_horas ?? Infinity));
+  }
   desenharRota(ultimaRotaCalculada);
   montarListaRota(ultimaRotaCalculada);
 }
@@ -1193,9 +1223,9 @@ function copiarLista(){
     return;
   }
   const linhas = ultimaRotaCalculada.map((n, i) =>
-    `${i + 1}. ${n.nome} — ${n.distancia_trecho_km} km — ${textoUrgencia(n.tempo_restante_horas)}`
+    `${i + 1}. ${n.nome}${n.distancia_trecho_km != null ? ` — ${n.distancia_trecho_km} km` : ''} — ${textoUrgencia(n.tempo_restante_horas)}`
   );
-  const texto = `Rota sugerida — Sentinela do Porto (${dadosAtuais.atualizado_em})\n\n${linhas.join('\n')}`;
+  const texto = `${rotaVisivel ? 'Rota sugerida' : 'Navios fundeados'} — Sentinela do Porto (${dadosAtuais.atualizado_em})\n\n${linhas.join('\n')}`;
   navigator.clipboard.writeText(texto).then(() => {
     const btn = document.getElementById('btn-copiar');
     const original = btn.textContent;
@@ -1211,6 +1241,25 @@ function alternarMapa(){
   if (!mapaOculto && mapaGlobal){
     setTimeout(() => mapaGlobal.invalidateSize(), 200);
   }
+}
+
+function aplicarTextosRota(){
+  document.getElementById('rota-titulo').textContent = rotaVisivel ? 'Rota sugerida' : 'Navios fundeados';
+  document.getElementById('rota-sub').textContent = rotaVisivel
+    ? 'Equilíbrio entre distância e tempo restante de fundeio'
+    : 'Ordenados pelo tempo que falta para atracar';
+  document.getElementById('base-info').textContent = rotaVisivel
+    ? `Rota de Fundeio · Base: ${dadosAtuais.base.nome}`
+    : 'Navios fundeados';
+}
+
+function alternarRota(){
+  rotaVisivel = document.getElementById('chk-rota').checked;
+  try{ localStorage.setItem('sentinela_rota', rotaVisivel ? 'on' : 'off'); }catch(e){}
+  if (rotaVisivel) marcadorBase.addTo(mapaGlobal);
+  else mapaGlobal.removeLayer(marcadorBase);
+  aplicarTextosRota();
+  recalcularRota();
 }
 
 function alternarEmBreve(){
@@ -1229,7 +1278,7 @@ function alternarEmBreve(){
 
 function renderizarTudo(){
   document.getElementById('atualizado-em').textContent = dadosAtuais.atualizado_em || '—';
-  document.getElementById('base-info').textContent = `Rota de Fundeio · Base: ${dadosAtuais.base.nome}`;
+  aplicarTextosRota();
   checarDadosDesatualizados();
 
   poolAtual = (dadosAtuais.rota_sugerida || []).slice();
@@ -1289,6 +1338,8 @@ async function atualizarPeriodicamente(){
   });
   document.getElementById('btn-toggle-mapa').addEventListener('click', alternarMapa);
   document.getElementById('btn-toggle-em-breve').addEventListener('click', alternarEmBreve);
+  document.getElementById('chk-rota').checked = rotaVisivel;
+  document.getElementById('chk-rota').addEventListener('change', alternarRota);
   document.getElementById('btn-copiar').addEventListener('click', copiarLista);
 
   setInterval(atualizarPeriodicamente, ATUALIZACAO_INTERVALO_MS);
