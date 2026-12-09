@@ -22803,3 +22803,19 @@ Antes: 09/12/26 18:47
 Agora: 09/12/26 17:17
 Agência: LBH BRASIL**
 --------------------------------------------------
+[09/12/2026 13:00:20] NOVA MANOBRA:
+Navio: IOANNIS ZAFIRAKIS
+Manobra: Desatracação
+Data/Hora: 10/12/26 02:10
+De: 104
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[09/12/2026 13:00:20] NOVA MANOBRA:
+Navio: HORIZON THEANO
+Manobra: Desatracação
+Data/Hora: 10/12/26 13:19
+De: 106
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------

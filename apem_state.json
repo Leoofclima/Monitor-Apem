@@ -6,5 +6,7 @@
   "AGILITY DIVA | 09/12/26 | 13:38 | EA | 103/NORTE": "Navio: AGILITY DIVA\nManobra: Atracação\nData/Hora: 09/12/26 13:38\nDe: PONTO ALPHA\nPara/Berço: 103/NORTE\nAgência: ORION RODOS**",
   "SAN NICOLAS | 09/12/26 | 17:17 | EA | 100": "Navio: SAN NICOLAS\nManobra: Atracação\nData/Hora: 09/12/26 17:17\nDe: BOIA 19-24\nPara/Berço: 100\nAgência: LBH BRASIL**",
   "ASL LOONG | 09/12/26 | 17:17 | EA | PIER 3 SUL": "Navio: ASL LOONG\nManobra: Atracação\nData/Hora: 09/12/26 17:17\nDe: PONTO ALPHA\nPara/Berço: PIER 3 SUL\nAgência: LMA SHIPPING **",
-  "BERGE MERU | 09/12/26 | 17:17 | DS | ILHA DO MEDO": "Navio: BERGE MERU\nManobra: Desatracação\nData/Hora: 09/12/26 17:17\nDe: PIER 3 SUL\nPara/Berço: ILHA DO MEDO\nAgência: LMA SHIPPING **"
+  "BERGE MERU | 09/12/26 | 17:17 | DS | ILHA DO MEDO": "Navio: BERGE MERU\nManobra: Desatracação\nData/Hora: 09/12/26 17:17\nDe: PIER 3 SUL\nPara/Berço: ILHA DO MEDO\nAgência: LMA SHIPPING **",
+  "IOANNIS ZAFIRAKIS | 10/12/26 | 02:10 | DS | ILHA DO MEDO": "Navio: IOANNIS ZAFIRAKIS\nManobra: Desatracação\nData/Hora: 10/12/26 02:10\nDe: 104\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
+  "HORIZON THEANO | 10/12/26 | 13:19 | DS | ILHA DO MEDO": "Navio: HORIZON THEANO\nManobra: Desatracação\nData/Hora: 10/12/26 13:19\nDe: 106\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**"
 }
