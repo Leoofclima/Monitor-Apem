@@ -22793,3 +22793,13 @@ De: BOIA 19-24
 Para/Berço: 100
 Agência: LBH BRASIL**
 --------------------------------------------------
+[09/12/2026 12:30:19] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: SAN NICOLAS
+Manobra: Atracação
+Berço: 100
+Antes: 09/12/26 18:47
+Agora: 09/12/26 17:17
+Agência: LBH BRASIL**
+--------------------------------------------------
