@@ -22663,3 +22663,27 @@ De: BOIA 19-24
 Para/Berço: 106
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[09/12/2026 03:30:24] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: SHIN SUMA
+Manobra: Desatracação
+Data/Hora: 09/12/26 00:31
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: LACHMANN**
+--------------------------------------------------
+[09/12/2026 03:30:24] MANOBRA CONCLUÍDA (navio atracou):
+Navio: IOANNIS ZAFIRAKIS
+Manobra: Atracação
+Data/Hora: 09/12/26 03:00 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 104
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[09/12/2026 03:30:24] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: CLEAROCEAN MELODY
+Manobra: Desatracação
+Data/Hora: 09/12/26 01:31
+De: 104
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
