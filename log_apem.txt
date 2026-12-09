@@ -22695,3 +22695,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: WILSON SONS **
 --------------------------------------------------
+[09/12/2026 07:00:22] NOVA MANOBRA:
+Navio: EREIKOUSSA
+Manobra: Desatracação
+Data/Hora: 09/12/26 13:08
+De: PIER 1
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
