@@ -22759,3 +22759,19 @@ De: ALUMAR 1
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[09/12/2026 10:30:22] NOVA MANOBRA:
+Navio: AGILITY DIVA
+Manobra: Atracação
+Data/Hora: 09/12/26 13:38
+De: PONTO ALPHA
+Para/Berço: 103/NORTE
+Agência: ORION RODOS**
+--------------------------------------------------
+[09/12/2026 10:30:22] MANOBRA CONCLUÍDA (navio atracou):
+Navio: ATAYAL MARINER
+Manobra: Atracação
+Data/Hora: 09/12/26 09:45 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: ALUMAR 1
+Agência: WILSON SONS **
+--------------------------------------------------
