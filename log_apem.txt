@@ -22819,3 +22819,51 @@ De: 106
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[09/12/2026 17:30:26] NOVA MANOBRA:
+Navio: OSCAR NIEMEYER
+Manobra: Desatracação
+Data/Hora: 10/12/26 02:10
+De: 102/CENTRO
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[09/12/2026 17:30:26] MANOBRA CONCLUÍDA (navio atracou):
+Navio: LOXANDRA
+Manobra: Atracação
+Data/Hora: 09/12/26 15:15 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: PIER 3 NORTE
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[09/12/2026 17:30:26] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: CHANG SHOU STAR
+Manobra: Desatracação
+Data/Hora: 09/12/26 13:08
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[09/12/2026 17:30:26] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: EREIKOUSSA
+Manobra: Desatracação
+Data/Hora: 09/12/26 13:08
+De: PIER 1
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[09/12/2026 17:30:26] MANOBRA CONCLUÍDA (navio atracou):
+Navio: GRANDIS
+Manobra: Atracação
+Data/Hora: 09/12/26 15:30 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 99
+Agência: WILSON SONS **
+--------------------------------------------------
+[09/12/2026 17:30:26] MANOBRA CONCLUÍDA (navio atracou):
+Navio: AGILITY DIVA
+Manobra: Atracação
+Data/Hora: 09/12/26 15:10 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: 103/NORTE
+Agência: ORION RODOS**
+--------------------------------------------------
