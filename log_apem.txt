@@ -22867,3 +22867,11 @@ De: PONTO ALPHA
 Para/Berço: 103/NORTE
 Agência: ORION RODOS**
 --------------------------------------------------
+[09/12/2026 18:00:24] NOVA MANOBRA:
+Navio: CEDAR EXPRESS
+Manobra: Atracação
+Data/Hora: 10/12/26 02:10
+De: PONTO ALPHA
+Para/Berço: 104
+Agência: GAC**
+--------------------------------------------------
