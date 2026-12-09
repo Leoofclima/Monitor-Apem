@@ -299,6 +299,32 @@
 
   .area-bolinha{ width:7px; height:7px; border-radius:50%; flex-shrink:0; }
 
+  .filtro-status{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+    padding:10px 18px;
+    border-bottom:1px solid var(--line);
+  }
+  .filtro-status button{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    background:transparent;
+    border:1px solid var(--line);
+    color:var(--muted);
+    font-family:'JetBrains Mono', monospace;
+    font-size:10.5px;
+    padding:4px 8px;
+    border-radius:12px;
+    cursor:pointer;
+    transition:border-color 0.15s, color 0.15s;
+  }
+  .filtro-status button:hover{ color:var(--text); }
+  .filtro-status button.ativo{ color:var(--text); border-color:var(--brass); background:rgba(69,178,107,0.08); }
+  .filtro-status .bola{ width:8px; height:8px; border-radius:50%; flex-shrink:0; }
+  .filtro-status .qtd{ color:var(--muted); }
+
   .rota-meta{
     font-size:11px;
     color:var(--muted);
@@ -489,6 +515,8 @@
         </div>
       </div>
 
+      <div class="filtro-status" id="filtro-status"></div>
+
       <div class="selecao-linha">
         <span id="selecao-info">0 selecionados</span>
         <span>
@@ -531,7 +559,7 @@ const DADOS_DEMO = {
 };
 
 const ATUALIZACAO_INTERVALO_MS = 5 * 60 * 1000; // recarrega os dados a cada 5 min
-const LIMITE_DESATUALIZADO_MIN = 25; // avisa se não atualizar há mais que isso
+const LIMITE_DESATUALIZADO_MIN = 40; // avisa se não atualizar há mais que isso
 
 let mapaGlobal = null;
 let camadaRota = null;
@@ -733,7 +761,8 @@ function aplicarAnotacoesNaTela(){
     }
     return;
   }
-  montarListaRota(ultimaRotaCalculada);
+  if (filtroStatus) recalcularRota();
+  else { montarListaRota(ultimaRotaCalculada); montarFiltroStatus(); }
 }
 
 // ---------- utilidades ----------
@@ -750,6 +779,14 @@ function corUrgencia(horas){
   if (horas <= 3) return "#C1543F";
   if (horas <= 12) return "#45B26B";
   return "#4C9A6A";
+}
+
+function textoFundeadoHa(horas){
+  if (horas === null || horas === undefined || isNaN(horas)) return '';
+  if (horas < 1) return 'chegou agora';
+  if (horas < 24) return `fundeado há ${Math.round(horas)}h`;
+  const dias = Math.floor(horas / 24);
+  return `fundeado há ${dias}d`;
 }
 
 function textoUrgencia(horas){
@@ -979,6 +1016,7 @@ function desenharRota(listaNavios){
         `<b>${numeroExibido}. ${navio.nome}</b><br>` +
         `Status: <b style="color:${CORES_STATUS[statusNavio]}">${rotuloStatus(statusNavio)}</b><br>` +
         `Área: ${navio.area || '—'}<br>` +
+        (navio.data_fundeio ? `Chegou ao fundeio: ${navio.data_fundeio} ${navio.hora_fundeio || ''}<br>` : '') +
         `Agência: ${navio.agencia || '—'}<br>` +
         `IMO: ${navio.imo || '—'}<br>` +
         `${textoUrgencia(navio.tempo_restante_horas)}<br>` +
@@ -997,7 +1035,7 @@ function desenharRota(listaNavios){
   }
 
   if (pontosRota.length > 0 && !mapaOculto){
-    mapaGlobal.fitBounds(pontosRota, { padding: [30, 30] });
+    mapaGlobal.fitBounds(pontosRota, { padding: [30, 30], maxZoom: 13 });
   }
 }
 
@@ -1041,7 +1079,8 @@ function montarListaRota(listaNavios){
   lista.innerHTML = '';
 
   if (listaNavios.length === 0){
-    lista.innerHTML = `<div style="padding:16px 18px; color:var(--muted); font-size:12.5px;">Nenhum navio selecionado para esse período.</div>`;
+    const msg = filtroStatus ? 'Nenhum navio com esse status.' : 'Nenhum navio selecionado.';
+    lista.innerHTML = `<div style="padding:16px 18px; color:var(--muted); font-size:12.5px;">${msg}</div>`;
     return;
   }
 
@@ -1073,6 +1112,7 @@ function montarListaRota(listaNavios){
         </div>
         <div class="rota-meta">
           ${navio.distancia_trecho_km != null ? `<span>${navio.distancia_trecho_km} km</span>` : ''}
+          ${textoFundeadoHa(navio.tempo_fundeado_horas) ? `<span>${textoFundeadoHa(navio.tempo_fundeado_horas)}</span>` : ''}
           <span class="${classeUrgencia(navio.tempo_restante_horas)}">${textoUrgencia(navio.tempo_restante_horas)}</span>
         </div>
         ${formatarAvisoRetorno(navio)}
@@ -1113,7 +1153,8 @@ function montarListaRota(listaNavios){
           ));
         }
       }
-      montarListaRota(ultimaRotaCalculada); // atualiza a bolinha de status na hora
+      if (filtroStatus) recalcularRota();          // o navio pode sair da lista filtrada
+      else { montarListaRota(ultimaRotaCalculada); montarFiltroStatus(); } // atualiza bolinha e contagens
     });
 
     const textareaNota = document.createElement('textarea');
@@ -1164,6 +1205,39 @@ function montarListaEmBreve(lista){
 }
 
 
+// ---------- filtro por status ----------
+
+let filtroStatus = ''; // '' = todos
+
+function passaFiltroStatus(navio){
+  return !filtroStatus || obterAnotacao(navio.nome).status === filtroStatus;
+}
+
+function montarFiltroStatus(){
+  const caixa = document.getElementById('filtro-status');
+  if (!caixa) return;
+  const contagem = {};
+  (poolAtual || []).forEach((n) => {
+    const s = obterAnotacao(n.nome).status;
+    contagem[s] = (contagem[s] || 0) + 1;
+  });
+  const opcoes = [{ valor: '', label: 'Todos', cor: null, qtd: (poolAtual || []).length }]
+    .concat(OPCOES_STATUS.map((o) => ({ ...o, cor: CORES_STATUS[o.valor], qtd: contagem[o.valor] || 0 })));
+
+  caixa.innerHTML = '';
+  opcoes.forEach((o) => {
+    const b = document.createElement('button');
+    if (o.valor === filtroStatus) b.classList.add('ativo');
+    b.innerHTML = `${o.cor ? `<span class="bola" style="background:${o.cor}"></span>` : ''}${o.label} <span class="qtd">${o.qtd}</span>`;
+    b.addEventListener('click', () => {
+      filtroStatus = o.valor;
+      montarFiltroStatus();
+      recalcularRota();
+    });
+    caixa.appendChild(b);
+  });
+}
+
 function atualizarSelecaoInfo(){
   document.getElementById('selecao-info').textContent = `${selecionados.size} de ${poolAtual.length} selecionados`;
 }
@@ -1171,14 +1245,15 @@ function atualizarSelecaoInfo(){
 // ---------- fluxo principal de renderização ----------
 
 function recalcularRota(){
-  const escolhidos = poolAtual.filter((n) => selecionados.has(n.nome));
+  const escolhidos = poolAtual.filter((n) => selecionados.has(n.nome) && passaFiltroStatus(n));
+  montarFiltroStatus();
   if (rotaVisivel){
     ultimaRotaCalculada = montarRotaCliente(dadosAtuais.base.lat, dadosAtuais.base.lon, escolhidos);
   } else {
-    // Sem rota: lista pelo tempo que falta para atracar (quem sai antes primeiro; sem previsão por último)
+    // Sem rota: quem chegou ao fundeio mais recentemente primeiro (sem data de chegada por último)
     ultimaRotaCalculada = escolhidos
       .map((n) => ({ ...n, distancia_trecho_km: null }))
-      .sort((a, b) => (a.tempo_restante_horas ?? Infinity) - (b.tempo_restante_horas ?? Infinity));
+      .sort((a, b) => (a.tempo_fundeado_horas ?? Infinity) - (b.tempo_fundeado_horas ?? Infinity));
   }
   desenharRota(ultimaRotaCalculada);
   montarListaRota(ultimaRotaCalculada);
@@ -1247,7 +1322,7 @@ function aplicarTextosRota(){
   document.getElementById('rota-titulo').textContent = rotaVisivel ? 'Rota sugerida' : 'Navios fundeados';
   document.getElementById('rota-sub').textContent = rotaVisivel
     ? 'Equilíbrio entre distância e tempo restante de fundeio'
-    : 'Ordenados pelo tempo que falta para atracar';
+    : 'Chegadas mais recentes ao fundeio primeiro';
   document.getElementById('base-info').textContent = rotaVisivel
     ? `Rota de Fundeio · Base: ${dadosAtuais.base.nome}`
     : 'Navios fundeados';
