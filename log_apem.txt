@@ -22687,3 +22687,11 @@ De: 104
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[09/12/2026 06:00:18] MANOBRA CONCLUÍDA (navio atracou):
+Navio: SPRING NEXUS
+Manobra: Atracação
+Data/Hora: 09/12/26 04:15 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: WILSON SONS **
+--------------------------------------------------
