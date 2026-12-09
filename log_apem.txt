@@ -22639,3 +22639,27 @@ De: 106
 Para/Berço: ILHA DO MEDO
 Agência: NORTH STAR**
 --------------------------------------------------
+[08/12/2026 21:30:23] MANOBRA CONCLUÍDA (navio atracou):
+Navio: AMAZON COURAGE
+Manobra: Atracação
+Data/Hora: 08/12/26 20:00 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: ALUMAR 2
+Agência: ORION RODOS**
+--------------------------------------------------
+[08/12/2026 21:30:23] MANOBRA CONCLUÍDA (navio atracou):
+Navio: HORIZON EKAVI
+Manobra: Atracação
+Data/Hora: 08/12/26 20:15 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 108
+Agência: NORTH STAR**
+--------------------------------------------------
+[08/12/2026 21:30:23] MANOBRA CONCLUÍDA (navio atracou):
+Navio: HORIZON THEANO
+Manobra: Atracação
+Data/Hora: 08/12/26 20:15 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 106
+Agência: WILHELMSEN PORT**
+--------------------------------------------------

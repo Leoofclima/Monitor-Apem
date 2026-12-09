@@ -1,13 +1,10 @@
 {
-  "AMAZON COURAGE | 08/12/26 | 17:29 | EA | ALUMAR 2": "Navio: AMAZON COURAGE\nManobra: Atracação\nData/Hora: 08/12/26 17:29\nDe: PONTO ALPHA\nPara/Berço: ALUMAR 2\nAgência: ORION RODOS**",
-  "HORIZON EKAVI | 08/12/26 | 18:14 | EA | 108": "Navio: HORIZON EKAVI\nManobra: Atracação\nData/Hora: 08/12/26 18:14\nDe: BOIA 19-24\nPara/Berço: 108\nAgência: NORTH STAR**",
-  "HORIZON THEANO | 08/12/26 | 18:14 | EA | 106": "Navio: HORIZON THEANO\nManobra: Atracação\nData/Hora: 08/12/26 18:14\nDe: BOIA 19-24\nPara/Berço: 106\nAgência: WILHELMSEN PORT**",
   "SHIN SUMA | 09/12/26 | 00:31 | DS | ILHA DO MEDO": "Navio: SHIN SUMA\nManobra: Desatracação\nData/Hora: 09/12/26 00:31\nDe: PIER 4 NORTE\nPara/Berço: ILHA DO MEDO\nAgência: LACHMANN**",
   "SPRING NEXUS | 09/12/26 | 01:01 | EA | PIER 4 NORTE": "Navio: SPRING NEXUS\nManobra: Atracação\nData/Hora: 09/12/26 01:01\nDe: PONTO ALPHA\nPara/Berço: PIER 4 NORTE\nAgência: WILSON SONS **",
   "IOANNIS ZAFIRAKIS | 09/12/26 | 01:01 | EA | 104": "Navio: IOANNIS ZAFIRAKIS\nManobra: Atracação\nData/Hora: 09/12/26 01:01\nDe: BOIA 19-24\nPara/Berço: 104\nAgência: WILHELMSEN PORT**",
   "CLEAROCEAN MELODY | 09/12/26 | 01:31 | DS | ILHA DO MEDO": "Navio: CLEAROCEAN MELODY\nManobra: Desatracação\nData/Hora: 09/12/26 01:31\nDe: 104\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
-  "NGM GLORY | 09/12/26 | 05:12 | DS | ILHA DO MEDO": "Navio: NGM GLORY\nManobra: Desatracação\nData/Hora: 09/12/26 05:12\nDe: PIER 4 SUL\nPara/Berço: ILHA DO MEDO\nAgência: LMA SHIPPING **",
   "GLOBAL DREAM | 09/12/26 | 05:12 | EA | PIER 4 SUL": "Navio: GLOBAL DREAM\nManobra: Atracação\nData/Hora: 09/12/26 05:12\nDe: PONTO ALPHA\nPara/Berço: PIER 4 SUL\nAgência: WILHELMSEN PORT**",
+  "NGM GLORY | 09/12/26 | 05:12 | DS | ILHA DO MEDO": "Navio: NGM GLORY\nManobra: Desatracação\nData/Hora: 09/12/26 05:12\nDe: PIER 4 SUL\nPara/Berço: ILHA DO MEDO\nAgência: LMA SHIPPING **",
   "CLEAN JUSTICE | 09/12/26 | 06:27 | DS | ILHA DO MEDO": "Navio: CLEAN JUSTICE\nManobra: Desatracação\nData/Hora: 09/12/26 06:27\nDe: ALUMAR 1\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
   "ATAYAL MARINER | 09/12/26 | 06:57 | EA | ALUMAR 1": "Navio: ATAYAL MARINER\nManobra: Atracação\nData/Hora: 09/12/26 06:57\nDe: BOIA 19-24\nPara/Berço: ALUMAR 1\nAgência: WILSON SONS **",
   "GRANDIS | 09/12/26 | 12:38 | EA | 99": "Navio: GRANDIS\nManobra: Atracação\nData/Hora: 09/12/26 12:38\nDe: BOIA 19-24\nPara/Berço: 99\nAgência: WILSON SONS **"
