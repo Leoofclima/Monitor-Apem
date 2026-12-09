@@ -22785,3 +22785,11 @@ Antes: 09/12/26 12:38
 Agora: 09/12/26 13:38
 Agência: WILSON SONS **
 --------------------------------------------------
+[09/12/2026 12:00:27] NOVA MANOBRA:
+Navio: SAN NICOLAS
+Manobra: Atracação
+Data/Hora: 09/12/26 18:47
+De: BOIA 19-24
+Para/Berço: 100
+Agência: LBH BRASIL**
+--------------------------------------------------
