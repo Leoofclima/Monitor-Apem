@@ -22775,3 +22775,13 @@ De: BOIA 19-24
 Para/Berço: ALUMAR 1
 Agência: WILSON SONS **
 --------------------------------------------------
+[09/12/2026 11:00:27] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: GRANDIS
+Manobra: Atracação
+Berço: 99
+Antes: 09/12/26 12:38
+Agora: 09/12/26 13:38
+Agência: WILSON SONS **
+--------------------------------------------------
