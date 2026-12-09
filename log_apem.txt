@@ -22735,3 +22735,27 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[09/12/2026 10:00:19] NOVA MANOBRA:
+Navio: ASL LOONG
+Manobra: Atracação
+Data/Hora: 09/12/26 17:17
+De: PONTO ALPHA
+Para/Berço: PIER 3 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[09/12/2026 10:00:19] NOVA MANOBRA:
+Navio: BERGE MERU
+Manobra: Desatracação
+Data/Hora: 09/12/26 17:17
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[09/12/2026 10:00:19] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: CLEAN JUSTICE
+Manobra: Desatracação
+Data/Hora: 09/12/26 06:27
+De: ALUMAR 1
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
