@@ -22727,3 +22727,11 @@ De: PIER 4 SUL
 Para/Berço: ILHA DO MEDO
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[09/12/2026 08:30:20] MANOBRA CONCLUÍDA (navio atracou):
+Navio: GLOBAL DREAM
+Manobra: Atracação
+Data/Hora: 09/12/26 07:12 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
