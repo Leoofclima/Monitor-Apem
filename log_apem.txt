@@ -22951,3 +22951,19 @@ De: BOIA 19-24
 Para/Berço: 106
 Agência: LACHMANN**
 --------------------------------------------------
+[10/12/2026 01:00:21] NOVA MANOBRA:
+Navio: GLOBAL DREAM
+Manobra: Desatracação
+Data/Hora: 10/12/26 13:19
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[10/12/2026 01:00:21] NOVA MANOBRA:
+Navio: ORE BRASIL
+Manobra: Atracação
+Data/Hora: 10/12/26 13:49
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
