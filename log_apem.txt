@@ -22943,3 +22943,11 @@ De: PONTO ALPHA
 Para/Berço: ALUMAR 2
 Agência: ORION RODOS**
 --------------------------------------------------
+[09/12/2026 23:00:23] NOVA MANOBRA:
+Navio: ROMULO ALMEIDA
+Manobra: Atracação
+Data/Hora: 10/12/26 13:19
+De: BOIA 19-24
+Para/Berço: 106
+Agência: LACHMANN**
+--------------------------------------------------
