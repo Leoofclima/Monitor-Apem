@@ -23009,3 +23009,11 @@ De: PONTO ALPHA
 Para/Berço: 104
 Agência: GAC**
 --------------------------------------------------
+[10/12/2026 06:00:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: DAIWAN JUSTICE
+Manobra: Atracação
+Data/Hora: 10/12/26 04:20 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 102/CENTRO
+Agência: AMART **
+--------------------------------------------------
