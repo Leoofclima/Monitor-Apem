@@ -22975,3 +22975,29 @@ De: PIER 4 NORTE
 Para/Berço: ILHA DO MEDO
 Agência: WILSON SONS **
 --------------------------------------------------
+[10/12/2026 04:00:18] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: AMAZON COURAGE
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 10/12/26 06:04
+Agora: 10/12/26 14:34
+Agência: ORION RODOS**
+--------------------------------------------------
+[10/12/2026 04:00:18] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: IOANNIS ZAFIRAKIS
+Manobra: Desatracação
+Data/Hora: 10/12/26 02:10
+De: 104
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[10/12/2026 04:00:18] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: OSCAR NIEMEYER
+Manobra: Desatracação
+Data/Hora: 10/12/26 02:10
+De: 102/CENTRO
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
