@@ -23001,3 +23001,11 @@ De: 102/CENTRO
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[10/12/2026 04:30:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: CEDAR EXPRESS
+Manobra: Atracação
+Data/Hora: 10/12/26 04:00 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: 104
+Agência: GAC**
+--------------------------------------------------

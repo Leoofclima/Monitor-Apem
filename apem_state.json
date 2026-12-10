@@ -1,10 +1,9 @@
 {
-  "CEDAR EXPRESS | 10/12/26 | 02:10 | EA | 104": "Navio: CEDAR EXPRESS\nManobra: Atracação\nData/Hora: 10/12/26 02:10\nDe: PONTO ALPHA\nPara/Berço: 104\nAgência: GAC**",
   "DAIWAN JUSTICE | 10/12/26 | 02:10 | EA | 102/CENTRO": "Navio: DAIWAN JUSTICE\nManobra: Atracação\nData/Hora: 10/12/26 02:10\nDe: BOIA 19-24\nPara/Berço: 102/CENTRO\nAgência: AMART **",
   "PACIFIC SEAGULL | 10/12/26 | 05:49 | EA | 101/SUL": "Navio: PACIFIC SEAGULL\nManobra: Atracação\nData/Hora: 10/12/26 05:49\nDe: PONTO ALPHA\nPara/Berço: 101/SUL\nAgência: ORION RODOS**",
-  "GLOBAL DREAM | 10/12/26 | 13:19 | DS | ILHA DO MEDO": "Navio: GLOBAL DREAM\nManobra: Desatracação\nData/Hora: 10/12/26 13:19\nDe: PIER 4 SUL\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
-  "ROMULO ALMEIDA | 10/12/26 | 13:19 | EA | 106": "Navio: ROMULO ALMEIDA\nManobra: Atracação\nData/Hora: 10/12/26 13:19\nDe: BOIA 19-24\nPara/Berço: 106\nAgência: WILHELMSEN PORT**",
   "HORIZON THEANO | 10/12/26 | 13:19 | DS | ILHA DO MEDO": "Navio: HORIZON THEANO\nManobra: Desatracação\nData/Hora: 10/12/26 13:19\nDe: 106\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
+  "ROMULO ALMEIDA | 10/12/26 | 13:19 | EA | 106": "Navio: ROMULO ALMEIDA\nManobra: Atracação\nData/Hora: 10/12/26 13:19\nDe: BOIA 19-24\nPara/Berço: 106\nAgência: WILHELMSEN PORT**",
+  "GLOBAL DREAM | 10/12/26 | 13:19 | DS | ILHA DO MEDO": "Navio: GLOBAL DREAM\nManobra: Desatracação\nData/Hora: 10/12/26 13:19\nDe: PIER 4 SUL\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
   "ORE BRASIL | 10/12/26 | 13:49 | EA | PIER 4 SUL": "Navio: ORE BRASIL\nManobra: Atracação\nData/Hora: 10/12/26 13:49\nDe: PONTO ALPHA\nPara/Berço: PIER 4 SUL\nAgência: ISS**",
   "SPRING NEXUS | 10/12/26 | 13:49 | DS | ILHA DO MEDO": "Navio: SPRING NEXUS\nManobra: Desatracação\nData/Hora: 10/12/26 13:49\nDe: PIER 4 NORTE\nPara/Berço: ILHA DO MEDO\nAgência: WILSON SONS **",
   "AMAZON COURAGE | 10/12/26 | 14:34 | DS | ILHA DO MEDO": "Navio: AMAZON COURAGE\nManobra: Desatracação\nData/Hora: 10/12/26 14:34\nDe: ALUMAR 2\nPara/Berço: ILHA DO MEDO\nAgência: ORION RODOS**"
