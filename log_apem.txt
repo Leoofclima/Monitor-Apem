@@ -23053,3 +23053,11 @@ Agência: WILSON SONS **
 --------------------------------------------------
 [10/12/2026 11:00:46] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x74cd90f40e00>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[10/12/2026 16:00:23] NOVA MANOBRA:
+Navio: AMAZON COMMANDER
+Manobra: Atracação
+Data/Hora: 10/12/26 18:38
+De: PONTO ALPHA
+Para/Berço: ALUMAR 2
+Agência: ORION RODOS**
+--------------------------------------------------
