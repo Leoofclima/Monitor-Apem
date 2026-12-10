@@ -23017,3 +23017,11 @@ De: BOIA 19-24
 Para/Berço: 102/CENTRO
 Agência: AMART **
 --------------------------------------------------
+[10/12/2026 09:00:20] MANOBRA CONCLUÍDA (navio atracou):
+Navio: PACIFIC SEAGULL
+Manobra: Atracação
+Data/Hora: 10/12/26 08:10 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: 101/SUL
+Agência: ORION RODOS**
+--------------------------------------------------
