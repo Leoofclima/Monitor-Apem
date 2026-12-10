@@ -22933,3 +22933,13 @@ Agência: LMA SHIPPING **
 --------------------------------------------------
 [09/12/2026 22:00:41] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x778016ad2b10>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[09/12/2026 22:30:19] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — AMAZON COMMANDER permanece no fundeio
+
+Navio: AMAZON COMMANDER
+Manobra: Atracação (cancelada)
+Previsão anterior: 10/12/26 06:34
+De: PONTO ALPHA
+Para/Berço: ALUMAR 2
+Agência: ORION RODOS**
+--------------------------------------------------
