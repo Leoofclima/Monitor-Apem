@@ -22899,3 +22899,35 @@ De: PONTO ALPHA
 Para/Berço: ALUMAR 2
 Agência: ORION RODOS**
 --------------------------------------------------
+[09/12/2026 21:00:21] NOVA MANOBRA:
+Navio: DAIWAN JUSTICE
+Manobra: Atracação
+Data/Hora: 10/12/26 02:10
+De: BOIA 19-24
+Para/Berço: 102/CENTRO
+Agência: AMART **
+--------------------------------------------------
+[09/12/2026 21:00:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: SAN NICOLAS
+Manobra: Atracação
+Data/Hora: 09/12/26 19:05 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 100
+Agência: LBH BRASIL**
+--------------------------------------------------
+[09/12/2026 21:00:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: ASL LOONG
+Manobra: Atracação
+Data/Hora: 09/12/26 20:00 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[09/12/2026 21:00:21] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: BERGE MERU
+Manobra: Desatracação
+Data/Hora: 09/12/26 17:17
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
