@@ -22967,3 +22967,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[10/12/2026 01:30:16] NOVA MANOBRA:
+Navio: SPRING NEXUS
+Manobra: Desatracação
+Data/Hora: 10/12/26 13:49
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: WILSON SONS **
+--------------------------------------------------
