@@ -23249,3 +23249,29 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[11/12/2026 16:00:21] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: YASA RUBY
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 11/12/26 17:55
+Agora: 11/12/26 19:25
+Agência: ORION RODOS**
+--------------------------------------------------
+[11/12/2026 16:00:21] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: HORIZON EKAVI
+Manobra: Desatracação
+Data/Hora: 11/12/26 13:47
+De: 108
+Para/Berço: ILHA DO MEDO
+Agência: NORTH STAR**
+--------------------------------------------------
+[11/12/2026 16:00:21] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: ASL LOONG
+Manobra: Desatracação
+Data/Hora: 11/12/26 14:17
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
