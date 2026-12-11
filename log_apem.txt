@@ -23241,3 +23241,11 @@ Agência: ROCHAMAR**
 --------------------------------------------------
 [11/12/2026 14:30:41] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x716e94103440>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[11/12/2026 15:30:19] NOVA MANOBRA:
+Navio: BERGE JAYA
+Manobra: Atracação
+Data/Hora: 12/12/26 02:46
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: LMA SHIPPING **
+--------------------------------------------------
