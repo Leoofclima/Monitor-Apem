@@ -23181,3 +23181,11 @@ De: PIER 3 SUL
 Para/Berço: ILHA DO MEDO
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[11/12/2026 09:00:20] NOVA MANOBRA:
+Navio: HORIZON EKAVI
+Manobra: Desatracação
+Data/Hora: 11/12/26 13:47
+De: 108
+Para/Berço: ILHA DO MEDO
+Agência: NORTH STAR**
+--------------------------------------------------
