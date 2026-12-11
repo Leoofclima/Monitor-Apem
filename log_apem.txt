@@ -23299,3 +23299,11 @@ De: ALUMAR 1
 Para/Berço: ILHA DO MEDO
 Agência: WILSON SONS **
 --------------------------------------------------
+[11/12/2026 17:30:21] DESATRACAÇÃO ADIADA (navio ainda encontrado em Navios Atracados):
+Navio: YASA RUBY
+Manobra: Desatracação
+Data/Hora: 11/12/26 19:25
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
