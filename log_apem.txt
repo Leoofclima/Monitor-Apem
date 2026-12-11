@@ -23189,3 +23189,19 @@ De: 108
 Para/Berço: ILHA DO MEDO
 Agência: NORTH STAR**
 --------------------------------------------------
+[11/12/2026 09:30:18] NOVA MANOBRA:
+Navio: SERGIO BUARQUE DE HOLANDA
+Manobra: Atracação
+Data/Hora: 11/12/26 13:47
+De: BOIA 19-24
+Para/Berço: 108
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[11/12/2026 09:30:18] MANOBRA CONCLUÍDA (navio atracou):
+Navio: AMAZON COMMANDER
+Manobra: Atracação
+Data/Hora: 11/12/26 08:45 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: ALUMAR 2
+Agência: ORION RODOS**
+--------------------------------------------------
