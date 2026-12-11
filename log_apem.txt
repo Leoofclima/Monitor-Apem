@@ -23119,3 +23119,35 @@ De: ALUMAR 2
 Para/Berço: ILHA DO MEDO
 Agência: ORION RODOS**
 --------------------------------------------------
+[10/12/2026 21:00:21] NOVA MANOBRA:
+Navio: CLEAROCEAN MELODY
+Manobra: Atracação
+Data/Hora: 11/12/26 07:49
+De: BOIA 19-24
+Para/Berço: 106 EXT
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[10/12/2026 21:00:21] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: LOXANDRA
+Manobra: Desatracação
+Data/Hora: 10/12/26 17:53
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[10/12/2026 21:00:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: FORTE DOS REIS MAGOS
+Manobra: Atracação
+Data/Hora: 10/12/26 20:38 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 NORTE
+Agência: ISS**
+--------------------------------------------------
+[10/12/2026 21:00:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: MARAN MERCHANT
+Manobra: Atracação
+Data/Hora: 10/12/26 20:44 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: WILSON SONS **
+--------------------------------------------------
