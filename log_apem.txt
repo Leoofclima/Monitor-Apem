@@ -23205,3 +23205,11 @@ De: PONTO ALPHA
 Para/Berço: ALUMAR 2
 Agência: ORION RODOS**
 --------------------------------------------------
+[11/12/2026 10:00:23] NOVA MANOBRA:
+Navio: YASA RUBY
+Manobra: Desatracação
+Data/Hora: 11/12/26 17:55
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
