@@ -23283,3 +23283,19 @@ De: BOIA 19-24
 Para/Berço: 108
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[11/12/2026 17:00:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: RINI
+Manobra: Atracação
+Data/Hora: 11/12/26 16:20 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 SUL
+Agência: ISS**
+--------------------------------------------------
+[11/12/2026 17:00:21] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: ATAYAL MARINER
+Manobra: Desatracação
+Data/Hora: 11/12/26 15:02
+De: ALUMAR 1
+Para/Berço: ILHA DO MEDO
+Agência: WILSON SONS **
+--------------------------------------------------
