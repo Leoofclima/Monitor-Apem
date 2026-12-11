@@ -23157,3 +23157,11 @@ Agência: WILSON SONS **
 --------------------------------------------------
 [11/12/2026 06:00:46] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7a4d0031a5d0>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[11/12/2026 07:00:19] NOVA MANOBRA:
+Navio: ATAYAL MARINER
+Manobra: Desatracação
+Data/Hora: 11/12/26 15:02
+De: ALUMAR 1
+Para/Berço: ILHA DO MEDO
+Agência: WILSON SONS **
+--------------------------------------------------
