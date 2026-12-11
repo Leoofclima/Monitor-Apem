@@ -23309,3 +23309,19 @@ Agência: ORION RODOS**
 --------------------------------------------------
 [11/12/2026 18:00:46] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x749d522c3f80>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[11/12/2026 18:30:19] NOVA MANOBRA:
+Navio: CLEAROCEAN MELODY
+Manobra: Desatracação
+Data/Hora: 12/12/26 02:16
+De: 106 EXT
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[11/12/2026 18:30:19] NOVA MANOBRA:
+Navio: YASA RUBY
+Manobra: Desatracação
+Data/Hora: 12/12/26 03:16
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
