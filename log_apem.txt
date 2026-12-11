@@ -23275,3 +23275,11 @@ De: PIER 3 SUL
 Para/Berço: ILHA DO MEDO
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[11/12/2026 16:30:20] MANOBRA CONCLUÍDA (navio atracou):
+Navio: SERGIO BUARQUE DE HOLANDA
+Manobra: Atracação
+Data/Hora: 11/12/26 15:58 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 108
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
