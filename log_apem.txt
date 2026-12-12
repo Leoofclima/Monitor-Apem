@@ -23507,3 +23507,23 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[12/12/2026 18:30:19] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: AS ONE
+Manobra: Atracação
+Berço: 100
+Antes: 12/12/26 21:01
+Agora: 13/12/26 03:42
+Agência: LBH BRASIL**
+--------------------------------------------------
+[12/12/2026 18:30:19] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: SAN NICOLAS
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 12/12/26 20:01
+Agora: 13/12/26 03:42
+Agência: LBH BRASIL**
+--------------------------------------------------
