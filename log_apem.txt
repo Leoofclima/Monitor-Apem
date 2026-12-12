@@ -23335,3 +23335,27 @@ De: PONTO ALPHA
 Para/Berço: PIER 3 NORTE
 Agência: ISS**
 --------------------------------------------------
+[11/12/2026 21:30:19] NOVA MANOBRA:
+Navio: FORTE DOS REIS MAGOS
+Manobra: Desatracação
+Data/Hora: 12/12/26 02:46
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[11/12/2026 21:30:19] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: MARAN MERCHANT
+Manobra: Desatracação
+Data/Hora: 11/12/26 18:25
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: WILSON SONS **
+--------------------------------------------------
+[11/12/2026 21:30:19] MANOBRA CONCLUÍDA (navio atracou):
+Navio: BONETTI
+Manobra: Atracação
+Data/Hora: 11/12/26 21:15 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: ALUMAR 1
+Agência: ROCHAMAR**
+--------------------------------------------------
