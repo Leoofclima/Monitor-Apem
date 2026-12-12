@@ -23385,3 +23385,19 @@ De: 105
 Para/Berço: ILHA DO MEDO
 Agência: ORION RODOS**
 --------------------------------------------------
+[12/12/2026 06:00:18] MANOBRA CONCLUÍDA (navio atracou):
+Navio: STAR BOSTON
+Manobra: Atracação
+Data/Hora: 12/12/26 05:30 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 NORTE
+Agência: ISS**
+--------------------------------------------------
+[12/12/2026 06:00:18] MANOBRA CONCLUÍDA (navio atracou):
+Navio: BERGE JAYA
+Manobra: Atracação
+Data/Hora: 12/12/26 05:30 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: LMA SHIPPING **
+--------------------------------------------------
