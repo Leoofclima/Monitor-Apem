@@ -23465,3 +23465,11 @@ De: PIER 3 SUL
 Para/Berço: ILHA DO MEDO
 Agência: ISS**
 --------------------------------------------------
+[12/12/2026 15:30:22] NOVA MANOBRA:
+Navio: CAPTAIN D LEMPESIS
+Manobra: Atracação
+Data/Hora: 12/12/26 19:01
+De: BOIA 19-24
+Para/Berço: 101/SUL
+Agência: LBH BRASIL**
+--------------------------------------------------
