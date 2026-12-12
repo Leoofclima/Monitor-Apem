@@ -23407,3 +23407,19 @@ Agência: LMA SHIPPING **
 --------------------------------------------------
 [12/12/2026 10:00:46] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7be40ef90230>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[12/12/2026 10:30:21] NOVA MANOBRA:
+Navio: ORE BRASIL
+Manobra: Desatracação
+Data/Hora: 12/12/26 14:23
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[12/12/2026 10:30:21] NOVA MANOBRA:
+Navio: SAVINA
+Manobra: Atracação
+Data/Hora: 12/12/26 14:53
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
