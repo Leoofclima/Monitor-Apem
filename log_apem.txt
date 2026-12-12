@@ -23449,3 +23449,19 @@ De: 101/SUL
 Para/Berço: ILHA DO MEDO
 Agência: ORION RODOS**
 --------------------------------------------------
+[12/12/2026 14:30:19] NOVA MANOBRA:
+Navio: NORD ARGENTUM
+Manobra: Atracação
+Data/Hora: 13/12/26 03:12
+De: PONTO ALPHA
+Para/Berço: PIER 3 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[12/12/2026 14:30:19] NOVA MANOBRA:
+Navio: RINI
+Manobra: Desatracação
+Data/Hora: 13/12/26 03:12
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
