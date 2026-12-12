@@ -23475,3 +23475,35 @@ Agência: LBH BRASIL**
 --------------------------------------------------
 [12/12/2026 17:00:43] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7ff44d7e2db0>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[12/12/2026 17:30:19] NOVA MANOBRA:
+Navio: SAN NICOLAS
+Manobra: Desatracação
+Data/Hora: 12/12/26 20:01
+De: 100
+Para/Berço: ILHA DO MEDO
+Agência: LBH BRASIL**
+--------------------------------------------------
+[12/12/2026 17:30:19] NOVA MANOBRA:
+Navio: AS ONE
+Manobra: Atracação
+Data/Hora: 12/12/26 21:01
+De: BOIA 19-24
+Para/Berço: 100
+Agência: LBH BRASIL**
+--------------------------------------------------
+[12/12/2026 17:30:19] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: ORE BRASIL
+Manobra: Desatracação
+Data/Hora: 12/12/26 14:23
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[12/12/2026 17:30:19] MANOBRA CONCLUÍDA (navio atracou):
+Navio: SAVINA
+Manobra: Atracação
+Data/Hora: 12/12/26 17:00 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
