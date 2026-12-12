@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "12/12/2026 16:00:20",
+  "atualizado_em": "12/12/2026 16:30:18",
   "base": {
     "lat": -2.66098123540369,
     "lon": -44.356990008636686,
@@ -16,9 +16,9 @@
       "lon": null,
       "data_fundeio": "08/12/26",
       "hora_fundeio": "20:00",
-      "tempo_fundeado_horas": 92.0,
+      "tempo_fundeado_horas": 92.5,
       "previsao_atracacao": "12/12/2026 14:53",
-      "tempo_restante_horas": -1.1
+      "tempo_restante_horas": -1.6
     },
     {
       "area": "AREA 2",
@@ -30,7 +30,7 @@
       "lon": null,
       "data_fundeio": "11/12/26",
       "hora_fundeio": "05:18",
-      "tempo_fundeado_horas": 34.7,
+      "tempo_fundeado_horas": 35.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -44,7 +44,7 @@
       "lon": null,
       "data_fundeio": "12/12/26",
       "hora_fundeio": "08:08",
-      "tempo_fundeado_horas": 7.9,
+      "tempo_fundeado_horas": 8.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -58,7 +58,7 @@
       "lon": -44.1825,
       "data_fundeio": "05/11/26",
       "hora_fundeio": "01:58",
-      "tempo_fundeado_horas": 902.0,
+      "tempo_fundeado_horas": 902.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -72,7 +72,7 @@
       "lon": -44.158167,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "17:57",
-      "tempo_fundeado_horas": 526.1,
+      "tempo_fundeado_horas": 526.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -86,7 +86,7 @@
       "lon": -44.153167,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "22:00",
-      "tempo_fundeado_horas": 210.0,
+      "tempo_fundeado_horas": 210.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -100,7 +100,7 @@
       "lon": -44.108667,
       "data_fundeio": "04/12/26",
       "hora_fundeio": "10:36",
-      "tempo_fundeado_horas": 197.4,
+      "tempo_fundeado_horas": 197.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -114,7 +114,7 @@
       "lon": null,
       "data_fundeio": "04/12/26",
       "hora_fundeio": "21:36",
-      "tempo_fundeado_horas": 186.4,
+      "tempo_fundeado_horas": 186.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -128,21 +128,7 @@
       "lon": null,
       "data_fundeio": "06/12/26",
       "hora_fundeio": "23:31",
-      "tempo_fundeado_horas": 136.5,
-      "previsao_atracacao": null,
-      "tempo_restante_horas": null
-    },
-    {
-      "area": "AREA 3",
-      "nome": "NICOLAUS SCHULTE",
-      "bandeira": "",
-      "imo": "9966312",
-      "agencia": "ORION RODOS**",
-      "lat": null,
-      "lon": null,
-      "data_fundeio": "07/12/26",
-      "hora_fundeio": "04:09",
-      "tempo_fundeado_horas": 131.9,
+      "tempo_fundeado_horas": 137.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -156,7 +142,7 @@
       "lon": null,
       "data_fundeio": "08/12/26",
       "hora_fundeio": "12:30",
-      "tempo_fundeado_horas": 99.5,
+      "tempo_fundeado_horas": 100.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -170,9 +156,9 @@
       "lon": null,
       "data_fundeio": "08/12/26",
       "hora_fundeio": "16:11",
-      "tempo_fundeado_horas": 95.8,
+      "tempo_fundeado_horas": 96.3,
       "previsao_atracacao": "12/12/2026 19:46",
-      "tempo_restante_horas": 3.8
+      "tempo_restante_horas": 3.3
     },
     {
       "area": "AREA 3",
@@ -184,7 +170,7 @@
       "lon": null,
       "data_fundeio": "10/12/26",
       "hora_fundeio": "18:05",
-      "tempo_fundeado_horas": 45.9,
+      "tempo_fundeado_horas": 46.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -198,7 +184,7 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 993.0,
+      "tempo_fundeado_horas": 993.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -212,7 +198,7 @@
       "lon": -44.323667,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "04:00",
-      "tempo_fundeado_horas": 540.0,
+      "tempo_fundeado_horas": 540.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -226,7 +212,7 @@
       "lon": -44.2825,
       "data_fundeio": "22/11/26",
       "hora_fundeio": "15:00",
-      "tempo_fundeado_horas": 481.0,
+      "tempo_fundeado_horas": 481.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -240,7 +226,7 @@
       "lon": -44.206167,
       "data_fundeio": "24/11/26",
       "hora_fundeio": "14:30",
-      "tempo_fundeado_horas": 433.5,
+      "tempo_fundeado_horas": 434.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -254,7 +240,7 @@
       "lon": null,
       "data_fundeio": "05/12/26",
       "hora_fundeio": "00:03",
-      "tempo_fundeado_horas": 184.0,
+      "tempo_fundeado_horas": 184.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -268,7 +254,7 @@
       "lon": null,
       "data_fundeio": "06/12/26",
       "hora_fundeio": "00:48",
-      "tempo_fundeado_horas": 159.2,
+      "tempo_fundeado_horas": 159.7,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -282,7 +268,7 @@
       "lon": null,
       "data_fundeio": "07/12/26",
       "hora_fundeio": "14:24",
-      "tempo_fundeado_horas": 121.6,
+      "tempo_fundeado_horas": 122.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -296,7 +282,7 @@
       "lon": null,
       "data_fundeio": "08/12/26",
       "hora_fundeio": "01:22",
-      "tempo_fundeado_horas": 110.6,
+      "tempo_fundeado_horas": 111.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -310,7 +296,7 @@
       "lon": null,
       "data_fundeio": "09/12/26",
       "hora_fundeio": "10:48",
-      "tempo_fundeado_horas": 77.2,
+      "tempo_fundeado_horas": 77.7,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -324,9 +310,9 @@
       "lon": null,
       "data_fundeio": "09/12/26",
       "hora_fundeio": "16:06",
-      "tempo_fundeado_horas": 71.9,
+      "tempo_fundeado_horas": 72.4,
       "previsao_atracacao": "13/12/2026 03:12",
-      "tempo_restante_horas": 11.2
+      "tempo_restante_horas": 10.7
     },
     {
       "area": "AREA 4",
@@ -338,7 +324,7 @@
       "lon": null,
       "data_fundeio": "09/12/26",
       "hora_fundeio": "18:41",
-      "tempo_fundeado_horas": 69.3,
+      "tempo_fundeado_horas": 69.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -352,9 +338,9 @@
       "lon": null,
       "data_fundeio": "09/12/26",
       "hora_fundeio": "22:20",
-      "tempo_fundeado_horas": 65.7,
+      "tempo_fundeado_horas": 66.2,
       "previsao_atracacao": "12/12/2026 19:01",
-      "tempo_restante_horas": 3.0
+      "tempo_restante_horas": 2.5
     },
     {
       "area": "AREA 4",
@@ -366,7 +352,7 @@
       "lon": null,
       "data_fundeio": "11/12/26",
       "hora_fundeio": "16:30",
-      "tempo_fundeado_horas": 23.5,
+      "tempo_fundeado_horas": 24.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -380,7 +366,7 @@
       "lon": null,
       "data_fundeio": "12/12/26",
       "hora_fundeio": "04:21",
-      "tempo_fundeado_horas": 11.7,
+      "tempo_fundeado_horas": 12.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -394,7 +380,21 @@
       "lon": null,
       "data_fundeio": "12/12/26",
       "hora_fundeio": "12:03",
-      "tempo_fundeado_horas": 4.0,
+      "tempo_fundeado_horas": 4.5,
+      "previsao_atracacao": null,
+      "tempo_restante_horas": null
+    },
+    {
+      "area": "AREA 4",
+      "nome": "NICOLAUS SCHULTE",
+      "bandeira": "",
+      "imo": "9966312",
+      "agencia": "ORION RODOS**",
+      "lat": null,
+      "lon": null,
+      "data_fundeio": "12/12/26",
+      "hora_fundeio": "16:01",
+      "tempo_fundeado_horas": 0.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -408,7 +408,7 @@
       "lon": -44.35,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "16:22",
-      "tempo_fundeado_horas": 215.6,
+      "tempo_fundeado_horas": 216.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -422,7 +422,7 @@
       "lon": null,
       "data_fundeio": "07/12/26",
       "hora_fundeio": "07:37",
-      "tempo_fundeado_horas": 128.4,
+      "tempo_fundeado_horas": 128.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -436,7 +436,7 @@
       "lon": null,
       "data_fundeio": "10/12/26",
       "hora_fundeio": "02:24",
-      "tempo_fundeado_horas": 61.6,
+      "tempo_fundeado_horas": 62.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -450,7 +450,21 @@
       "lon": null,
       "data_fundeio": "10/12/26",
       "hora_fundeio": "07:16",
-      "tempo_fundeado_horas": 56.7,
+      "tempo_fundeado_horas": 57.2,
+      "previsao_atracacao": null,
+      "tempo_restante_horas": null
+    },
+    {
+      "area": "ILHA DO MEDO",
+      "nome": "ORE BRASIL",
+      "bandeira": "HONG KONG",
+      "imo": "9488918",
+      "agencia": "ISS**",
+      "lat": null,
+      "lon": null,
+      "data_fundeio": "12/12/26",
+      "hora_fundeio": "16:10",
+      "tempo_fundeado_horas": 0.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     }
@@ -466,7 +480,7 @@
       "lon": -44.323667,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "04:00",
-      "tempo_fundeado_horas": 540.0,
+      "tempo_fundeado_horas": 540.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 1,
@@ -482,7 +496,7 @@
       "lon": -44.2825,
       "data_fundeio": "22/11/26",
       "hora_fundeio": "15:00",
-      "tempo_fundeado_horas": 481.0,
+      "tempo_fundeado_horas": 481.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 2,
@@ -498,7 +512,7 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 993.0,
+      "tempo_fundeado_horas": 993.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 3,
@@ -514,7 +528,7 @@
       "lon": -44.206167,
       "data_fundeio": "24/11/26",
       "hora_fundeio": "14:30",
-      "tempo_fundeado_horas": 433.5,
+      "tempo_fundeado_horas": 434.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 4,
@@ -530,7 +544,7 @@
       "lon": -44.1825,
       "data_fundeio": "05/11/26",
       "hora_fundeio": "01:58",
-      "tempo_fundeado_horas": 902.0,
+      "tempo_fundeado_horas": 902.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 5,
@@ -546,7 +560,7 @@
       "lon": -44.158167,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "17:57",
-      "tempo_fundeado_horas": 526.1,
+      "tempo_fundeado_horas": 526.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 6,
@@ -562,7 +576,7 @@
       "lon": -44.153167,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "22:00",
-      "tempo_fundeado_horas": 210.0,
+      "tempo_fundeado_horas": 210.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 7,
@@ -578,7 +592,7 @@
       "lon": -44.108667,
       "data_fundeio": "04/12/26",
       "hora_fundeio": "10:36",
-      "tempo_fundeado_horas": 197.4,
+      "tempo_fundeado_horas": 197.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 8,
@@ -594,7 +608,7 @@
       "lon": -44.35,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "16:22",
-      "tempo_fundeado_horas": 215.6,
+      "tempo_fundeado_horas": 216.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 9,
@@ -612,9 +626,23 @@
       "lon": null,
       "data_fundeio": "08/12/26",
       "hora_fundeio": "20:00",
-      "tempo_fundeado_horas": 92.0,
+      "tempo_fundeado_horas": 92.5,
       "previsao_atracacao": "12/12/2026 14:53",
-      "tempo_restante_horas": -1.1
+      "tempo_restante_horas": -1.6
+    },
+    {
+      "area": "AREA 4",
+      "nome": "CAPTAIN D LEMPESIS",
+      "bandeira": "LIBERIA",
+      "imo": "9364801",
+      "agencia": "LBH BRASIL**",
+      "lat": null,
+      "lon": null,
+      "data_fundeio": "09/12/26",
+      "hora_fundeio": "22:20",
+      "tempo_fundeado_horas": 66.2,
+      "previsao_atracacao": "12/12/2026 19:01",
+      "tempo_restante_horas": 2.5
     }
   ]
 }
