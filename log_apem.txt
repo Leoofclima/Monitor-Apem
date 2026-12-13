@@ -23699,3 +23699,21 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: LACHMANN**
 --------------------------------------------------
+[13/12/2026 14:30:19] NOVA MANOBRA:
+Navio: YUAN SHI HAI
+Manobra: Atracação
+Data/Hora: 13/12/26 19:36
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[13/12/2026 14:30:19] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — LUNA HORIZON permanece no fundeio
+
+Navio: LUNA HORIZON
+Manobra: Atracação (cancelada)
+Previsão anterior: 13/12/26 19:36
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: LACHMANN**
+--------------------------------------------------
