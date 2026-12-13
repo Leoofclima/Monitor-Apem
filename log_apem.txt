@@ -23613,3 +23613,5 @@ De: BOIA 19-24
 Para/Berço: 100
 Agência: LBH BRASIL**
 --------------------------------------------------
+[13/12/2026 08:00:46] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x79e0ce97f0b0>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
+--------------------------------------------------
