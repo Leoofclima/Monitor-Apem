@@ -23581,3 +23581,11 @@ Agência: LBH BRASIL**
 --------------------------------------------------
 [13/12/2026 01:30:42] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x713ede620590>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[13/12/2026 05:00:18] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: RINI
+Manobra: Desatracação
+Data/Hora: 13/12/26 03:12
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
