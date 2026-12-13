@@ -23571,3 +23571,11 @@ De: PONTO ALPHA
 Para/Berço: ALUMAR 2
 Agência: ORION RODOS**
 --------------------------------------------------
+[12/12/2026 23:00:19] MANOBRA CONCLUÍDA (navio atracou):
+Navio: CAPTAIN D LEMPESIS
+Manobra: Atracação
+Data/Hora: 12/12/26 20:35 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 101/SUL
+Agência: LBH BRASIL**
+--------------------------------------------------
