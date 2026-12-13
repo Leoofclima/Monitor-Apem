@@ -23717,3 +23717,21 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: LACHMANN**
 --------------------------------------------------
+[13/12/2026 15:00:22] NOVA MANOBRA:
+Navio: YUAN SHI HAI
+Manobra: Atracação
+Data/Hora: 13/12/26 19:36
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[13/12/2026 15:00:22] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — YUAN SHI HAI permanece no fundeio
+
+Navio: YUAN SHI HAI
+Manobra: Atracação (cancelada)
+Previsão anterior: 13/12/26 19:36
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: LMA SHIPPING **
+--------------------------------------------------
