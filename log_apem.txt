@@ -23529,3 +23529,11 @@ Agência: LBH BRASIL**
 --------------------------------------------------
 [12/12/2026 20:30:40] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7565f6388590>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[12/12/2026 21:00:30] NOVA MANOBRA:
+Navio: CEDAR EXPRESS
+Manobra: Desatracação
+Data/Hora: 13/12/26 03:42
+De: 104
+Para/Berço: ILHA DO MEDO
+Agência: GAC**
+--------------------------------------------------
