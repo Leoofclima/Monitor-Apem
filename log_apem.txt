@@ -23647,3 +23647,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: ISS**
 --------------------------------------------------
+[13/12/2026 10:00:20] NOVA MANOBRA:
+Navio: DARCY RIBEIRO
+Manobra: Atracação
+Data/Hora: 13/12/26 15:23
+De: BOIA 19-24
+Para/Berço: 104
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
