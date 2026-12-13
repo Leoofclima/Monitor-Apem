@@ -23631,3 +23631,19 @@ De: 106
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[13/12/2026 09:30:20] NOVA MANOBRA:
+Navio: SAVINA
+Manobra: Desatracação
+Data/Hora: 13/12/26 19:36
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[13/12/2026 09:30:20] NOVA MANOBRA:
+Navio: VANGELIS
+Manobra: Atracação
+Data/Hora: 13/12/26 19:36
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: ISS**
+--------------------------------------------------
