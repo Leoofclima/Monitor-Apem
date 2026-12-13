@@ -23761,3 +23761,27 @@ De: 108
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[13/12/2026 18:30:19] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: ROMULO ALMEIDA
+Manobra: Desatracação
+Data/Hora: 13/12/26 14:53
+De: 106
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[13/12/2026 18:30:19] MANOBRA CONCLUÍDA (navio atracou):
+Navio: DARCY RIBEIRO
+Manobra: Atracação
+Data/Hora: 13/12/26 17:50 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 104
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[13/12/2026 18:30:19] MANOBRA CANCELADA/SUMIU (não encontrado em Navios Atracados):
+Navio: ETHRA DIAMOND
+Manobra: ME
+Data/Hora: 13/12/26 15:30
+De: AREA 3
+Para/Berço: AREA 3
+Agência: CREWLOG**
+--------------------------------------------------
