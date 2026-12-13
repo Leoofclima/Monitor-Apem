@@ -23735,3 +23735,21 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[13/12/2026 17:30:20] DESATRACAÇÃO ADIADA (navio ainda encontrado em Navios Atracados):
+Navio: SAVINA
+Manobra: Desatracação
+Data/Hora: 13/12/26 19:36
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[13/12/2026 17:30:20] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — YUAN SHI HAI permanece no fundeio
+
+Navio: YUAN SHI HAI
+Manobra: Atracação (cancelada)
+Previsão anterior: 13/12/26 19:36
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
