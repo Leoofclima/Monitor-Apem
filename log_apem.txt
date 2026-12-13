@@ -23667,3 +23667,19 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: ISS**
 --------------------------------------------------
+[13/12/2026 12:30:16] NOVA MANOBRA:
+Navio: ETHRA DIAMOND
+Manobra: ME
+Data/Hora: 13/12/26 15:30
+De: AREA 3
+Para/Berço: AREA 3
+Agência: CREWLOG**
+--------------------------------------------------
+[13/12/2026 12:30:16] NOVA MANOBRA:
+Navio: STAR BOSTON
+Manobra: Desatracação
+Data/Hora: 13/12/26 19:36
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
