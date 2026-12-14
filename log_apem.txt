@@ -23807,3 +23807,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[13/12/2026 21:00:17] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: STAR BOSTON
+Manobra: Desatracação
+Data/Hora: 13/12/26 19:36
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
