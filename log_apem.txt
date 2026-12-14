@@ -23851,3 +23851,11 @@ De: PONTO ALPHA
 Para/Berço: ALUMAR 2
 Agência: GEM**
 --------------------------------------------------
+[14/12/2026 04:00:17] NOVA MANOBRA:
+Navio: GRANDIS
+Manobra: Desatracação
+Data/Hora: 14/12/26 16:31
+De: 99
+Para/Berço: ILHA DO MEDO
+Agência: WILSON SONS **
+--------------------------------------------------
