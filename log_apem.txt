@@ -23825,3 +23825,11 @@ De: BOIA 19-24
 Para/Berço: 105
 Agência: GEM**
 --------------------------------------------------
+[13/12/2026 23:30:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: MINERAL FAITH
+Manobra: Atracação
+Data/Hora: 13/12/26 22:30 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 NORTE
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
