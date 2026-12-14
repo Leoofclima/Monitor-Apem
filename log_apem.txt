@@ -23833,3 +23833,5 @@ De: PONTO ALPHA
 Para/Berço: PIER 3 NORTE
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[14/12/2026 00:00:43] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7b7e2ad6b440>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
+--------------------------------------------------
