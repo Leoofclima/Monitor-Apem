@@ -24009,3 +24009,37 @@ Agência: LMA SHIPPING **
 --------------------------------------------------
 [14/12/2026 18:00:44] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x72e617f32db0>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[14/12/2026 19:00:17] NOVA MANOBRA:
+Navio: AMAZON PIONEER
+Manobra: Atracação
+Data/Hora: 14/12/26 20:59
+De: PONTO ALPHA
+Para/Berço: ALUMAR 2
+Agência: ORION RODOS**
+--------------------------------------------------
+[14/12/2026 19:00:17] MANOBRA CONCLUÍDA (navio atracou):
+Navio: LUNA HORIZON
+Manobra: Atracação
+Data/Hora: 14/12/26 18:40 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: LACHMANN**
+--------------------------------------------------
+[14/12/2026 19:00:17] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: GRANDIS
+Manobra: Desatracação
+Data/Hora: 14/12/26 16:31
+De: 99
+Para/Berço: ILHA DO MEDO
+Agência: WILSON SONS **
+--------------------------------------------------
+[14/12/2026 19:00:17] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — ASTRO REGULUS permanece no fundeio
+
+Navio: ASTRO REGULUS
+Manobra: Atracação (cancelada)
+Previsão anterior: 14/12/26 20:59
+De: PONTO ALPHA
+Para/Berço: ALUMAR 2
+Agência: GEM**
+--------------------------------------------------
