@@ -23913,3 +23913,35 @@ Agência: WILHELMSEN PORT**
 --------------------------------------------------
 [14/12/2026 07:30:44] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x750e63538e00>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[14/12/2026 08:00:24] NOVA MANOBRA:
+Navio: BERGE JAYA
+Manobra: Desatracação
+Data/Hora: 14/12/26 15:31
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[14/12/2026 08:00:24] NOVA MANOBRA:
+Navio: NORD ARGENTUM
+Manobra: Desatracação
+Data/Hora: 14/12/26 16:01
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[14/12/2026 08:00:24] NOVA MANOBRA:
+Navio: LUNA HORIZON
+Manobra: Atracação
+Data/Hora: 14/12/26 16:01
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: LACHMANN**
+--------------------------------------------------
+[14/12/2026 08:00:24] MANOBRA CONCLUÍDA (navio atracou):
+Navio: YUAN SHI HAI
+Manobra: Atracação
+Data/Hora: 14/12/26 06:55 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
