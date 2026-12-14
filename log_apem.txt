@@ -23859,3 +23859,37 @@ De: 99
 Para/Berço: ILHA DO MEDO
 Agência: WILSON SONS **
 --------------------------------------------------
+[14/12/2026 05:30:21] NOVA MANOBRA:
+Navio: BONETTI
+Manobra: Desatracação
+Data/Hora: 14/12/26 09:16
+De: ALUMAR 1
+Para/Berço: ILHA DO MEDO
+Agência: ROCHAMAR**
+--------------------------------------------------
+[14/12/2026 05:30:21] NOVA MANOBRA:
+Navio: KOZNITZA
+Manobra: Atracação
+Data/Hora: 14/12/26 09:46
+De: BOIA 19-24
+Para/Berço: ALUMAR 1
+Agência: WILLIAMS**
+--------------------------------------------------
+[14/12/2026 05:30:21] DESATRACAÇÃO ADIADA (navio ainda encontrado em Navios Atracados):
+Navio: FORTE DE SAO JOSE
+Manobra: Desatracação
+Data/Hora: 14/12/26 08:16
+De: ALUMAR 2
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
+[14/12/2026 05:30:21] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — ASTRO REGULUS permanece no fundeio
+
+Navio: ASTRO REGULUS
+Manobra: Atracação (cancelada)
+Previsão anterior: 14/12/26 08:46
+De: PONTO ALPHA
+Para/Berço: ALUMAR 2
+Agência: GEM**
+--------------------------------------------------
