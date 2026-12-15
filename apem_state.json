@@ -1,9 +1,8 @@
 {
-  "FORTE DE SAO JOSE | 14/12/26 | 20:29 | DS | ILHA DO MEDO": "Navio: FORTE DE SAO JOSE\nManobra: Desatracação\nData/Hora: 14/12/26 20:29\nDe: ALUMAR 2\nPara/Berço: ILHA DO MEDO\nAgência: ORION RODOS**",
   "AMAZON PIONEER | 14/12/26 | 20:59 | EA | ALUMAR 2": "Navio: AMAZON PIONEER\nManobra: Atracação\nData/Hora: 14/12/26 20:59\nDe: PONTO ALPHA\nPara/Berço: ALUMAR 2\nAgência: ORION RODOS**",
   "MINERAL FAITH | 15/12/26 | 04:21 | DS | ILHA DO MEDO": "Navio: MINERAL FAITH\nManobra: Desatracação\nData/Hora: 15/12/26 04:21\nDe: PIER 3 NORTE\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
   "FORTE SAO MARCELO | 15/12/26 | 04:21 | EA | PIER 3 NORTE": "Navio: FORTE SAO MARCELO\nManobra: Atracação\nData/Hora: 15/12/26 04:21\nDe: PONTO ALPHA\nPara/Berço: PIER 3 NORTE\nAgência: WILHELMSEN PORT**",
-  "DARCY RIBEIRO | 15/12/26 | 04:51 | DS | ILHA DO MEDO": "Navio: DARCY RIBEIRO\nManobra: Desatracação\nData/Hora: 15/12/26 04:51\nDe: 104\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
   "ORANGE FRIENDSHIP | 15/12/26 | 04:51 | EA | 100": "Navio: ORANGE FRIENDSHIP\nManobra: Atracação\nData/Hora: 15/12/26 04:51\nDe: BOIA 19-24\nPara/Berço: 100\nAgência: FERTIMPORT - S.L **",
+  "DARCY RIBEIRO | 15/12/26 | 04:51 | DS | ILHA DO MEDO": "Navio: DARCY RIBEIRO\nManobra: Desatracação\nData/Hora: 15/12/26 04:51\nDe: 104\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
   "VANGELIS | 15/12/26 | 08:42 | EA | PIER 3 SUL": "Navio: VANGELIS\nManobra: Atracação\nData/Hora: 15/12/26 08:42\nDe: PONTO ALPHA\nPara/Berço: PIER 3 SUL\nAgência: ISS**"
 }
