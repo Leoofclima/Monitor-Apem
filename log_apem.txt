@@ -24077,3 +24077,11 @@ Agência: ISS**
 --------------------------------------------------
 [14/12/2026 21:30:48] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x72c24f83adb0>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[14/12/2026 22:00:22] NOVA MANOBRA:
+Navio: ORANGE FRIENDSHIP
+Manobra: Atracação
+Data/Hora: 15/12/26 04:51
+De: BOIA 19-24
+Para/Berço: 100
+Agência: FERTIMPORT - S.L **
+--------------------------------------------------
