@@ -24109,3 +24109,19 @@ De: PONTO ALPHA
 Para/Berço: ALUMAR 2
 Agência: ORION RODOS**
 --------------------------------------------------
+[15/12/2026 06:00:17] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: MINERAL FAITH
+Manobra: Desatracação
+Data/Hora: 15/12/26 04:21
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[15/12/2026 06:00:17] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: DARCY RIBEIRO
+Manobra: Desatracação
+Data/Hora: 15/12/26 04:51
+De: 104
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
