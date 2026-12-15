@@ -24133,3 +24133,19 @@ De: 100
 Para/Berço: ILHA DO MEDO
 Agência: LBH BRASIL**
 --------------------------------------------------
+[15/12/2026 07:30:17] MANOBRA CONCLUÍDA (navio atracou):
+Navio: FORTE SAO MARCELO
+Manobra: Atracação
+Data/Hora: 15/12/26 06:25 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 NORTE
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[15/12/2026 07:30:17] MANOBRA CONCLUÍDA (navio atracou):
+Navio: ORANGE FRIENDSHIP
+Manobra: Atracação
+Data/Hora: 15/12/26 07:10 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 100
+Agência: FERTIMPORT - S.L **
+--------------------------------------------------
