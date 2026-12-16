@@ -24359,3 +24359,19 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: ISS**
 --------------------------------------------------
+[16/12/2026 10:00:32] NOVA MANOBRA:
+Navio: FORTE SAO MARCELO
+Manobra: Desatracação
+Data/Hora: 16/12/26 17:36
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[16/12/2026 10:00:32] NOVA MANOBRA:
+Navio: RIGI
+Manobra: Atracação
+Data/Hora: 16/12/26 17:36
+De: PONTO ALPHA
+Para/Berço: PIER 3 NORTE
+Agência: LMA SHIPPING **
+--------------------------------------------------
