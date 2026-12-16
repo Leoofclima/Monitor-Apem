@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "16/12/2026 01:00:20",
+  "atualizado_em": "16/12/2026 01:30:21",
   "base": {
     "lat": -2.66098123540369,
     "lon": -44.356990008636686,
@@ -16,21 +16,7 @@
       "lon": null,
       "data_fundeio": "11/12/26",
       "hora_fundeio": "05:18",
-      "tempo_fundeado_horas": 115.7,
-      "previsao_atracacao": null,
-      "tempo_restante_horas": null
-    },
-    {
-      "area": "AREA 3",
-      "nome": "AKRA",
-      "bandeira": "ILHAS CAYMAN",
-      "imo": "9757929",
-      "agencia": "ALPHAMAR**",
-      "lat": -2.2015,
-      "lon": -44.1825,
-      "data_fundeio": "05/11/26",
-      "hora_fundeio": "01:58",
-      "tempo_fundeado_horas": 983.0,
+      "tempo_fundeado_horas": 116.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -44,7 +30,7 @@
       "lon": -44.158167,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "17:57",
-      "tempo_fundeado_horas": 607.1,
+      "tempo_fundeado_horas": 607.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -58,7 +44,7 @@
       "lon": -44.153167,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "22:00",
-      "tempo_fundeado_horas": 291.0,
+      "tempo_fundeado_horas": 291.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -72,7 +58,7 @@
       "lon": -44.108667,
       "data_fundeio": "04/12/26",
       "hora_fundeio": "10:36",
-      "tempo_fundeado_horas": 278.4,
+      "tempo_fundeado_horas": 278.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -86,7 +72,7 @@
       "lon": null,
       "data_fundeio": "06/12/26",
       "hora_fundeio": "23:31",
-      "tempo_fundeado_horas": 217.5,
+      "tempo_fundeado_horas": 218.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -100,7 +86,7 @@
       "lon": null,
       "data_fundeio": "10/12/26",
       "hora_fundeio": "18:05",
-      "tempo_fundeado_horas": 126.9,
+      "tempo_fundeado_horas": 127.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -114,7 +100,7 @@
       "lon": null,
       "data_fundeio": "13/12/26",
       "hora_fundeio": "16:55",
-      "tempo_fundeado_horas": 56.1,
+      "tempo_fundeado_horas": 56.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -128,7 +114,7 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 1074.0,
+      "tempo_fundeado_horas": 1074.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -142,7 +128,7 @@
       "lon": -44.323667,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "04:00",
-      "tempo_fundeado_horas": 621.0,
+      "tempo_fundeado_horas": 621.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -156,7 +142,7 @@
       "lon": -44.206167,
       "data_fundeio": "24/11/26",
       "hora_fundeio": "14:30",
-      "tempo_fundeado_horas": 514.5,
+      "tempo_fundeado_horas": 515.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -170,7 +156,7 @@
       "lon": null,
       "data_fundeio": "05/12/26",
       "hora_fundeio": "00:03",
-      "tempo_fundeado_horas": 265.0,
+      "tempo_fundeado_horas": 265.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -184,7 +170,7 @@
       "lon": null,
       "data_fundeio": "06/12/26",
       "hora_fundeio": "00:48",
-      "tempo_fundeado_horas": 240.2,
+      "tempo_fundeado_horas": 240.7,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -198,7 +184,7 @@
       "lon": null,
       "data_fundeio": "07/12/26",
       "hora_fundeio": "14:24",
-      "tempo_fundeado_horas": 202.6,
+      "tempo_fundeado_horas": 203.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -212,7 +198,7 @@
       "lon": null,
       "data_fundeio": "09/12/26",
       "hora_fundeio": "18:41",
-      "tempo_fundeado_horas": 150.3,
+      "tempo_fundeado_horas": 150.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -226,7 +212,7 @@
       "lon": null,
       "data_fundeio": "11/12/26",
       "hora_fundeio": "16:30",
-      "tempo_fundeado_horas": 104.5,
+      "tempo_fundeado_horas": 105.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -240,7 +226,7 @@
       "lon": null,
       "data_fundeio": "12/12/26",
       "hora_fundeio": "04:21",
-      "tempo_fundeado_horas": 92.7,
+      "tempo_fundeado_horas": 93.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -254,7 +240,7 @@
       "lon": null,
       "data_fundeio": "12/12/26",
       "hora_fundeio": "16:01",
-      "tempo_fundeado_horas": 81.0,
+      "tempo_fundeado_horas": 81.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -268,7 +254,7 @@
       "lon": null,
       "data_fundeio": "13/12/26",
       "hora_fundeio": "15:05",
-      "tempo_fundeado_horas": 57.9,
+      "tempo_fundeado_horas": 58.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -282,7 +268,7 @@
       "lon": null,
       "data_fundeio": "14/12/26",
       "hora_fundeio": "14:30",
-      "tempo_fundeado_horas": 34.5,
+      "tempo_fundeado_horas": 35.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -296,7 +282,7 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "00:07",
-      "tempo_fundeado_horas": 24.9,
+      "tempo_fundeado_horas": 25.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -310,7 +296,7 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "04:44",
-      "tempo_fundeado_horas": 20.3,
+      "tempo_fundeado_horas": 20.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -324,7 +310,7 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "09:00",
-      "tempo_fundeado_horas": 16.0,
+      "tempo_fundeado_horas": 16.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -338,9 +324,9 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "10:00",
-      "tempo_fundeado_horas": 15.0,
-      "previsao_atracacao": null,
-      "tempo_restante_horas": null
+      "tempo_fundeado_horas": 15.5,
+      "previsao_atracacao": "16/12/2026 05:04",
+      "tempo_restante_horas": 3.6
     },
     {
       "area": "AREA 4",
@@ -352,9 +338,9 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "17:26",
-      "tempo_fundeado_horas": 7.6,
-      "previsao_atracacao": null,
-      "tempo_restante_horas": null
+      "tempo_fundeado_horas": 8.1,
+      "previsao_atracacao": "16/12/2026 09:27",
+      "tempo_restante_horas": 7.9
     },
     {
       "area": "AREA 5",
@@ -366,23 +352,9 @@
       "lon": -44.35,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "16:22",
-      "tempo_fundeado_horas": 296.6,
+      "tempo_fundeado_horas": 297.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
-    },
-    {
-      "area": "AREA 5",
-      "nome": "AGHIA DYNAMI",
-      "bandeira": "MARSHALL ISLANDS",
-      "imo": "9577628",
-      "agencia": "GEM**",
-      "lat": null,
-      "lon": null,
-      "data_fundeio": "07/12/26",
-      "hora_fundeio": "07:37",
-      "tempo_fundeado_horas": 209.4,
-      "previsao_atracacao": "15/12/2026 22:44",
-      "tempo_restante_horas": -2.3
     },
     {
       "area": "AREA 5",
@@ -394,7 +366,7 @@
       "lon": null,
       "data_fundeio": "10/12/26",
       "hora_fundeio": "02:24",
-      "tempo_fundeado_horas": 142.6,
+      "tempo_fundeado_horas": 143.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -408,7 +380,7 @@
       "lon": null,
       "data_fundeio": "10/12/26",
       "hora_fundeio": "07:16",
-      "tempo_fundeado_horas": 137.7,
+      "tempo_fundeado_horas": 138.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -422,7 +394,7 @@
       "lon": null,
       "data_fundeio": "13/12/26",
       "hora_fundeio": "18:24",
-      "tempo_fundeado_horas": 54.6,
+      "tempo_fundeado_horas": 55.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     }
@@ -438,7 +410,7 @@
       "lon": -44.323667,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "04:00",
-      "tempo_fundeado_horas": 621.0,
+      "tempo_fundeado_horas": 621.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 1,
@@ -454,7 +426,7 @@
       "lon": -44.35,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "16:22",
-      "tempo_fundeado_horas": 296.6,
+      "tempo_fundeado_horas": 297.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 2,
@@ -470,7 +442,7 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 1074.0,
+      "tempo_fundeado_horas": 1074.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 3,
@@ -486,27 +458,11 @@
       "lon": -44.206167,
       "data_fundeio": "24/11/26",
       "hora_fundeio": "14:30",
-      "tempo_fundeado_horas": 514.5,
+      "tempo_fundeado_horas": 515.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 4,
       "distancia_trecho_km": 7.0
-    },
-    {
-      "area": "AREA 3",
-      "nome": "AKRA",
-      "bandeira": "ILHAS CAYMAN",
-      "imo": "9757929",
-      "agencia": "ALPHAMAR**",
-      "lat": -2.2015,
-      "lon": -44.1825,
-      "data_fundeio": "05/11/26",
-      "hora_fundeio": "01:58",
-      "tempo_fundeado_horas": 983.0,
-      "previsao_atracacao": null,
-      "tempo_restante_horas": null,
-      "ordem": 5,
-      "distancia_trecho_km": 16.6
     },
     {
       "area": "AREA 3",
@@ -518,11 +474,11 @@
       "lon": -44.158167,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "17:57",
-      "tempo_fundeado_horas": 607.1,
+      "tempo_fundeado_horas": 607.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 6,
-      "distancia_trecho_km": 4.8
+      "ordem": 5,
+      "distancia_trecho_km": 21.1
     },
     {
       "area": "AREA 3",
@@ -534,10 +490,10 @@
       "lon": -44.153167,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "22:00",
-      "tempo_fundeado_horas": 291.0,
+      "tempo_fundeado_horas": 291.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 7,
+      "ordem": 6,
       "distancia_trecho_km": 1.8
     },
     {
@@ -550,27 +506,12 @@
       "lon": -44.108667,
       "data_fundeio": "04/12/26",
       "hora_fundeio": "10:36",
-      "tempo_fundeado_horas": 278.4,
+      "tempo_fundeado_horas": 278.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 8,
+      "ordem": 7,
       "distancia_trecho_km": 8.1
     }
   ],
-  "navios_atracando_em_breve": [
-    {
-      "area": "AREA 5",
-      "nome": "AGHIA DYNAMI",
-      "bandeira": "MARSHALL ISLANDS",
-      "imo": "9577628",
-      "agencia": "GEM**",
-      "lat": null,
-      "lon": null,
-      "data_fundeio": "07/12/26",
-      "hora_fundeio": "07:37",
-      "tempo_fundeado_horas": 209.4,
-      "previsao_atracacao": "15/12/2026 22:44",
-      "tempo_restante_horas": -2.3
-    }
-  ]
+  "navios_atracando_em_breve": []
 }

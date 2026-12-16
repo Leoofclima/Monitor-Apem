@@ -24265,3 +24265,35 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[16/12/2026 01:30:21] NOVA MANOBRA:
+Navio: LUNA HORIZON
+Manobra: Desatracação
+Data/Hora: 16/12/26 04:34
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: LACHMANN**
+--------------------------------------------------
+[16/12/2026 01:30:21] NOVA MANOBRA:
+Navio: NIGHTLIFE
+Manobra: Atracação
+Data/Hora: 16/12/26 05:04
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: ISS**
+--------------------------------------------------
+[16/12/2026 01:30:21] NOVA MANOBRA:
+Navio: YUAN SHI HAI
+Manobra: Desatracação
+Data/Hora: 16/12/26 09:27
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[16/12/2026 01:30:21] NOVA MANOBRA:
+Navio: CAPE DIVERSITY
+Manobra: Atracação
+Data/Hora: 16/12/26 09:27
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
