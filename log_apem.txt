@@ -24297,3 +24297,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[16/12/2026 02:00:17] MANOBRA CONCLUÍDA (navio atracou):
+Navio: AGHIA DYNAMI
+Manobra: Atracação
+Data/Hora: 16/12/26 01:22 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: ALUMAR 1
+Agência: GEM**
+--------------------------------------------------
