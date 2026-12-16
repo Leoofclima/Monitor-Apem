@@ -24351,3 +24351,11 @@ De: PONTO ALPHA
 Para/Berço: 99
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[16/12/2026 09:30:19] MANOBRA CONCLUÍDA (navio atracou):
+Navio: NIGHTLIFE
+Manobra: Atracação
+Data/Hora: 16/12/26 07:34 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: ISS**
+--------------------------------------------------
