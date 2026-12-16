@@ -24307,3 +24307,19 @@ Agência: GEM**
 --------------------------------------------------
 [16/12/2026 04:00:38] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x76cd0dbc8e00>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[16/12/2026 05:30:22] NOVA MANOBRA:
+Navio: AMAZON PIONEER
+Manobra: Desatracação
+Data/Hora: 16/12/26 09:42
+De: ALUMAR 2
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
+[16/12/2026 05:30:22] NOVA MANOBRA:
+Navio: AMAZON PATHFINDER
+Manobra: Atracação
+Data/Hora: 16/12/26 10:12
+De: PONTO ALPHA
+Para/Berço: ALUMAR 2
+Agência: ORION RODOS**
+--------------------------------------------------
