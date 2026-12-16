@@ -1,5 +1,8 @@
 {
-  "KOZNITZA | 15/12/26 | 22:14 | DS | ILHA DO MEDO": "Navio: KOZNITZA\nManobra: Desatracação\nData/Hora: 15/12/26 22:14\nDe: ALUMAR 1\nPara/Berço: ILHA DO MEDO\nAgência: WILLIAMS**",
   "AGHIA DYNAMI | 15/12/26 | 22:44 | EA | ALUMAR 1": "Navio: AGHIA DYNAMI\nManobra: Atracação\nData/Hora: 15/12/26 22:44\nDe: BOIA 19-24\nPara/Berço: ALUMAR 1\nAgência: GEM**",
+  "YUAN SHI HAI | 16/12/26 | 04:34 | DS | ILHA DO MEDO": "Navio: YUAN SHI HAI\nManobra: Desatracação\nData/Hora: 16/12/26 04:34\nDe: PIER 4 SUL\nPara/Berço: ILHA DO MEDO\nAgência: LMA SHIPPING **",
+  "LUNA HORIZON | 16/12/26 | 05:04 | DS | ILHA DO MEDO": "Navio: LUNA HORIZON\nManobra: Desatracação\nData/Hora: 16/12/26 05:04\nDe: PIER 4 NORTE\nPara/Berço: ILHA DO MEDO\nAgência: LACHMANN**",
+  "CAPE DIVERSITY | 16/12/26 | 05:04 | EA | PIER 4 SUL": "Navio: CAPE DIVERSITY\nManobra: Atracação\nData/Hora: 16/12/26 05:04\nDe: PONTO ALPHA\nPara/Berço: PIER 4 SUL\nAgência: LMA SHIPPING **",
+  "DAIWAN JUSTICE | 16/12/26 | 05:34 | DS | ILHA DO MEDO": "Navio: DAIWAN JUSTICE\nManobra: Desatracação\nData/Hora: 16/12/26 05:34\nDe: 102/CENTRO\nPara/Berço: ILHA DO MEDO\nAgência: AMART **",
   "DELOS C | 16/12/26 | 10:57 | EA | 106": "Navio: DELOS C\nManobra: Atracação\nData/Hora: 16/12/26 10:57\nDe: PONTO ALPHA\nPara/Berço: 106\nAgência: WILHELMSEN PORT**"
 }
