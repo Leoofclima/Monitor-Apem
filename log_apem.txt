@@ -24455,3 +24455,27 @@ Antes: 16/12/26 23:49
 Agora: 17/12/26 12:23
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[16/12/2026 20:00:23] MANOBRA CONCLUÍDA (navio atracou):
+Navio: RIGI
+Manobra: Atracação
+Data/Hora: 16/12/26 19:55 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 NORTE
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[16/12/2026 20:00:23] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: FORTE SAO MARCELO
+Manobra: Desatracação
+Data/Hora: 16/12/26 17:36
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[16/12/2026 20:00:23] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: AGILITY DIVA
+Manobra: Desatracação
+Data/Hora: 16/12/26 18:06
+De: 103/NORTE
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
