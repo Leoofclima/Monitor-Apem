@@ -24431,3 +24431,13 @@ De: PONTO ALPHA
 Para/Berço: 106
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[16/12/2026 15:30:26] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: STEFANOS T
+Manobra: Atracação
+Berço: 99
+Antes: 16/12/26 17:06
+Agora: 16/12/26 23:49
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
