@@ -24423,3 +24423,11 @@ De: PONTO ALPHA
 Para/Berço: ALUMAR 2
 Agência: ORION RODOS**
 --------------------------------------------------
+[16/12/2026 13:30:25] MANOBRA CONCLUÍDA (navio atracou):
+Navio: DELOS C
+Manobra: Atracação
+Data/Hora: 16/12/26 12:32 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: 106
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
