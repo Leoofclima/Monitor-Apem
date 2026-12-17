@@ -24487,3 +24487,11 @@ De: 105
 Para/Berço: ILHA DO MEDO
 Agência: GEM**
 --------------------------------------------------
+[16/12/2026 21:00:16] NOVA MANOBRA:
+Navio: ARIADNI
+Manobra: Atracação
+Data/Hora: 17/12/26 05:59
+De: BOIA 19-24
+Para/Berço: 105
+Agência: ORION RODOS**
+--------------------------------------------------
