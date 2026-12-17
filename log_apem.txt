@@ -24503,3 +24503,29 @@ De: 101/SUL
 Para/Berço: ILHA DO MEDO
 Agência: LBH BRASIL**
 --------------------------------------------------
+[17/12/2026 00:00:17] NOVA MANOBRA:
+Navio: NORD VANQUISH
+Manobra: Atracação
+Data/Hora: 17/12/26 18:04
+De: BOIA 19-24
+Para/Berço: 108
+Agência: GAC**
+--------------------------------------------------
+[17/12/2026 00:00:17] NOVA MANOBRA:
+Navio: BARBOSA LIMA SOBRINHO
+Manobra: Atracação
+Data/Hora: 17/12/26 19:04
+De: BOIA 19-24
+Para/Berço: 104
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[17/12/2026 00:00:17] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: ARIADNI
+Manobra: Atracação
+Berço: 105
+Antes: 17/12/26 05:59
+Agora: 17/12/26 06:29
+Agência: ORION RODOS**
+--------------------------------------------------
