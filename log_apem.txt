@@ -24635,3 +24635,27 @@ Agência: CARGONAVE**
 --------------------------------------------------
 [17/12/2026 10:00:37] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7d2d140fe1e0>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[17/12/2026 10:30:17] NOVA MANOBRA:
+Navio: CL SHA HE
+Manobra: Atracação
+Data/Hora: 17/12/26 19:04
+De: PONTO ALPHA
+Para/Berço: 102/CENTRO
+Agência: LBH BRASIL**
+--------------------------------------------------
+[17/12/2026 10:30:17] NOVA MANOBRA:
+Navio: GUO FU HAI
+Manobra: Atracação
+Data/Hora: 17/12/26 19:04
+De: BOIA 19-24
+Para/Berço: 100
+Agência: CARGONAVE**
+--------------------------------------------------
+[17/12/2026 10:30:17] MANOBRA CONCLUÍDA (navio atracou):
+Navio: ARIADNI
+Manobra: Atracação
+Data/Hora: 17/12/26 08:10 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 105
+Agência: ORION RODOS**
+--------------------------------------------------
