@@ -24529,3 +24529,11 @@ Antes: 17/12/26 05:59
 Agora: 17/12/26 06:29
 Agência: ORION RODOS**
 --------------------------------------------------
+[17/12/2026 01:30:20] MANOBRA CONCLUÍDA (navio atracou):
+Navio: SHANDONG DA CHENG
+Manobra: Atracação
+Data/Hora: 17/12/26 00:30 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: LMA SHIPPING **
+--------------------------------------------------
