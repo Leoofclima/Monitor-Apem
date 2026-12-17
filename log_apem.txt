@@ -24675,3 +24675,13 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: ISS**
 --------------------------------------------------
+[17/12/2026 12:00:23] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — STEFANOS T permanece no fundeio
+
+Navio: STEFANOS T
+Manobra: Atracação (cancelada)
+Previsão anterior: 17/12/26 12:23
+De: PONTO ALPHA
+Para/Berço: 99
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
