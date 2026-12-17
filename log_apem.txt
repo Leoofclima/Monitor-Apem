@@ -24769,3 +24769,11 @@ De: BOIA 19-24
 Para/Berço: 108
 Agência: GAC**
 --------------------------------------------------
+[17/12/2026 20:30:20] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: ORANGE FRIENDSHIP
+Manobra: Desatracação
+Data/Hora: 17/12/26 19:04
+De: 100
+Para/Berço: ILHA DO MEDO
+Agência: FERTIMPORT - S.L **
+--------------------------------------------------
