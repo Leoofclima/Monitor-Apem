@@ -24597,3 +24597,13 @@ Agência: LMA SHIPPING **
 --------------------------------------------------
 [17/12/2026 07:00:46] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7097d2a1adb0>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[17/12/2026 08:00:25] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: ORANGE FRIENDSHIP
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 17/12/26 09:53
+Agora: 17/12/26 19:04
+Agência: FERTIMPORT - S.L **
+--------------------------------------------------
