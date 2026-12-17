@@ -24753,3 +24753,19 @@ Agência: GEM**
 --------------------------------------------------
 [17/12/2026 18:30:39] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x75ad2924f5c0>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[17/12/2026 19:40:34] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: NIGHTLIFE
+Manobra: Desatracação
+Data/Hora: 17/12/26 18:04
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[17/12/2026 19:40:34] MANOBRA CONCLUÍDA (navio atracou):
+Navio: NORD VANQUISH
+Manobra: Atracação
+Data/Hora: 17/12/26 19:38 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 108
+Agência: GAC**
+--------------------------------------------------
