@@ -24545,3 +24545,19 @@ De: 100
 Para/Berço: ILHA DO MEDO
 Agência: FERTIMPORT - S.L **
 --------------------------------------------------
+[17/12/2026 03:30:26] NOVA MANOBRA:
+Navio: GUO FU HAI
+Manobra: Atracação
+Data/Hora: 17/12/26 10:23
+De: BOIA 19-24
+Para/Berço: 100
+Agência: CARGONAVE**
+--------------------------------------------------
+[17/12/2026 03:30:26] NOVA MANOBRA:
+Navio: AGHIA DYNAMI
+Manobra: Desatracação
+Data/Hora: 17/12/26 11:38
+De: ALUMAR 1
+Para/Berço: ILHA DO MEDO
+Agência: GEM**
+--------------------------------------------------
