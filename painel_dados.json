@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "17/12/2026 08:30:21",
+  "atualizado_em": "17/12/2026 09:00:21",
   "base": {
     "lat": -2.66098123540369,
     "lon": -44.356990008636686,
@@ -16,9 +16,9 @@
       "lon": null,
       "data_fundeio": "11/12/26",
       "hora_fundeio": "05:18",
-      "tempo_fundeado_horas": 147.2,
+      "tempo_fundeado_horas": 147.7,
       "previsao_atracacao": "17/12/2026 12:23",
-      "tempo_restante_horas": 3.9
+      "tempo_restante_horas": 3.4
     },
     {
       "area": "AREA 3",
@@ -30,7 +30,7 @@
       "lon": -44.158167,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "17:57",
-      "tempo_fundeado_horas": 638.6,
+      "tempo_fundeado_horas": 639.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -44,7 +44,7 @@
       "lon": -44.153167,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "22:00",
-      "tempo_fundeado_horas": 322.5,
+      "tempo_fundeado_horas": 323.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -58,7 +58,7 @@
       "lon": -44.108667,
       "data_fundeio": "04/12/26",
       "hora_fundeio": "10:36",
-      "tempo_fundeado_horas": 309.9,
+      "tempo_fundeado_horas": 310.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -72,7 +72,7 @@
       "lon": null,
       "data_fundeio": "10/12/26",
       "hora_fundeio": "18:05",
-      "tempo_fundeado_horas": 158.4,
+      "tempo_fundeado_horas": 158.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -86,7 +86,7 @@
       "lon": null,
       "data_fundeio": "13/12/26",
       "hora_fundeio": "16:55",
-      "tempo_fundeado_horas": 87.6,
+      "tempo_fundeado_horas": 88.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -100,9 +100,9 @@
       "lon": null,
       "data_fundeio": "16/12/26",
       "hora_fundeio": "17:39",
-      "tempo_fundeado_horas": 14.9,
+      "tempo_fundeado_horas": 15.4,
       "previsao_atracacao": "17/12/2026 10:23",
-      "tempo_restante_horas": 1.9
+      "tempo_restante_horas": 1.4
     },
     {
       "area": "AREA 4",
@@ -114,7 +114,7 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 1105.5,
+      "tempo_fundeado_horas": 1106.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -128,7 +128,7 @@
       "lon": -44.323667,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "04:00",
-      "tempo_fundeado_horas": 652.5,
+      "tempo_fundeado_horas": 653.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -142,7 +142,7 @@
       "lon": -44.206167,
       "data_fundeio": "24/11/26",
       "hora_fundeio": "14:30",
-      "tempo_fundeado_horas": 546.0,
+      "tempo_fundeado_horas": 546.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -156,7 +156,7 @@
       "lon": null,
       "data_fundeio": "05/12/26",
       "hora_fundeio": "00:03",
-      "tempo_fundeado_horas": 296.5,
+      "tempo_fundeado_horas": 297.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -170,7 +170,7 @@
       "lon": null,
       "data_fundeio": "06/12/26",
       "hora_fundeio": "00:48",
-      "tempo_fundeado_horas": 271.7,
+      "tempo_fundeado_horas": 272.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -184,7 +184,7 @@
       "lon": null,
       "data_fundeio": "07/12/26",
       "hora_fundeio": "14:24",
-      "tempo_fundeado_horas": 234.1,
+      "tempo_fundeado_horas": 234.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -198,7 +198,7 @@
       "lon": null,
       "data_fundeio": "09/12/26",
       "hora_fundeio": "18:41",
-      "tempo_fundeado_horas": 181.8,
+      "tempo_fundeado_horas": 182.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -212,7 +212,7 @@
       "lon": null,
       "data_fundeio": "11/12/26",
       "hora_fundeio": "16:30",
-      "tempo_fundeado_horas": 136.0,
+      "tempo_fundeado_horas": 136.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -226,7 +226,7 @@
       "lon": null,
       "data_fundeio": "12/12/26",
       "hora_fundeio": "04:21",
-      "tempo_fundeado_horas": 124.2,
+      "tempo_fundeado_horas": 124.7,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -240,7 +240,7 @@
       "lon": null,
       "data_fundeio": "12/12/26",
       "hora_fundeio": "16:01",
-      "tempo_fundeado_horas": 112.5,
+      "tempo_fundeado_horas": 113.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -254,7 +254,7 @@
       "lon": null,
       "data_fundeio": "13/12/26",
       "hora_fundeio": "15:05",
-      "tempo_fundeado_horas": 89.4,
+      "tempo_fundeado_horas": 89.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -268,9 +268,9 @@
       "lon": null,
       "data_fundeio": "14/12/26",
       "hora_fundeio": "14:30",
-      "tempo_fundeado_horas": 66.0,
+      "tempo_fundeado_horas": 66.5,
       "previsao_atracacao": "17/12/2026 19:04",
-      "tempo_restante_horas": 10.6
+      "tempo_restante_horas": 10.1
     },
     {
       "area": "AREA 4",
@@ -282,9 +282,9 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "03:18",
-      "tempo_fundeado_horas": 53.2,
+      "tempo_fundeado_horas": 53.7,
       "previsao_atracacao": "17/12/2026 10:23",
-      "tempo_restante_horas": 1.9
+      "tempo_restante_horas": 1.4
     },
     {
       "area": "AREA 4",
@@ -296,7 +296,7 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "04:44",
-      "tempo_fundeado_horas": 51.8,
+      "tempo_fundeado_horas": 52.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -310,7 +310,7 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "09:00",
-      "tempo_fundeado_horas": 47.5,
+      "tempo_fundeado_horas": 48.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -324,7 +324,7 @@
       "lon": null,
       "data_fundeio": "16/12/26",
       "hora_fundeio": "04:55",
-      "tempo_fundeado_horas": 27.6,
+      "tempo_fundeado_horas": 28.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -338,7 +338,7 @@
       "lon": -44.35,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "16:22",
-      "tempo_fundeado_horas": 328.1,
+      "tempo_fundeado_horas": 328.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -352,7 +352,7 @@
       "lon": null,
       "data_fundeio": "10/12/26",
       "hora_fundeio": "02:24",
-      "tempo_fundeado_horas": 174.1,
+      "tempo_fundeado_horas": 174.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -366,9 +366,9 @@
       "lon": null,
       "data_fundeio": "10/12/26",
       "hora_fundeio": "07:16",
-      "tempo_fundeado_horas": 169.2,
+      "tempo_fundeado_horas": 169.7,
       "previsao_atracacao": "17/12/2026 06:29",
-      "tempo_restante_horas": -2.0
+      "tempo_restante_horas": -2.5
     },
     {
       "area": "AREA 5",
@@ -380,7 +380,7 @@
       "lon": null,
       "data_fundeio": "13/12/26",
       "hora_fundeio": "18:24",
-      "tempo_fundeado_horas": 86.1,
+      "tempo_fundeado_horas": 86.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     }
@@ -396,7 +396,7 @@
       "lon": -44.323667,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "04:00",
-      "tempo_fundeado_horas": 652.5,
+      "tempo_fundeado_horas": 653.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 1,
@@ -412,7 +412,7 @@
       "lon": -44.35,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "16:22",
-      "tempo_fundeado_horas": 328.1,
+      "tempo_fundeado_horas": 328.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 2,
@@ -428,7 +428,7 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 1105.5,
+      "tempo_fundeado_horas": 1106.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 3,
@@ -444,7 +444,7 @@
       "lon": -44.206167,
       "data_fundeio": "24/11/26",
       "hora_fundeio": "14:30",
-      "tempo_fundeado_horas": 546.0,
+      "tempo_fundeado_horas": 546.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 4,
@@ -460,7 +460,7 @@
       "lon": -44.158167,
       "data_fundeio": "20/11/26",
       "hora_fundeio": "17:57",
-      "tempo_fundeado_horas": 638.6,
+      "tempo_fundeado_horas": 639.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 5,
@@ -476,7 +476,7 @@
       "lon": -44.153167,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "22:00",
-      "tempo_fundeado_horas": 322.5,
+      "tempo_fundeado_horas": 323.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 6,
@@ -492,7 +492,7 @@
       "lon": -44.108667,
       "data_fundeio": "04/12/26",
       "hora_fundeio": "10:36",
-      "tempo_fundeado_horas": 309.9,
+      "tempo_fundeado_horas": 310.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 7,
@@ -510,9 +510,9 @@
       "lon": null,
       "data_fundeio": "10/12/26",
       "hora_fundeio": "07:16",
-      "tempo_fundeado_horas": 169.2,
+      "tempo_fundeado_horas": 169.7,
       "previsao_atracacao": "17/12/2026 06:29",
-      "tempo_restante_horas": -2.0
+      "tempo_restante_horas": -2.5
     },
     {
       "area": "AREA 3",
@@ -524,9 +524,9 @@
       "lon": null,
       "data_fundeio": "16/12/26",
       "hora_fundeio": "17:39",
-      "tempo_fundeado_horas": 14.9,
+      "tempo_fundeado_horas": 15.4,
       "previsao_atracacao": "17/12/2026 10:23",
-      "tempo_restante_horas": 1.9
+      "tempo_restante_horas": 1.4
     },
     {
       "area": "AREA 4",
@@ -538,9 +538,9 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "03:18",
-      "tempo_fundeado_horas": 53.2,
+      "tempo_fundeado_horas": 53.7,
       "previsao_atracacao": "17/12/2026 10:23",
-      "tempo_restante_horas": 1.9
+      "tempo_restante_horas": 1.4
     }
   ]
 }
