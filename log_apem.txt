@@ -24693,3 +24693,43 @@ De: PONTO ALPHA
 Para/Berço: 99
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[17/12/2026 13:30:25] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: VANGELIS
+Manobra: Desatracação
+Data/Hora: 17/12/26 10:23
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[17/12/2026 13:30:25] MANOBRA CONCLUÍDA (navio atracou):
+Navio: BF HONGKONG
+Manobra: Atracação
+Data/Hora: 17/12/26 12:15 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[17/12/2026 13:30:25] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: CAPE DIVERSITY
+Manobra: Desatracação
+Data/Hora: 17/12/26 10:23
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[17/12/2026 13:30:25] MANOBRA CONCLUÍDA (navio atracou):
+Navio: SEA PONTA DA MADEIRA
+Manobra: Atracação
+Data/Hora: 17/12/26 13:00 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[17/12/2026 13:30:25] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: AGHIA DYNAMI
+Manobra: Desatracação
+Data/Hora: 17/12/26 11:38
+De: ALUMAR 1
+Para/Berço: ILHA DO MEDO
+Agência: GEM**
+--------------------------------------------------
