@@ -24607,3 +24607,29 @@ Antes: 17/12/26 09:53
 Agora: 17/12/26 19:04
 Agência: FERTIMPORT - S.L **
 --------------------------------------------------
+[17/12/2026 08:30:20] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: CAPTAIN D LEMPESIS
+Manobra: Desatracação
+Data/Hora: 17/12/26 06:29
+De: 101/SUL
+Para/Berço: ILHA DO MEDO
+Agência: LBH BRASIL**
+--------------------------------------------------
+[17/12/2026 08:30:20] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: AZUL
+Manobra: Desatracação
+Data/Hora: 17/12/26 06:29
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: GEM**
+--------------------------------------------------
+[17/12/2026 08:30:20] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — GUO FU HAI permanece no fundeio
+
+Navio: GUO FU HAI
+Manobra: Atracação (cancelada)
+Previsão anterior: 17/12/26 10:23
+De: BOIA 19-24
+Para/Berço: 100
+Agência: CARGONAVE**
+--------------------------------------------------
