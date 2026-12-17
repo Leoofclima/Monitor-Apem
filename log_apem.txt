@@ -24685,3 +24685,11 @@ De: PONTO ALPHA
 Para/Berço: 99
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[17/12/2026 12:30:27] NOVA MANOBRA:
+Navio: STEFANOS T
+Manobra: Atracação
+Data/Hora: 17/12/26 18:04
+De: PONTO ALPHA
+Para/Berço: 99
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
