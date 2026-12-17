@@ -24495,3 +24495,11 @@ De: BOIA 19-24
 Para/Berço: 105
 Agência: ORION RODOS**
 --------------------------------------------------
+[16/12/2026 23:00:21] NOVA MANOBRA:
+Navio: CAPTAIN D LEMPESIS
+Manobra: Desatracação
+Data/Hora: 17/12/26 06:29
+De: 101/SUL
+Para/Berço: ILHA DO MEDO
+Agência: LBH BRASIL**
+--------------------------------------------------
