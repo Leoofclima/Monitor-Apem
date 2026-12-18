@@ -24937,3 +24937,5 @@ Antes: 18/12/26 19:40
 Agora: 18/12/26 20:40
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[18/12/2026 19:00:44] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7fe6b780eed0>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
+--------------------------------------------------
