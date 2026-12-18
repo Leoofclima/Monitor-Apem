@@ -24939,3 +24939,11 @@ Agência: LMA SHIPPING **
 --------------------------------------------------
 [18/12/2026 19:00:44] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7fe6b780eed0>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[18/12/2026 19:30:24] NOVA MANOBRA:
+Navio: ETHRA DIAMOND
+Manobra: SS
+Data/Hora: 19/12/26 06:40
+De: BOIA 15
+Para/Berço: 
+Agência: CREWLOG**
+--------------------------------------------------
