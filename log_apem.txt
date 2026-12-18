@@ -24787,3 +24787,35 @@ Agência: WILHELMSEN PORT**
 --------------------------------------------------
 [17/12/2026 22:00:51] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7fd38f5abd40>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[17/12/2026 22:30:28] MANOBRA CONCLUÍDA (navio atracou):
+Navio: SM GEMINI2
+Manobra: Atracação
+Data/Hora: 17/12/26 21:40 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: ISS**
+--------------------------------------------------
+[17/12/2026 22:30:28] MANOBRA CONCLUÍDA (navio atracou):
+Navio: BARBOSA LIMA SOBRINHO
+Manobra: Atracação
+Data/Hora: 17/12/26 21:15 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 104
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[17/12/2026 22:30:28] MANOBRA CONCLUÍDA (navio atracou):
+Navio: GUO FU HAI
+Manobra: Atracação
+Data/Hora: 17/12/26 21:34 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 100
+Agência: CARGONAVE**
+--------------------------------------------------
+[17/12/2026 22:30:28] MANOBRA CONCLUÍDA (navio atracou):
+Navio: CL SHA HE
+Manobra: Atracação
+Data/Hora: 17/12/26 21:20 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: 102/CENTRO
+Agência: LBH BRASIL**
+--------------------------------------------------
