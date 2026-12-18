@@ -24819,3 +24819,11 @@ De: PONTO ALPHA
 Para/Berço: 102/CENTRO
 Agência: LBH BRASIL**
 --------------------------------------------------
+[18/12/2026 02:00:19] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: AMAZON PATHFINDER
+Manobra: Desatracação
+Data/Hora: 17/12/26 23:06
+De: ALUMAR 2
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
