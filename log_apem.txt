@@ -24857,3 +24857,21 @@ Agência: WILHELMSEN PORT**
 --------------------------------------------------
 [18/12/2026 10:30:58] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7ff7e6c61700>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[18/12/2026 11:00:29] NOVA MANOBRA:
+Navio: BF HONGKONG
+Manobra: Desatracação
+Data/Hora: 18/12/26 19:40
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[18/12/2026 11:00:29] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: BARBOSA LIMA SOBRINHO
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 18/12/26 23:32
+Agora: 19/12/26 00:02
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
