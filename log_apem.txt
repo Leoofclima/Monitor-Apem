@@ -24875,3 +24875,11 @@ Antes: 18/12/26 23:32
 Agora: 19/12/26 00:02
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[18/12/2026 15:00:24] MANOBRA CONCLUÍDA (navio atracou):
+Navio: CASTILLO DE SANTA MARIA
+Manobra: Atracação
+Data/Hora: 18/12/26 14:40 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: ALUMAR 1
+Agência: ORION RODOS**
+--------------------------------------------------
