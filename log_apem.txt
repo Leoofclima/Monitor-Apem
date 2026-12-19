@@ -25165,3 +25165,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[19/12/2026 19:00:22] NOVA MANOBRA:
+Navio: SEA PONTA DA MADEIRA
+Manobra: Desatracação
+Data/Hora: 20/12/26 01:14
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
