@@ -24981,3 +24981,11 @@ De: 108
 Para/Berço: ILHA DO MEDO
 Agência: GAC**
 --------------------------------------------------
+[19/12/2026 00:00:31] NOVA MANOBRA:
+Navio: ARIADNI
+Manobra: Desatracação
+Data/Hora: 19/12/26 12:06
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
