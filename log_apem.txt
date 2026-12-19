@@ -25083,3 +25083,21 @@ De: 108
 Para/Berço: ILHA DO MEDO
 Agência: GAC**
 --------------------------------------------------
+[19/12/2026 10:30:22] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: ARIADNI
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 19/12/26 12:06
+Agora: 19/12/26 13:36
+Agência: ORION RODOS**
+--------------------------------------------------
+[19/12/2026 10:30:22] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: SHANDONG DA CHENG
+Manobra: Desatracação
+Data/Hora: 19/12/26 08:06
+De: PIER 1
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
