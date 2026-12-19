@@ -25029,3 +25029,11 @@ De: ALUMAR 2
 Para/Berço: ILHA DO MEDO
 Agência: GEM**
 --------------------------------------------------
+[19/12/2026 03:30:23] MANOBRA CONCLUÍDA (navio atracou):
+Navio: SUPRA DUKE
+Manobra: Atracação
+Data/Hora: 19/12/26 03:00 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: ALUMAR 1
+Agência: LBH BRASIL**
+--------------------------------------------------
