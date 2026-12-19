@@ -25005,3 +25005,11 @@ De: ALUMAR 1
 Para/Berço: ALUMAR 2
 Agência: ORION RODOS**
 --------------------------------------------------
+[19/12/2026 02:30:19] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: BARBOSA LIMA SOBRINHO
+Manobra: Desatracação
+Data/Hora: 19/12/26 00:02
+De: 104
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
