@@ -25013,3 +25013,19 @@ De: 104
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[19/12/2026 03:00:24] MANOBRA CONCLUÍDA (navio atracou):
+Navio: GENCO INTREPID
+Manobra: Atracação
+Data/Hora: 19/12/26 02:30 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 NORTE
+Agência: THP SHIPPING **
+--------------------------------------------------
+[19/12/2026 03:00:24] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: ASTRO REGULUS
+Manobra: Desatracação
+Data/Hora: 19/12/26 00:17
+De: ALUMAR 2
+Para/Berço: ILHA DO MEDO
+Agência: GEM**
+--------------------------------------------------
