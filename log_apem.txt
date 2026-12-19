@@ -25109,3 +25109,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 1
 Agência: ISS**
 --------------------------------------------------
+[19/12/2026 12:00:23] NOVA MANOBRA:
+Navio: DELOS C
+Manobra: Desatracação
+Data/Hora: 19/12/26 20:23
+De: 106
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
