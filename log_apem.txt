@@ -24965,3 +24965,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 1
 Agência: ISS**
 --------------------------------------------------
+[18/12/2026 22:00:23] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: BF HONGKONG
+Manobra: Desatracação
+Data/Hora: 18/12/26 20:40
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
