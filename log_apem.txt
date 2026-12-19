@@ -25059,3 +25059,27 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[19/12/2026 09:00:27] NOVA MANOBRA:
+Navio: ETHRA DIAMOND
+Manobra: SS
+Data/Hora: 19/12/26 06:40
+De: AREA 3
+Para/Berço: ILHA DO MEDO
+Agência: CREWLOG**
+--------------------------------------------------
+[19/12/2026 09:00:27] MANOBRA CANCELADA/SUMIU (não encontrado em Navios Atracados):
+Navio: ETHRA DIAMOND
+Manobra: SS
+Data/Hora: 19/12/26 06:40
+De: AREA 3
+Para/Berço: 
+Agência: CREWLOG**
+--------------------------------------------------
+[19/12/2026 09:00:27] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: NORD VANQUISH
+Manobra: Desatracação
+Data/Hora: 19/12/26 07:36
+De: 108
+Para/Berço: ILHA DO MEDO
+Agência: GAC**
+--------------------------------------------------
