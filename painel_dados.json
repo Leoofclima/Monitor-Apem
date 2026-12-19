@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "19/12/2026 11:29:29",
+  "atualizado_em": "19/12/2026 11:30:24",
   "base": {
     "lat": -2.66098123540369,
     "lon": -44.356990008636686,
@@ -128,7 +128,7 @@
       "lon": null,
       "data_fundeio": "05/12/26",
       "hora_fundeio": "00:03",
-      "tempo_fundeado_horas": 347.4,
+      "tempo_fundeado_horas": 347.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -184,7 +184,7 @@
       "lon": null,
       "data_fundeio": "12/12/26",
       "hora_fundeio": "04:21",
-      "tempo_fundeado_horas": 175.1,
+      "tempo_fundeado_horas": 175.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
