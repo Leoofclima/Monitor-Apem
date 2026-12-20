@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "20/12/2026 11:00:22",
+  "atualizado_em": "20/12/2026 11:30:25",
   "base": {
     "lat": -2.66098123540369,
     "lon": -44.356990008636686,
@@ -16,7 +16,7 @@
       "lon": null,
       "data_fundeio": "18/12/26",
       "hora_fundeio": "15:12",
-      "tempo_fundeado_horas": 43.8,
+      "tempo_fundeado_horas": 44.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -30,9 +30,9 @@
       "lon": null,
       "data_fundeio": "19/12/26",
       "hora_fundeio": "07:07",
-      "tempo_fundeado_horas": 27.9,
+      "tempo_fundeado_horas": 28.4,
       "previsao_atracacao": "20/12/2026 09:17",
-      "tempo_restante_horas": -1.7
+      "tempo_restante_horas": -2.2
     },
     {
       "area": "AREA 3",
@@ -44,9 +44,9 @@
       "lon": -44.153167,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "22:00",
-      "tempo_fundeado_horas": 397.0,
+      "tempo_fundeado_horas": 397.5,
       "previsao_atracacao": "20/12/2026 14:27",
-      "tempo_restante_horas": 3.4
+      "tempo_restante_horas": 2.9
     },
     {
       "area": "AREA 3",
@@ -58,7 +58,7 @@
       "lon": -44.108667,
       "data_fundeio": "04/12/26",
       "hora_fundeio": "10:36",
-      "tempo_fundeado_horas": 384.4,
+      "tempo_fundeado_horas": 384.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -72,7 +72,7 @@
       "lon": null,
       "data_fundeio": "16/12/26",
       "hora_fundeio": "11:10",
-      "tempo_fundeado_horas": 95.8,
+      "tempo_fundeado_horas": 96.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -86,7 +86,7 @@
       "lon": null,
       "data_fundeio": "19/12/26",
       "hora_fundeio": "03:30",
-      "tempo_fundeado_horas": 31.5,
+      "tempo_fundeado_horas": 32.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -100,7 +100,7 @@
       "lon": null,
       "data_fundeio": "19/12/26",
       "hora_fundeio": "11:42",
-      "tempo_fundeado_horas": 23.3,
+      "tempo_fundeado_horas": 23.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -114,7 +114,7 @@
       "lon": null,
       "data_fundeio": "19/12/26",
       "hora_fundeio": "23:39",
-      "tempo_fundeado_horas": 11.4,
+      "tempo_fundeado_horas": 11.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -128,7 +128,7 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 1180.0,
+      "tempo_fundeado_horas": 1180.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -142,7 +142,7 @@
       "lon": null,
       "data_fundeio": "05/12/26",
       "hora_fundeio": "00:03",
-      "tempo_fundeado_horas": 371.0,
+      "tempo_fundeado_horas": 371.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -156,7 +156,7 @@
       "lon": null,
       "data_fundeio": "09/12/26",
       "hora_fundeio": "18:41",
-      "tempo_fundeado_horas": 256.3,
+      "tempo_fundeado_horas": 256.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -170,9 +170,9 @@
       "lon": null,
       "data_fundeio": "11/12/26",
       "hora_fundeio": "16:30",
-      "tempo_fundeado_horas": 210.5,
+      "tempo_fundeado_horas": 211.0,
       "previsao_atracacao": "20/12/2026 22:01",
-      "tempo_restante_horas": 11.0
+      "tempo_restante_horas": 10.5
     },
     {
       "area": "AREA 4",
@@ -184,7 +184,7 @@
       "lon": null,
       "data_fundeio": "12/12/26",
       "hora_fundeio": "04:21",
-      "tempo_fundeado_horas": 198.7,
+      "tempo_fundeado_horas": 199.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -198,7 +198,7 @@
       "lon": null,
       "data_fundeio": "12/12/26",
       "hora_fundeio": "16:01",
-      "tempo_fundeado_horas": 187.0,
+      "tempo_fundeado_horas": 187.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -212,7 +212,7 @@
       "lon": null,
       "data_fundeio": "13/12/26",
       "hora_fundeio": "15:05",
-      "tempo_fundeado_horas": 163.9,
+      "tempo_fundeado_horas": 164.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -226,7 +226,7 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "04:44",
-      "tempo_fundeado_horas": 126.3,
+      "tempo_fundeado_horas": 126.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -240,7 +240,7 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "09:00",
-      "tempo_fundeado_horas": 122.0,
+      "tempo_fundeado_horas": 122.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -254,7 +254,7 @@
       "lon": null,
       "data_fundeio": "16/12/26",
       "hora_fundeio": "04:55",
-      "tempo_fundeado_horas": 102.1,
+      "tempo_fundeado_horas": 102.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -268,9 +268,9 @@
       "lon": null,
       "data_fundeio": "17/12/26",
       "hora_fundeio": "09:00",
-      "tempo_fundeado_horas": 74.0,
+      "tempo_fundeado_horas": 74.5,
       "previsao_atracacao": "20/12/2026 13:42",
-      "tempo_restante_horas": 2.7
+      "tempo_restante_horas": 2.2
     },
     {
       "area": "AREA 4",
@@ -282,7 +282,7 @@
       "lon": null,
       "data_fundeio": "17/12/26",
       "hora_fundeio": "10:50",
-      "tempo_fundeado_horas": 72.2,
+      "tempo_fundeado_horas": 72.7,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -296,7 +296,21 @@
       "lon": null,
       "data_fundeio": "18/12/26",
       "hora_fundeio": "16:06",
-      "tempo_fundeado_horas": 42.9,
+      "tempo_fundeado_horas": 43.4,
+      "previsao_atracacao": null,
+      "tempo_restante_horas": null
+    },
+    {
+      "area": "AREA 4",
+      "nome": "TEAM DREAM",
+      "bandeira": "MARSHALL ISLANDS",
+      "imo": "9605982",
+      "agencia": "LACHMANN**",
+      "lat": null,
+      "lon": null,
+      "data_fundeio": "20/12/26",
+      "hora_fundeio": "11:04",
+      "tempo_fundeado_horas": 0.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -310,7 +324,7 @@
       "lon": -44.35,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "16:22",
-      "tempo_fundeado_horas": 402.6,
+      "tempo_fundeado_horas": 403.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -324,7 +338,7 @@
       "lon": null,
       "data_fundeio": "10/12/26",
       "hora_fundeio": "02:24",
-      "tempo_fundeado_horas": 248.6,
+      "tempo_fundeado_horas": 249.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -338,7 +352,7 @@
       "lon": null,
       "data_fundeio": "13/12/26",
       "hora_fundeio": "18:24",
-      "tempo_fundeado_horas": 160.6,
+      "tempo_fundeado_horas": 161.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -352,7 +366,7 @@
       "lon": null,
       "data_fundeio": "20/12/26",
       "hora_fundeio": "10:26",
-      "tempo_fundeado_horas": 0.6,
+      "tempo_fundeado_horas": 1.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -366,43 +380,27 @@
       "lon": null,
       "data_fundeio": "20/12/26",
       "hora_fundeio": "10:55",
-      "tempo_fundeado_horas": 0.1,
+      "tempo_fundeado_horas": 0.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     }
   ],
   "rota_sugerida": [
     {
-      "area": "AREA 3",
-      "nome": "PEPPINO",
-      "bandeira": "MALTA",
-      "imo": "9586708",
-      "agencia": "ORION RODOS**",
-      "lat": -2.150833,
-      "lon": -44.153167,
+      "area": "AREA 5",
+      "nome": "HOANH SON PACIFIC",
+      "bandeira": "PANAMA",
+      "imo": "9324239",
+      "agencia": "CARGONAVE**",
+      "lat": -2.4005,
+      "lon": -44.35,
       "data_fundeio": "03/12/26",
-      "hora_fundeio": "22:00",
-      "tempo_fundeado_horas": 397.0,
-      "previsao_atracacao": "20/12/2026 14:27",
-      "tempo_restante_horas": 3.4,
-      "ordem": 1,
-      "distancia_trecho_km": 63.2
-    },
-    {
-      "area": "AREA 3",
-      "nome": "URAIRAT NAREE",
-      "bandeira": "",
-      "imo": "9883663",
-      "agencia": "ALPHAMAR**",
-      "lat": -2.093333,
-      "lon": -44.108667,
-      "data_fundeio": "04/12/26",
-      "hora_fundeio": "10:36",
-      "tempo_fundeado_horas": 384.4,
+      "hora_fundeio": "16:22",
+      "tempo_fundeado_horas": 403.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 2,
-      "distancia_trecho_km": 8.1
+      "ordem": 1,
+      "distancia_trecho_km": 30.1
     },
     {
       "area": "AREA 4",
@@ -414,27 +412,27 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 1180.0,
+      "tempo_fundeado_horas": 1180.5,
+      "previsao_atracacao": null,
+      "tempo_restante_horas": null,
+      "ordem": 2,
+      "distancia_trecho_km": 11.5
+    },
+    {
+      "area": "AREA 3",
+      "nome": "URAIRAT NAREE",
+      "bandeira": "",
+      "imo": "9883663",
+      "agencia": "ALPHAMAR**",
+      "lat": -2.093333,
+      "lon": -44.108667,
+      "data_fundeio": "04/12/26",
+      "hora_fundeio": "10:36",
+      "tempo_fundeado_horas": 384.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 3,
       "distancia_trecho_km": 37.2
-    },
-    {
-      "area": "AREA 5",
-      "nome": "HOANH SON PACIFIC",
-      "bandeira": "PANAMA",
-      "imo": "9324239",
-      "agencia": "CARGONAVE**",
-      "lat": -2.4005,
-      "lon": -44.35,
-      "data_fundeio": "03/12/26",
-      "hora_fundeio": "16:22",
-      "tempo_fundeado_horas": 402.6,
-      "previsao_atracacao": null,
-      "tempo_restante_horas": null,
-      "ordem": 4,
-      "distancia_trecho_km": 11.5
     }
   ],
   "navios_atracando_em_breve": [
@@ -448,9 +446,9 @@
       "lon": null,
       "data_fundeio": "19/12/26",
       "hora_fundeio": "07:07",
-      "tempo_fundeado_horas": 27.9,
+      "tempo_fundeado_horas": 28.4,
       "previsao_atracacao": "20/12/2026 09:17",
-      "tempo_restante_horas": -1.7
+      "tempo_restante_horas": -2.2
     },
     {
       "area": "AREA 4",
@@ -462,9 +460,23 @@
       "lon": null,
       "data_fundeio": "17/12/26",
       "hora_fundeio": "09:00",
-      "tempo_fundeado_horas": 74.0,
+      "tempo_fundeado_horas": 74.5,
       "previsao_atracacao": "20/12/2026 13:42",
-      "tempo_restante_horas": 2.7
+      "tempo_restante_horas": 2.2
+    },
+    {
+      "area": "AREA 3",
+      "nome": "PEPPINO",
+      "bandeira": "MALTA",
+      "imo": "9586708",
+      "agencia": "ORION RODOS**",
+      "lat": -2.150833,
+      "lon": -44.153167,
+      "data_fundeio": "03/12/26",
+      "hora_fundeio": "22:00",
+      "tempo_fundeado_horas": 397.5,
+      "previsao_atracacao": "20/12/2026 14:27",
+      "tempo_restante_horas": 2.9
     }
   ]
 }
