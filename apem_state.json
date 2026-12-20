@@ -1,9 +1,7 @@
 {
-  "HONESTY | 20/12/26 | 13:42 | EA | 104": "Navio: HONESTY\nManobra: Atracação\nData/Hora: 20/12/26 13:42\nDe: BOIA 19-24\nPara/Berço: 104\nAgência: WILHELMSEN PORT**",
-  "PEPPINO | 20/12/26 | 14:27 | EA | ALUMAR 2": "Navio: PEPPINO\nManobra: Atracação\nData/Hora: 20/12/26 14:27\nDe: PONTO ALPHA\nPara/Berço: ALUMAR 2\nAgência: ORION RODOS**",
-  "STEFANOS T | 20/12/26 | 15:12 | DS | ILHA DO MEDO": "Navio: STEFANOS T\nManobra: Desatracação\nData/Hora: 20/12/26 15:12\nDe: 99\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
   "PARNASSOS | 20/12/26 | 22:01 | EA | PIER 3 NORTE": "Navio: PARNASSOS\nManobra: Atracação\nData/Hora: 20/12/26 22:01\nDe: BOIA 19-24\nPara/Berço: PIER 3 NORTE\nAgência: WILHELMSEN PORT**",
   "GOOD HEART | 20/12/26 | 22:31 | EA | 100": "Navio: GOOD HEART\nManobra: Atracação\nData/Hora: 20/12/26 22:31\nDe: BOIA 19-24\nPara/Berço: 100\nAgência: WAYPOINT (SÃO LUIS)*",
+  "GUO FU HAI | 20/12/26 | 22:31 | DS | ILHA DO MEDO": "Navio: GUO FU HAI\nManobra: Desatracação\nData/Hora: 20/12/26 22:31\nDe: 100\nPara/Berço: ILHA DO MEDO\nAgência: CARGONAVE**",
   "COSCO SHIPPING VISION | 21/12/26 | 09:53 | EA | 99": "Navio: COSCO SHIPPING VISION\nManobra: Atracação\nData/Hora: 21/12/26 09:53\nDe: BOIA 19-24\nPara/Berço: 99\nAgência: WILHELMSEN PORT**",
   "PIS PRECIOUS | 21/12/26 | 09:53 | EA | 108": "Navio: PIS PRECIOUS\nManobra: Atracação\nData/Hora: 21/12/26 09:53\nDe: PONTO ALPHA\nPara/Berço: 108\nAgência: ISS**"
 }

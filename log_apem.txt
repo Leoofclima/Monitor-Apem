@@ -25349,3 +25349,35 @@ Agência: ORION RODOS**
 --------------------------------------------------
 [20/12/2026 16:30:44] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7f90a2d142f0>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[20/12/2026 17:00:29] NOVA MANOBRA:
+Navio: GUO FU HAI
+Manobra: Desatracação
+Data/Hora: 20/12/26 22:31
+De: 100
+Para/Berço: ILHA DO MEDO
+Agência: CARGONAVE**
+--------------------------------------------------
+[20/12/2026 17:00:29] MANOBRA CONCLUÍDA (navio atracou):
+Navio: HONESTY
+Manobra: Atracação
+Data/Hora: 20/12/26 15:30 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 104
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[20/12/2026 17:00:29] MANOBRA CONCLUÍDA (navio atracou):
+Navio: PEPPINO
+Manobra: Atracação
+Data/Hora: 20/12/26 16:35 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: ALUMAR 2
+Agência: ORION RODOS**
+--------------------------------------------------
+[20/12/2026 17:00:29] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: STEFANOS T
+Manobra: Desatracação
+Data/Hora: 20/12/26 15:12
+De: 99
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
