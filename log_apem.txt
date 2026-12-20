@@ -25265,3 +25265,13 @@ De: 99
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[20/12/2026 10:00:27] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: GOOD HEART
+Manobra: Atracação
+Berço: 100
+Antes: 20/12/26 13:42
+Agora: 20/12/26 22:01
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
