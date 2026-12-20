@@ -25201,3 +25201,11 @@ De: PIER 3 NORTE
 Para/Berço: ILHA DO MEDO
 Agência: THP SHIPPING **
 --------------------------------------------------
+[19/12/2026 22:00:40] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: DELOS C
+Manobra: Desatracação
+Data/Hora: 19/12/26 20:23
+De: 106
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
