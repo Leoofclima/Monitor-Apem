@@ -25185,3 +25185,19 @@ De: BOIA 19-24
 Para/Berço: 100
 Agência: WAYPOINT (SÃO LUIS)*
 --------------------------------------------------
+[19/12/2026 21:30:27] NOVA MANOBRA:
+Navio: YUAN ZHUO HAI
+Manobra: Atracação
+Data/Hora: 20/12/26 09:17
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: ISS**
+--------------------------------------------------
+[19/12/2026 21:30:27] NOVA MANOBRA:
+Navio: GENCO INTREPID
+Manobra: Desatracação
+Data/Hora: 20/12/26 09:17
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: THP SHIPPING **
+--------------------------------------------------
