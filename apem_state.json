@@ -1,5 +1,6 @@
 {
   "DELOS C | 19/12/26 | 20:23 | DS | ILHA DO MEDO": "Navio: DELOS C\nManobra: Desatracação\nData/Hora: 19/12/26 20:23\nDe: 106\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
   "EQUINOX GALINI | 19/12/26 | 20:53 | EA | 105": "Navio: EQUINOX GALINI\nManobra: Atracação\nData/Hora: 19/12/26 20:53\nDe: BOIA 19-24\nPara/Berço: 105\nAgência: WAYPOINT (SÃO LUIS)*",
-  "SEA PONTA DA MADEIRA | 20/12/26 | 01:14 | DS | ILHA DO MEDO": "Navio: SEA PONTA DA MADEIRA\nManobra: Desatracação\nData/Hora: 20/12/26 01:14\nDe: PIER 4 SUL\nPara/Berço: ILHA DO MEDO\nAgência: LMA SHIPPING **"
+  "SEA PONTA DA MADEIRA | 20/12/26 | 01:14 | DS | ILHA DO MEDO": "Navio: SEA PONTA DA MADEIRA\nManobra: Desatracação\nData/Hora: 20/12/26 01:14\nDe: PIER 4 SUL\nPara/Berço: ILHA DO MEDO\nAgência: LMA SHIPPING **",
+  "GOOD HEART | 20/12/26 | 13:42 | EA | 100": "Navio: GOOD HEART\nManobra: Atracação\nData/Hora: 20/12/26 13:42\nDe: BOIA 19-24\nPara/Berço: 100\nAgência: WAYPOINT (SÃO LUIS)*"
 }
