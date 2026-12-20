@@ -25325,3 +25325,5 @@ Antes: 20/12/26 22:01
 Agora: 20/12/26 22:31
 Agência: WAYPOINT (SÃO LUIS)*
 --------------------------------------------------
+[20/12/2026 13:30:57] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7f81a5de55e0>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
+--------------------------------------------------
