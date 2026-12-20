@@ -25275,3 +25275,19 @@ Antes: 20/12/26 13:42
 Agora: 20/12/26 22:01
 Agência: WAYPOINT (SÃO LUIS)*
 --------------------------------------------------
+[20/12/2026 12:00:20] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: SEA PONTA DA MADEIRA
+Manobra: Desatracação
+Data/Hora: 20/12/26 08:47
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[20/12/2026 12:00:20] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: GENCO INTREPID
+Manobra: Desatracação
+Data/Hora: 20/12/26 09:17
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: THP SHIPPING **
+--------------------------------------------------
