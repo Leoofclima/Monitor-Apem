@@ -25209,3 +25209,11 @@ De: 106
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[19/12/2026 22:30:25] NOVA MANOBRA:
+Navio: HONESTY
+Manobra: Atracação
+Data/Hora: 20/12/26 13:42
+De: BOIA 19-24
+Para/Berço: 104
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
