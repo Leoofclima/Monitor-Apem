@@ -25239,3 +25239,19 @@ Agência: WAYPOINT (SÃO LUIS)*
 --------------------------------------------------
 [20/12/2026 06:01:00] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7f40b8a74650>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[20/12/2026 07:00:31] NOVA MANOBRA:
+Navio: CASTILLO DE SANTA MARIA
+Manobra: Desatracação
+Data/Hora: 20/12/26 13:57
+De: ALUMAR 2
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
+[20/12/2026 07:00:31] NOVA MANOBRA:
+Navio: PEPPINO
+Manobra: Atracação
+Data/Hora: 20/12/26 14:27
+De: PONTO ALPHA
+Para/Berço: ALUMAR 2
+Agência: ORION RODOS**
+--------------------------------------------------
