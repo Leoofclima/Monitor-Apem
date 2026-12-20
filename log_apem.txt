@@ -25227,3 +25227,11 @@ Antes: 20/12/26 01:14
 Agora: 20/12/26 08:47
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[20/12/2026 00:00:26] MANOBRA CONCLUÍDA (navio atracou):
+Navio: EQUINOX GALINI
+Manobra: Atracação
+Data/Hora: 19/12/26 23:00 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 105
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
