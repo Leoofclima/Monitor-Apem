@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "19/12/2026 23:00:24",
+  "atualizado_em": "19/12/2026 23:30:25",
   "base": {
     "lat": -2.66098123540369,
     "lon": -44.356990008636686,
@@ -16,7 +16,7 @@
       "lon": null,
       "data_fundeio": "18/12/26",
       "hora_fundeio": "15:12",
-      "tempo_fundeado_horas": 31.8,
+      "tempo_fundeado_horas": 32.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -30,9 +30,9 @@
       "lon": null,
       "data_fundeio": "19/12/26",
       "hora_fundeio": "07:07",
-      "tempo_fundeado_horas": 15.9,
+      "tempo_fundeado_horas": 16.4,
       "previsao_atracacao": "20/12/2026 09:17",
-      "tempo_restante_horas": 10.3
+      "tempo_restante_horas": 9.8
     },
     {
       "area": "AREA 3",
@@ -44,7 +44,7 @@
       "lon": -44.153167,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "22:00",
-      "tempo_fundeado_horas": 385.0,
+      "tempo_fundeado_horas": 385.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -58,7 +58,7 @@
       "lon": -44.108667,
       "data_fundeio": "04/12/26",
       "hora_fundeio": "10:36",
-      "tempo_fundeado_horas": 372.4,
+      "tempo_fundeado_horas": 372.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -72,7 +72,7 @@
       "lon": null,
       "data_fundeio": "16/12/26",
       "hora_fundeio": "11:10",
-      "tempo_fundeado_horas": 83.8,
+      "tempo_fundeado_horas": 84.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -86,7 +86,7 @@
       "lon": null,
       "data_fundeio": "19/12/26",
       "hora_fundeio": "03:30",
-      "tempo_fundeado_horas": 19.5,
+      "tempo_fundeado_horas": 20.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -100,7 +100,7 @@
       "lon": null,
       "data_fundeio": "19/12/26",
       "hora_fundeio": "11:42",
-      "tempo_fundeado_horas": 11.3,
+      "tempo_fundeado_horas": 11.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -114,7 +114,7 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 1168.0,
+      "tempo_fundeado_horas": 1168.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -128,23 +128,9 @@
       "lon": null,
       "data_fundeio": "05/12/26",
       "hora_fundeio": "00:03",
-      "tempo_fundeado_horas": 359.0,
+      "tempo_fundeado_horas": 359.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
-    },
-    {
-      "area": "AREA 4",
-      "nome": "EQUINOX GALINI",
-      "bandeira": "",
-      "imo": "9503990",
-      "agencia": "WAYPOINT (SÃO LUIS)*",
-      "lat": null,
-      "lon": null,
-      "data_fundeio": "07/12/26",
-      "hora_fundeio": "14:24",
-      "tempo_fundeado_horas": 296.6,
-      "previsao_atracacao": "19/12/2026 20:53",
-      "tempo_restante_horas": -2.1
     },
     {
       "area": "AREA 4",
@@ -156,7 +142,7 @@
       "lon": null,
       "data_fundeio": "09/12/26",
       "hora_fundeio": "18:41",
-      "tempo_fundeado_horas": 244.3,
+      "tempo_fundeado_horas": 244.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -170,9 +156,9 @@
       "lon": null,
       "data_fundeio": "11/12/26",
       "hora_fundeio": "16:30",
-      "tempo_fundeado_horas": 198.5,
+      "tempo_fundeado_horas": 199.0,
       "previsao_atracacao": "20/12/2026 13:42",
-      "tempo_restante_horas": 14.7
+      "tempo_restante_horas": 14.2
     },
     {
       "area": "AREA 4",
@@ -184,7 +170,7 @@
       "lon": null,
       "data_fundeio": "12/12/26",
       "hora_fundeio": "04:21",
-      "tempo_fundeado_horas": 186.7,
+      "tempo_fundeado_horas": 187.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -198,7 +184,7 @@
       "lon": null,
       "data_fundeio": "12/12/26",
       "hora_fundeio": "16:01",
-      "tempo_fundeado_horas": 175.0,
+      "tempo_fundeado_horas": 175.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -212,7 +198,7 @@
       "lon": null,
       "data_fundeio": "13/12/26",
       "hora_fundeio": "15:05",
-      "tempo_fundeado_horas": 151.9,
+      "tempo_fundeado_horas": 152.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -226,7 +212,7 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "04:44",
-      "tempo_fundeado_horas": 114.3,
+      "tempo_fundeado_horas": 114.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -240,7 +226,7 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "09:00",
-      "tempo_fundeado_horas": 110.0,
+      "tempo_fundeado_horas": 110.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -254,7 +240,7 @@
       "lon": null,
       "data_fundeio": "16/12/26",
       "hora_fundeio": "04:55",
-      "tempo_fundeado_horas": 90.1,
+      "tempo_fundeado_horas": 90.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -268,9 +254,9 @@
       "lon": null,
       "data_fundeio": "17/12/26",
       "hora_fundeio": "09:00",
-      "tempo_fundeado_horas": 62.0,
+      "tempo_fundeado_horas": 62.5,
       "previsao_atracacao": "20/12/2026 13:42",
-      "tempo_restante_horas": 14.7
+      "tempo_restante_horas": 14.2
     },
     {
       "area": "AREA 4",
@@ -282,7 +268,7 @@
       "lon": null,
       "data_fundeio": "17/12/26",
       "hora_fundeio": "10:50",
-      "tempo_fundeado_horas": 60.2,
+      "tempo_fundeado_horas": 60.7,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -296,7 +282,7 @@
       "lon": null,
       "data_fundeio": "18/12/26",
       "hora_fundeio": "16:06",
-      "tempo_fundeado_horas": 30.9,
+      "tempo_fundeado_horas": 31.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -310,7 +296,7 @@
       "lon": -44.35,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "16:22",
-      "tempo_fundeado_horas": 390.6,
+      "tempo_fundeado_horas": 391.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -324,7 +310,7 @@
       "lon": null,
       "data_fundeio": "10/12/26",
       "hora_fundeio": "02:24",
-      "tempo_fundeado_horas": 236.6,
+      "tempo_fundeado_horas": 237.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -338,7 +324,7 @@
       "lon": null,
       "data_fundeio": "13/12/26",
       "hora_fundeio": "18:24",
-      "tempo_fundeado_horas": 148.6,
+      "tempo_fundeado_horas": 149.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     }
@@ -354,7 +340,7 @@
       "lon": -44.35,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "16:22",
-      "tempo_fundeado_horas": 390.6,
+      "tempo_fundeado_horas": 391.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 1,
@@ -370,7 +356,7 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 1168.0,
+      "tempo_fundeado_horas": 1168.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 2,
@@ -386,7 +372,7 @@
       "lon": -44.153167,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "22:00",
-      "tempo_fundeado_horas": 385.0,
+      "tempo_fundeado_horas": 385.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 3,
@@ -402,27 +388,12 @@
       "lon": -44.108667,
       "data_fundeio": "04/12/26",
       "hora_fundeio": "10:36",
-      "tempo_fundeado_horas": 372.4,
+      "tempo_fundeado_horas": 372.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 4,
       "distancia_trecho_km": 8.1
     }
   ],
-  "navios_atracando_em_breve": [
-    {
-      "area": "AREA 4",
-      "nome": "EQUINOX GALINI",
-      "bandeira": "",
-      "imo": "9503990",
-      "agencia": "WAYPOINT (SÃO LUIS)*",
-      "lat": null,
-      "lon": null,
-      "data_fundeio": "07/12/26",
-      "hora_fundeio": "14:24",
-      "tempo_fundeado_horas": 296.6,
-      "previsao_atracacao": "19/12/2026 20:53",
-      "tempo_restante_horas": -2.1
-    }
-  ]
+  "navios_atracando_em_breve": []
 }
