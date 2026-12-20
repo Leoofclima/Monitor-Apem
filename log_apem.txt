@@ -25257,3 +25257,11 @@ Agência: ORION RODOS**
 --------------------------------------------------
 [20/12/2026 08:00:54] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7f30a1741a60>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[20/12/2026 09:00:25] NOVA MANOBRA:
+Navio: STEFANOS T
+Manobra: Desatracação
+Data/Hora: 20/12/26 15:12
+De: 99
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
