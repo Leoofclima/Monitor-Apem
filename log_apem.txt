@@ -25315,3 +25315,13 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: ISS**
 --------------------------------------------------
+[20/12/2026 13:00:24] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: GOOD HEART
+Manobra: Atracação
+Berço: 100
+Antes: 20/12/26 22:01
+Agora: 20/12/26 22:31
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
