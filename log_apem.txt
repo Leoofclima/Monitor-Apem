@@ -25449,3 +25449,19 @@ Agência: WILHELMSEN PORT**
 --------------------------------------------------
 [21/12/2026 01:13:06] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7f4396e3eed0>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[21/12/2026 01:30:26] MANOBRA CONCLUÍDA (navio atracou):
+Navio: GOOD HEART
+Manobra: Atracação
+Data/Hora: 21/12/26 00:40 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 100
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
+[21/12/2026 01:30:26] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: GUO FU HAI
+Manobra: Desatracação
+Data/Hora: 20/12/26 22:31
+De: 100
+Para/Berço: ILHA DO MEDO
+Agência: CARGONAVE**
+--------------------------------------------------
