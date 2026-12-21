@@ -25555,3 +25555,27 @@ Agência: ORION RODOS**
 --------------------------------------------------
 [21/12/2026 13:00:55] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7fea15aaf290>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[21/12/2026 13:30:35] MANOBRA CONCLUÍDA (navio atracou):
+Navio: PIS PRECIOUS
+Manobra: Atracação
+Data/Hora: 21/12/26 12:40 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: 108
+Agência: ISS**
+--------------------------------------------------
+[21/12/2026 13:30:35] MANOBRA CONCLUÍDA (navio atracou):
+Navio: ATAGOSAN
+Manobra: Atracação
+Data/Hora: 21/12/26 12:30 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: WILSON SONS **
+--------------------------------------------------
+[21/12/2026 13:30:35] MANOBRA CONCLUÍDA (navio atracou):
+Navio: SOLAR HOPE
+Manobra: Atracação
+Data/Hora: 21/12/26 12:26 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: LMA SHIPPING **
+--------------------------------------------------
