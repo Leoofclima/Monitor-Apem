@@ -25621,3 +25621,11 @@ De: PIER 3 NORTE
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[21/12/2026 19:30:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: CHINA SPIRIT
+Manobra: Atracação
+Data/Hora: 21/12/26 19:20 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: AREA 8.1
+Agência: CREWLOG**
+--------------------------------------------------
