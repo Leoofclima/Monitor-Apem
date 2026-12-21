@@ -25485,3 +25485,11 @@ Agência: WILSON SONS **
 --------------------------------------------------
 [21/12/2026 06:30:44] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7f473f23d640>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[21/12/2026 07:00:26] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: SUPRA DUKE
+Manobra: Desatracação
+Data/Hora: 21/12/26 03:36
+De: ALUMAR 1
+Para/Berço: ILHA DO MEDO
+Agência: LBH BRASIL**
+--------------------------------------------------
