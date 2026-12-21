@@ -25465,3 +25465,19 @@ De: 100
 Para/Berço: ILHA DO MEDO
 Agência: CARGONAVE**
 --------------------------------------------------
+[21/12/2026 02:00:26] NOVA MANOBRA:
+Navio: SHINAS MAX
+Manobra: Desatracação
+Data/Hora: 21/12/26 10:23
+De: PIER 1
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[21/12/2026 02:00:26] NOVA MANOBRA:
+Navio: ATAGOSAN
+Manobra: Atracação
+Data/Hora: 21/12/26 10:23
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: WILSON SONS **
+--------------------------------------------------

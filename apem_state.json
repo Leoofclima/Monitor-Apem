@@ -4,5 +4,7 @@
   "PIS PRECIOUS | 21/12/26 | 09:53 | EA | 108": "Navio: PIS PRECIOUS\nManobra: Atracação\nData/Hora: 21/12/26 09:53\nDe: PONTO ALPHA\nPara/Berço: 108\nAgência: ISS**",
   "COSCO SHIPPING VISION | 21/12/26 | 09:53 | EA | 99": "Navio: COSCO SHIPPING VISION\nManobra: Atracação\nData/Hora: 21/12/26 09:53\nDe: BOIA 19-24\nPara/Berço: 99\nAgência: WILHELMSEN PORT**",
   "HL BRAZIL | 21/12/26 | 09:53 | DS | ILHA DO MEDO": "Navio: HL BRAZIL\nManobra: Desatracação\nData/Hora: 21/12/26 09:53\nDe: PIER 4 NORTE\nPara/Berço: ILHA DO MEDO\nAgência: LMA SHIPPING **",
-  "SOLAR HOPE | 21/12/26 | 10:23 | EA | PIER 4 NORTE": "Navio: SOLAR HOPE\nManobra: Atracação\nData/Hora: 21/12/26 10:23\nDe: PONTO ALPHA\nPara/Berço: PIER 4 NORTE\nAgência: LMA SHIPPING **"
+  "SOLAR HOPE | 21/12/26 | 10:23 | EA | PIER 4 NORTE": "Navio: SOLAR HOPE\nManobra: Atracação\nData/Hora: 21/12/26 10:23\nDe: PONTO ALPHA\nPara/Berço: PIER 4 NORTE\nAgência: LMA SHIPPING **",
+  "SHINAS MAX | 21/12/26 | 10:23 | DS | ILHA DO MEDO": "Navio: SHINAS MAX\nManobra: Desatracação\nData/Hora: 21/12/26 10:23\nDe: PIER 1\nPara/Berço: ILHA DO MEDO\nAgência: ISS**",
+  "ATAGOSAN | 21/12/26 | 10:23 | EA | PIER 1": "Navio: ATAGOSAN\nManobra: Atracação\nData/Hora: 21/12/26 10:23\nDe: PONTO ALPHA\nPara/Berço: PIER 1\nAgência: WILSON SONS **"
 }
