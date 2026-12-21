@@ -25629,3 +25629,21 @@ De: BOIA 19-24
 Para/Berço: AREA 8.1
 Agência: CREWLOG**
 --------------------------------------------------
+[21/12/2026 20:30:22] NOVA MANOBRA:
+Navio: EQUINOX GALINI
+Manobra: Desatracação
+Data/Hora: 22/12/26 02:53
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
+[21/12/2026 20:30:22] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: TEAM DREAM
+Manobra: Atracação
+Berço: 105
+Antes: 21/12/26 23:32
+Agora: 22/12/26 02:53
+Agência: LACHMANN**
+--------------------------------------------------
