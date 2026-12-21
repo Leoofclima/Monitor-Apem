@@ -25437,3 +25437,11 @@ Antes: 21/12/26 02:21
 Agora: 21/12/26 10:23
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[21/12/2026 00:52:24] MANOBRA CONCLUÍDA (navio atracou):
+Navio: PARNASSOS
+Manobra: Atracação
+Data/Hora: 21/12/26 00:05 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: PIER 3 NORTE
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
