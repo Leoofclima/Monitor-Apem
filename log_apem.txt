@@ -25495,3 +25495,11 @@ Agência: LBH BRASIL**
 --------------------------------------------------
 [21/12/2026 07:31:02] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7f17f0caf290>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[21/12/2026 08:00:28] MANOBRA CONCLUÍDA (navio atracou):
+Navio: VTC PHOENIX
+Manobra: Atracação
+Data/Hora: 21/12/26 06:30 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: ALUMAR 1
+Agência: GEM**
+--------------------------------------------------
