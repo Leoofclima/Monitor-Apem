@@ -25503,3 +25503,11 @@ De: BOIA 19-24
 Para/Berço: ALUMAR 1
 Agência: GEM**
 --------------------------------------------------
+[21/12/2026 09:30:24] NOVA MANOBRA:
+Navio: PEPPINO
+Manobra: Desatracação
+Data/Hora: 21/12/26 14:57
+De: ALUMAR 2
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
