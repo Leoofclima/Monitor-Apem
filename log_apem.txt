@@ -25417,3 +25417,23 @@ De: BOIA 19-24
 Para/Berço: ALUMAR 1
 Agência: GEM**
 --------------------------------------------------
+[20/12/2026 22:30:29] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: HL BRAZIL
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 21/12/26 02:21
+Agora: 21/12/26 09:53
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[20/12/2026 22:30:29] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: SOLAR HOPE
+Manobra: Atracação
+Berço: PIER 4 NORTE
+Antes: 21/12/26 02:21
+Agora: 21/12/26 10:23
+Agência: LMA SHIPPING **
+--------------------------------------------------
