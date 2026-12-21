@@ -25511,3 +25511,35 @@ De: ALUMAR 2
 Para/Berço: ILHA DO MEDO
 Agência: ORION RODOS**
 --------------------------------------------------
+[21/12/2026 12:00:39] NOVA MANOBRA:
+Navio: CHINA SPIRIT
+Manobra: Atracação
+Data/Hora: 21/12/26 17:12
+De: BOIA 19-24
+Para/Berço: AREA 8.1
+Agência: CREWLOG**
+--------------------------------------------------
+[21/12/2026 12:00:39] MANOBRA CONCLUÍDA (navio atracou):
+Navio: COSCO SHIPPING VISION
+Manobra: Atracação
+Data/Hora: 21/12/26 11:30 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 99
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[21/12/2026 12:00:39] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: HL BRAZIL
+Manobra: Desatracação
+Data/Hora: 21/12/26 09:53
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[21/12/2026 12:00:39] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: SHINAS MAX
+Manobra: Desatracação
+Data/Hora: 21/12/26 10:23
+De: PIER 1
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
