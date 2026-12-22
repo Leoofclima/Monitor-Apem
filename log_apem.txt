@@ -25667,3 +25667,11 @@ Antes: 21/12/26 23:02
 Agora: 22/12/26 03:23
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[21/12/2026 22:00:24] NOVA MANOBRA:
+Navio: AMAZON COURAGE
+Manobra: Atracação
+Data/Hora: 22/12/26 04:08
+De: PONTO ALPHA
+Para/Berço: ALUMAR 2
+Agência: ORION RODOS**
+--------------------------------------------------
