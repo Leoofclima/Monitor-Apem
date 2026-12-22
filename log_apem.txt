@@ -25675,3 +25675,31 @@ De: PONTO ALPHA
 Para/Berço: ALUMAR 2
 Agência: ORION RODOS**
 --------------------------------------------------
+[22/12/2026 01:00:24] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: EQUINOX GALINI
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 22/12/26 02:53
+Agora: 22/12/26 04:23
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
+[22/12/2026 01:00:24] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: TEAM DREAM
+Manobra: Atracação
+Berço: 105
+Antes: 22/12/26 03:23
+Agora: 22/12/26 11:21
+Agência: LACHMANN**
+--------------------------------------------------
+[22/12/2026 01:00:24] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: HONESTY
+Manobra: Desatracação
+Data/Hora: 21/12/26 23:32
+De: 104
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
