@@ -25735,3 +25735,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: ISS**
 --------------------------------------------------
+[22/12/2026 06:00:27] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: EQUINOX GALINI
+Manobra: Desatracação
+Data/Hora: 22/12/26 04:23
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
