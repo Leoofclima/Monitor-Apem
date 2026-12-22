@@ -25711,3 +25711,11 @@ De: BOIA 19-24
 Para/Berço: 101/SUL
 Agência: ROCHAMAR**
 --------------------------------------------------
+[22/12/2026 05:00:19] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: PARNASSOS
+Manobra: Desatracação
+Data/Hora: 22/12/26 03:23
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
