@@ -25657,3 +25657,13 @@ Antes: 22/12/26 02:53
 Agora: 22/12/26 03:23
 Agência: LACHMANN**
 --------------------------------------------------
+[21/12/2026 21:30:24] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: PARNASSOS
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 21/12/26 23:02
+Agora: 22/12/26 03:23
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
