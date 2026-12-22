@@ -25789,3 +25789,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: ISS**
 --------------------------------------------------
+[22/12/2026 12:30:24] NOVA MANOBRA:
+Navio: YUAN ZHUO HAI
+Manobra: Desatracação
+Data/Hora: 22/12/26 23:32
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
