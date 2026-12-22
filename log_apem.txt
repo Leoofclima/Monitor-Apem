@@ -25773,3 +25773,19 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: ISS**
 --------------------------------------------------
+[22/12/2026 10:30:23] NOVA MANOBRA:
+Navio: BISAN CLOVER
+Manobra: Atracação
+Data/Hora: 22/12/26 15:23
+De: PONTO ALPHA
+Para/Berço: PIER 3 SUL
+Agência: LACHMANN**
+--------------------------------------------------
+[22/12/2026 10:30:23] NOVA MANOBRA:
+Navio: ES GLORY SEA
+Manobra: Atracação
+Data/Hora: 22/12/26 15:23
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: ISS**
+--------------------------------------------------
