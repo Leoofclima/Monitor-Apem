@@ -25865,3 +25865,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 3 SUL
 Agência: LACHMANN**
 --------------------------------------------------
+[22/12/2026 20:00:25] NOVA MANOBRA:
+Navio: GOOD HEART
+Manobra: Desatracação
+Data/Hora: 23/12/26 00:32
+De: 100
+Para/Berço: ILHA DO MEDO
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
