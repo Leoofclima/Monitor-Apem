@@ -25957,3 +25957,29 @@ De: PIER 1
 Para/Berço: ILHA DO MEDO
 Agência: WILSON SONS **
 --------------------------------------------------
+[23/12/2026 03:30:25] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: PIS PRECIOUS
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 23/12/26 17:35
+Agora: 23/12/26 17:31
+Agência: ISS**
+--------------------------------------------------
+[23/12/2026 03:30:25] MANOBRA CONCLUÍDA (navio atracou):
+Navio: PACIFIC WARRIOR
+Manobra: Atracação
+Data/Hora: 23/12/26 02:59 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[23/12/2026 03:30:25] MANOBRA CONCLUÍDA (navio atracou):
+Navio: PACIFIC PROSPERITY
+Manobra: Atracação
+Data/Hora: 23/12/26 03:13 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
