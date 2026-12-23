@@ -25885,3 +25885,23 @@ Agência: ALPHAMAR**
 --------------------------------------------------
 [22/12/2026 21:30:54] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7f696bdc2db0>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[22/12/2026 22:30:22] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: GOOD HEART
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 23/12/26 00:32
+Agora: 23/12/26 03:49
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
+[22/12/2026 22:30:22] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: DAWN
+Manobra: Atracação
+Berço: 100
+Antes: 23/12/26 00:32
+Agora: 23/12/26 04:19
+Agência: ALPHAMAR**
+--------------------------------------------------
