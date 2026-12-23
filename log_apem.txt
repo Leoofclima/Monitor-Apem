@@ -26081,3 +26081,11 @@ Antes: 23/12/26 17:31
 Agora: 24/12/26 00:31
 Agência: ISS**
 --------------------------------------------------
+[23/12/2026 16:30:27] NOVA MANOBRA:
+Navio: GOOD HEART
+Manobra: EF
+Data/Hora: 23/12/26 19:10
+De: PONTO ALPHA
+Para/Berço: AREA 9.1
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
