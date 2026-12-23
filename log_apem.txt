@@ -26071,3 +26071,13 @@ Agência: WILHELMSEN PORT**
 --------------------------------------------------
 [23/12/2026 14:31:03] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7f13d79454f0>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[23/12/2026 16:00:29] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: PIS PRECIOUS
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 23/12/26 17:31
+Agora: 24/12/26 00:31
+Agência: ISS**
+--------------------------------------------------
