@@ -25931,3 +25931,29 @@ De: 105
 Para/Berço: ILHA DO MEDO
 Agência: LACHMANN**
 --------------------------------------------------
+[23/12/2026 02:30:23] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: PIS PRECIOUS
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 23/12/26 11:46
+Agora: 23/12/26 17:35
+Agência: ISS**
+--------------------------------------------------
+[23/12/2026 02:30:23] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: YUAN ZHUO HAI
+Manobra: Desatracação
+Data/Hora: 22/12/26 23:32
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[23/12/2026 02:30:23] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: ATAGOSAN
+Manobra: Desatracação
+Data/Hora: 23/12/26 00:02
+De: PIER 1
+Para/Berço: ILHA DO MEDO
+Agência: WILSON SONS **
+--------------------------------------------------
