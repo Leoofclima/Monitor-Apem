@@ -26123,3 +26123,11 @@ Agência: NORTH STAR**
 --------------------------------------------------
 [23/12/2026 19:30:47] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7fe256123d40>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[23/12/2026 20:00:26] NOVA MANOBRA:
+Navio: CHINA SPIRIT
+Manobra: SA
+Data/Hora: 24/12/26 06:42
+De: AREA 8.1
+Para/Berço: AREA 9.1
+Agência: CREWLOG**
+--------------------------------------------------
