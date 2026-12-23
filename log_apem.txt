@@ -26053,3 +26053,19 @@ Agência: CREWLOG**
 --------------------------------------------------
 [23/12/2026 12:31:00] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7f8107d3d640>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[23/12/2026 13:00:22] NOVA MANOBRA:
+Navio: SSI IMPRESSIVE
+Manobra: Atracação
+Data/Hora: 23/12/26 16:31
+De: BOIA 19-24
+Para/Berço: 105
+Agência: FERTIMPORT - S.L **
+--------------------------------------------------
+[23/12/2026 13:00:22] NOVA MANOBRA:
+Navio: MERSEY
+Manobra: Atracação
+Data/Hora: 24/12/26 06:42
+De: PONTO ALPHA
+Para/Berço: 108
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
