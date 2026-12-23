@@ -26021,3 +26021,29 @@ Agência: ALPHAMAR**
 --------------------------------------------------
 [23/12/2026 08:30:58] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7fc58d138e00>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[23/12/2026 09:00:26] NOVA MANOBRA:
+Navio: ES GLORY SEA
+Manobra: Desatracação
+Data/Hora: 23/12/26 16:31
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[23/12/2026 09:00:26] NOVA MANOBRA:
+Navio: SEAPIKE
+Manobra: Atracação
+Data/Hora: 23/12/26 16:31
+De: BOIA 19-24
+Para/Berço: 106
+Agência: NORTH STAR**
+--------------------------------------------------
+[23/12/2026 09:00:26] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — PARCEL DAS TIMBEBAS permanece no fundeio
+
+Navio: PARCEL DAS TIMBEBAS
+Manobra: Atracação (cancelada)
+Previsão anterior: 23/12/26 06:19
+De: BOIA 19-24
+Para/Berço: 104
+Agência: CREWLOG**
+--------------------------------------------------
