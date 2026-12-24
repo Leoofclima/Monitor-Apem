@@ -26231,3 +26231,21 @@ Agência: CARGONAVE**
 --------------------------------------------------
 [24/12/2026 14:30:43] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7f155778f170>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[24/12/2026 15:00:20] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: GLORY TOM
+Manobra: Atracação
+Berço: ALUMAR 2
+Antes: 24/12/26 18:04
+Agora: 24/12/26 17:53
+Agência: WILSON SONS **
+--------------------------------------------------
+[24/12/2026 15:00:20] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: BISAN CLOVER
+Manobra: Desatracação
+Data/Hora: 24/12/26 13:08
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LACHMANN**
+--------------------------------------------------
