@@ -26131,3 +26131,19 @@ De: AREA 8.1
 Para/Berço: AREA 9.1
 Agência: CREWLOG**
 --------------------------------------------------
+[23/12/2026 21:00:26] MANOBRA CONCLUÍDA (navio atracou):
+Navio: OSCAR NIEMEYER
+Manobra: Atracação
+Data/Hora: 23/12/26 18:40 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 104
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[23/12/2026 21:00:26] MANOBRA CONCLUÍDA (navio atracou):
+Navio: GOOD HEART
+Manobra: EF
+Data/Hora: 23/12/26 19:50 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: AREA 9.1
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
