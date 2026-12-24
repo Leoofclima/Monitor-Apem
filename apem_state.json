@@ -1,5 +1,6 @@
 {
-  "PIS PRECIOUS | 24/12/26 | 00:31 | DS | ILHA DO MEDO": "Navio: PIS PRECIOUS\nManobra: Desatracação\nData/Hora: 24/12/26 00:31\nDe: 108\nPara/Berço: ILHA DO MEDO\nAgência: ISS**",
   "CHINA SPIRIT | 24/12/26 | 06:42 | SA | AREA 9.1": "Navio: CHINA SPIRIT\nManobra: SA\nData/Hora: 24/12/26 06:42\nDe: AREA 8.1\nPara/Berço: AREA 9.1\nAgência: CREWLOG**",
-  "MERSEY | 24/12/26 | 06:42 | EA | 108": "Navio: MERSEY\nManobra: Atracação\nData/Hora: 24/12/26 06:42\nDe: PONTO ALPHA\nPara/Berço: 108\nAgência: WILHELMSEN PORT**"
+  "MERSEY | 24/12/26 | 06:42 | EA | 108": "Navio: MERSEY\nManobra: Atracação\nData/Hora: 24/12/26 06:42\nDe: PONTO ALPHA\nPara/Berço: 108\nAgência: WILHELMSEN PORT**",
+  "ORE SALVADOR | 24/12/26 | 12:38 | EA | PIER 4 NORTE": "Navio: ORE SALVADOR\nManobra: Atracação\nData/Hora: 24/12/26 12:38\nDe: PONTO ALPHA\nPara/Berço: PIER 4 NORTE\nAgência: ISS**",
+  "BISAN CLOVER | 24/12/26 | 13:08 | DS | ILHA DO MEDO": "Navio: BISAN CLOVER\nManobra: Desatracação\nData/Hora: 24/12/26 13:08\nDe: PIER 3 SUL\nPara/Berço: ILHA DO MEDO\nAgência: LACHMANN**"
 }

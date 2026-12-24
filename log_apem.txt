@@ -26151,3 +26151,27 @@ Agência: WAYPOINT (SÃO LUIS)*
 --------------------------------------------------
 [24/12/2026 01:30:50] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7fc2a6fd8e00>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[24/12/2026 02:00:23] NOVA MANOBRA:
+Navio: ORE SALVADOR
+Manobra: Atracação
+Data/Hora: 24/12/26 12:38
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: ISS**
+--------------------------------------------------
+[24/12/2026 02:00:23] NOVA MANOBRA:
+Navio: BISAN CLOVER
+Manobra: Desatracação
+Data/Hora: 24/12/26 13:08
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: LACHMANN**
+--------------------------------------------------
+[24/12/2026 02:00:23] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: PIS PRECIOUS
+Manobra: Desatracação
+Data/Hora: 24/12/26 00:31
+De: 108
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
