@@ -26265,3 +26265,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: ISS**
 --------------------------------------------------
+[24/12/2026 18:30:21] NOVA MANOBRA:
+Navio: PACIFIC WARRIOR
+Manobra: Desatracação
+Data/Hora: 25/12/26 01:55
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
