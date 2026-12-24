@@ -26297,3 +26297,35 @@ De: PIER 1
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[24/12/2026 20:00:21] NOVA MANOBRA:
+Navio: VIRGEN DEL QUINCHE
+Manobra: Atracação
+Data/Hora: 25/12/26 05:49
+De: PONTO ALPHA
+Para/Berço: 104
+Agência: NORTH STAR**
+--------------------------------------------------
+[24/12/2026 20:00:21] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: DAWN
+Manobra: Desatracação
+Data/Hora: 24/12/26 16:53
+De: 100
+Para/Berço: ILHA DO MEDO
+Agência: ALPHAMAR**
+--------------------------------------------------
+[24/12/2026 20:00:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: HOANH SON PACIFIC
+Manobra: Atracação
+Data/Hora: 24/12/26 19:00 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 100
+Agência: CARGONAVE**
+--------------------------------------------------
+[24/12/2026 20:00:21] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: AMAZON COURAGE
+Manobra: Desatracação
+Data/Hora: 24/12/26 17:38
+De: ALUMAR 2
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
