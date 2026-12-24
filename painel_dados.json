@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "24/12/2026 09:30:28",
+  "atualizado_em": "24/12/2026 10:00:22",
   "base": {
     "lat": -2.66098123540369,
     "lon": -44.356990008636686,
@@ -16,7 +16,7 @@
       "lon": -44.108667,
       "data_fundeio": "04/12/26",
       "hora_fundeio": "10:36",
-      "tempo_fundeado_horas": 478.9,
+      "tempo_fundeado_horas": 479.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -30,7 +30,7 @@
       "lon": null,
       "data_fundeio": "16/12/26",
       "hora_fundeio": "11:10",
-      "tempo_fundeado_horas": 190.3,
+      "tempo_fundeado_horas": 190.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -44,7 +44,7 @@
       "lon": null,
       "data_fundeio": "19/12/26",
       "hora_fundeio": "03:30",
-      "tempo_fundeado_horas": 126.0,
+      "tempo_fundeado_horas": 126.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -58,7 +58,7 @@
       "lon": null,
       "data_fundeio": "22/12/26",
       "hora_fundeio": "07:36",
-      "tempo_fundeado_horas": 49.9,
+      "tempo_fundeado_horas": 50.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -72,7 +72,7 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 1274.5,
+      "tempo_fundeado_horas": 1275.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -86,7 +86,7 @@
       "lon": null,
       "data_fundeio": "09/12/26",
       "hora_fundeio": "18:41",
-      "tempo_fundeado_horas": 350.8,
+      "tempo_fundeado_horas": 351.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -100,7 +100,7 @@
       "lon": null,
       "data_fundeio": "12/12/26",
       "hora_fundeio": "16:01",
-      "tempo_fundeado_horas": 281.5,
+      "tempo_fundeado_horas": 282.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -114,7 +114,7 @@
       "lon": null,
       "data_fundeio": "13/12/26",
       "hora_fundeio": "15:05",
-      "tempo_fundeado_horas": 258.4,
+      "tempo_fundeado_horas": 258.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -128,7 +128,7 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "04:44",
-      "tempo_fundeado_horas": 220.8,
+      "tempo_fundeado_horas": 221.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -142,7 +142,7 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "09:00",
-      "tempo_fundeado_horas": 216.5,
+      "tempo_fundeado_horas": 217.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -156,7 +156,7 @@
       "lon": null,
       "data_fundeio": "16/12/26",
       "hora_fundeio": "04:55",
-      "tempo_fundeado_horas": 196.6,
+      "tempo_fundeado_horas": 197.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -170,7 +170,7 @@
       "lon": null,
       "data_fundeio": "21/12/26",
       "hora_fundeio": "01:30",
-      "tempo_fundeado_horas": 80.0,
+      "tempo_fundeado_horas": 80.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -184,7 +184,7 @@
       "lon": null,
       "data_fundeio": "22/12/26",
       "hora_fundeio": "12:14",
-      "tempo_fundeado_horas": 45.3,
+      "tempo_fundeado_horas": 45.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -198,7 +198,7 @@
       "lon": -44.35,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "16:22",
-      "tempo_fundeado_horas": 497.1,
+      "tempo_fundeado_horas": 497.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -212,7 +212,7 @@
       "lon": null,
       "data_fundeio": "10/12/26",
       "hora_fundeio": "02:24",
-      "tempo_fundeado_horas": 343.1,
+      "tempo_fundeado_horas": 343.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -226,7 +226,7 @@
       "lon": null,
       "data_fundeio": "13/12/26",
       "hora_fundeio": "18:24",
-      "tempo_fundeado_horas": 255.1,
+      "tempo_fundeado_horas": 255.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -240,28 +240,12 @@
       "lon": -44.3405,
       "data_fundeio": "24/12/26",
       "hora_fundeio": "07:19",
-      "tempo_fundeado_horas": 2.2,
+      "tempo_fundeado_horas": 2.7,
       "previsao_atracacao": "24/12/2026 12:38",
-      "tempo_restante_horas": 3.1
+      "tempo_restante_horas": 2.6
     }
   ],
   "rota_sugerida": [
-    {
-      "area": "AREA 5",
-      "nome": "ORE SALVADOR",
-      "bandeira": "LIBERIA",
-      "imo": "9607045",
-      "agencia": "ISS**",
-      "lat": -2.353667,
-      "lon": -44.3405,
-      "data_fundeio": "24/12/26",
-      "hora_fundeio": "07:19",
-      "tempo_fundeado_horas": 2.2,
-      "previsao_atracacao": "24/12/2026 12:38",
-      "tempo_restante_horas": 3.1,
-      "ordem": 1,
-      "distancia_trecho_km": 35.4
-    },
     {
       "area": "AREA 5",
       "nome": "HOANH SON PACIFIC",
@@ -272,11 +256,11 @@
       "lon": -44.35,
       "data_fundeio": "03/12/26",
       "hora_fundeio": "16:22",
-      "tempo_fundeado_horas": 497.1,
+      "tempo_fundeado_horas": 497.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 2,
-      "distancia_trecho_km": 5.3
+      "ordem": 1,
+      "distancia_trecho_km": 30.1
     },
     {
       "area": "AREA 4",
@@ -288,10 +272,10 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 1274.5,
+      "tempo_fundeado_horas": 1275.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 3,
+      "ordem": 2,
       "distancia_trecho_km": 11.5
     },
     {
@@ -304,12 +288,27 @@
       "lon": -44.108667,
       "data_fundeio": "04/12/26",
       "hora_fundeio": "10:36",
-      "tempo_fundeado_horas": 478.9,
+      "tempo_fundeado_horas": 479.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 4,
+      "ordem": 3,
       "distancia_trecho_km": 37.2
     }
   ],
-  "navios_atracando_em_breve": []
+  "navios_atracando_em_breve": [
+    {
+      "area": "AREA 5",
+      "nome": "ORE SALVADOR",
+      "bandeira": "LIBERIA",
+      "imo": "9607045",
+      "agencia": "ISS**",
+      "lat": -2.353667,
+      "lon": -44.3405,
+      "data_fundeio": "24/12/26",
+      "hora_fundeio": "07:19",
+      "tempo_fundeado_horas": 2.7,
+      "previsao_atracacao": "24/12/2026 12:38",
+      "tempo_restante_horas": 2.6
+    }
+  ]
 }
