@@ -26195,3 +26195,19 @@ De: PONTO ALPHA
 Para/Berço: 108
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[24/12/2026 11:00:22] NOVA MANOBRA:
+Navio: AMAZON COURAGE
+Manobra: Desatracação
+Data/Hora: 24/12/26 17:38
+De: ALUMAR 2
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
+[24/12/2026 11:00:22] NOVA MANOBRA:
+Navio: GLORY TOM
+Manobra: Atracação
+Data/Hora: 24/12/26 18:04
+De: PONTO ALPHA
+Para/Berço: ALUMAR 2
+Agência: WILSON SONS **
+--------------------------------------------------
