@@ -26221,3 +26221,11 @@ De: 100
 Para/Berço: ILHA DO MEDO
 Agência: ALPHAMAR**
 --------------------------------------------------
+[24/12/2026 13:00:21] NOVA MANOBRA:
+Navio: HOANH SON PACIFIC
+Manobra: Atracação
+Data/Hora: 24/12/26 17:23
+De: BOIA 19-24
+Para/Berço: 100
+Agência: CARGONAVE**
+--------------------------------------------------
