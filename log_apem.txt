@@ -26273,3 +26273,19 @@ De: PIER 4 SUL
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[24/12/2026 19:00:26] NOVA MANOBRA:
+Navio: TEAL ARROW
+Manobra: Desatracação
+Data/Hora: 25/12/26 02:25
+De: 101/SUL
+Para/Berço: ILHA DO MEDO
+Agência: ROCHAMAR**
+--------------------------------------------------
+[24/12/2026 19:00:26] NOVA MANOBRA:
+Navio: CHINA SPIRIT
+Manobra: SA
+Data/Hora: 25/12/26 07:34
+De: AREA 8.1
+Para/Berço: AREA 9.1
+Agência: CREWLOG**
+--------------------------------------------------
