@@ -26179,3 +26179,19 @@ Agência: ISS**
 --------------------------------------------------
 [24/12/2026 06:30:45] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7fbb56841700>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[24/12/2026 09:00:23] MANOBRA CONCLUÍDA (navio atracou):
+Navio: CHINA SPIRIT
+Manobra: SA
+Data/Hora: 21/12/26 19:20 (horário real de atracação)
+De: AREA 8.1
+Para/Berço: AREA 9.1
+Agência: CREWLOG**
+--------------------------------------------------
+[24/12/2026 09:00:23] MANOBRA CONCLUÍDA (navio atracou):
+Navio: MERSEY
+Manobra: Atracação
+Data/Hora: 24/12/26 08:34 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: 108
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
