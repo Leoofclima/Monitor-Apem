@@ -26489,3 +26489,11 @@ De: 108
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[25/12/2026 11:00:22] NOVA MANOBRA:
+Navio: SEA INDONESIA
+Manobra: Atracação
+Data/Hora: 25/12/26 18:01
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: ISS**
+--------------------------------------------------
