@@ -26371,3 +26371,11 @@ De: PIER 4 SUL
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[25/12/2026 00:30:20] NOVA MANOBRA:
+Navio: YUAN HAI LING HANG
+Manobra: Atracação
+Data/Hora: 25/12/26 05:49
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: ISS**
+--------------------------------------------------
