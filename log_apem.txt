@@ -26409,3 +26409,11 @@ Agência: AMART **
 --------------------------------------------------
 [25/12/2026 07:00:56] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7fbf86e15640>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[25/12/2026 09:00:25] NOVA MANOBRA:
+Navio: MARAN TRANSPORTER
+Manobra: Atracação
+Data/Hora: 25/12/26 13:32
+De: PONTO ALPHA
+Para/Berço: PIER 3 SUL
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
