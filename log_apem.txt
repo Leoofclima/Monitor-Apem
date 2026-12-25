@@ -26345,3 +26345,11 @@ De: BOIA 19-24
 Para/Berço: 101/SUL
 Agência: AMART **
 --------------------------------------------------
+[24/12/2026 22:30:25] DESATRACAÇÃO ADIADA (navio ainda encontrado em Navios Atracados):
+Navio: PACIFIC WARRIOR
+Manobra: Desatracação
+Data/Hora: 25/12/26 01:55
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
