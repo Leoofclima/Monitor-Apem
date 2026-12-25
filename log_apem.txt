@@ -26527,3 +26527,19 @@ Agência: WILHELMSEN PORT**
 --------------------------------------------------
 [25/12/2026 19:00:50] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7fa6107d8e00>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[25/12/2026 20:00:25] NOVA MANOBRA:
+Navio: CHINA SPIRIT
+Manobra: DF
+Data/Hora: 26/12/26 08:42
+De: AREA 9.1
+Para/Berço: AREA 8.1
+Agência: CREWLOG**
+--------------------------------------------------
+[25/12/2026 20:00:25] NOVA MANOBRA:
+Navio: GOOD HEART
+Manobra: SS
+Data/Hora: 26/12/26 09:42
+De: AREA 9.1
+Para/Berço: ILHA DO MEDO
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
