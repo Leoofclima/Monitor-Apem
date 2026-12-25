@@ -1,9 +1,4 @@
 {
-  "OSCAR NIEMEYER | 25/12/26 | 05:34 | DS | ILHA DO MEDO": "Navio: OSCAR NIEMEYER\nManobra: Desatracação\nData/Hora: 25/12/26 05:34\nDe: 104\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
   "YUAN HAI LING HANG | 25/12/26 | 05:49 | EA | PIER 1": "Navio: YUAN HAI LING HANG\nManobra: Atracação\nData/Hora: 25/12/26 05:49\nDe: PONTO ALPHA\nPara/Berço: PIER 1\nAgência: ISS**",
-  "VIRGEN DEL QUINCHE | 25/12/26 | 05:49 | EA | 104": "Navio: VIRGEN DEL QUINCHE\nManobra: Atracação\nData/Hora: 25/12/26 05:49\nDe: PONTO ALPHA\nPara/Berço: 104\nAgência: NORTH STAR**",
-  "PACIFIC WARRIOR | 25/12/26 | 06:04 | DS | ILHA DO MEDO": "Navio: PACIFIC WARRIOR\nManobra: Desatracação\nData/Hora: 25/12/26 06:04\nDe: PIER 4 SUL\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
-  "STAR ASIA | 25/12/26 | 06:04 | EA | PIER 3 NORTE": "Navio: STAR ASIA\nManobra: Atracação\nData/Hora: 25/12/26 06:04\nDe: PONTO ALPHA\nPara/Berço: PIER 3 NORTE\nAgência: LMA SHIPPING **",
-  "CHINA SPIRIT | 25/12/26 | 07:34 | SA | AREA 9.1": "Navio: CHINA SPIRIT\nManobra: SA\nData/Hora: 25/12/26 07:34\nDe: AREA 8.1\nPara/Berço: AREA 9.1\nAgência: CREWLOG**",
   "MARAN TRANSPORTER | 25/12/26 | 13:32 | EA | PIER 3 SUL": "Navio: MARAN TRANSPORTER\nManobra: Atracação\nData/Hora: 25/12/26 13:32\nDe: PONTO ALPHA\nPara/Berço: PIER 3 SUL\nAgência: WILHELMSEN PORT**"
 }

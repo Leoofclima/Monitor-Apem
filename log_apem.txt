@@ -26417,3 +26417,43 @@ De: PONTO ALPHA
 Para/Berço: PIER 3 SUL
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[25/12/2026 09:30:27] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: OSCAR NIEMEYER
+Manobra: Desatracação
+Data/Hora: 25/12/26 05:34
+De: 104
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[25/12/2026 09:30:27] MANOBRA CONCLUÍDA (navio atracou):
+Navio: VIRGEN DEL QUINCHE
+Manobra: Atracação
+Data/Hora: 25/12/26 07:39 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: 104
+Agência: NORTH STAR**
+--------------------------------------------------
+[25/12/2026 09:30:27] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: PACIFIC WARRIOR
+Manobra: Desatracação
+Data/Hora: 25/12/26 06:04
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[25/12/2026 09:30:27] MANOBRA CONCLUÍDA (navio atracou):
+Navio: STAR ASIA
+Manobra: Atracação
+Data/Hora: 25/12/26 08:21 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 NORTE
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[25/12/2026 09:30:27] MANOBRA CONCLUÍDA (navio atracou):
+Navio: CHINA SPIRIT
+Manobra: SA
+Data/Hora: 25/12/26 08:53 (horário real de atracação)
+De: AREA 8.1
+Para/Berço: AREA 9.1
+Agência: CREWLOG**
+--------------------------------------------------
