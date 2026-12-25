@@ -26337,3 +26337,11 @@ De: PONTO ALPHA
 Para/Berço: ALUMAR 2
 Agência: WILSON SONS **
 --------------------------------------------------
+[24/12/2026 22:00:31] NOVA MANOBRA:
+Navio: TRITON WIND I
+Manobra: Atracação
+Data/Hora: 25/12/26 02:25
+De: BOIA 19-24
+Para/Berço: 101/SUL
+Agência: AMART **
+--------------------------------------------------
