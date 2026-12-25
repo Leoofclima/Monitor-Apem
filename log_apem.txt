@@ -26397,3 +26397,11 @@ De: 101/SUL
 Para/Berço: ILHA DO MEDO
 Agência: ROCHAMAR**
 --------------------------------------------------
+[25/12/2026 05:30:26] MANOBRA CONCLUÍDA (navio atracou):
+Navio: TRITON WIND I
+Manobra: Atracação
+Data/Hora: 25/12/26 05:00 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 101/SUL
+Agência: AMART **
+--------------------------------------------------
