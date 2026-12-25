@@ -26507,3 +26507,19 @@ De: PONTO ALPHA
 Para/Berço: PIER 3 SUL
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[25/12/2026 17:00:31] NOVA MANOBRA:
+Navio: LANGLOIS FUJIMARU
+Manobra: Atracação
+Data/Hora: 26/12/26 06:57
+De: BOIA 19-24
+Para/Berço: 105
+Agência: WILSON SONS **
+--------------------------------------------------
+[25/12/2026 17:00:31] NOVA MANOBRA:
+Navio: ARCTOS
+Manobra: Atracação
+Data/Hora: 26/12/26 06:57
+De: BOIA 19-24
+Para/Berço: 104
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
