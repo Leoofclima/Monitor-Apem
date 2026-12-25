@@ -26405,3 +26405,5 @@ De: BOIA 19-24
 Para/Berço: 101/SUL
 Agência: AMART **
 --------------------------------------------------
+[25/12/2026 06:56:31] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7f728ebf7b30>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
+--------------------------------------------------
