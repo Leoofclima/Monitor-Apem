@@ -26457,3 +26457,11 @@ De: AREA 8.1
 Para/Berço: AREA 9.1
 Agência: CREWLOG**
 --------------------------------------------------
+[25/12/2026 10:00:24] MANOBRA CONCLUÍDA (navio atracou):
+Navio: YUAN HAI LING HANG
+Manobra: Atracação
+Data/Hora: 25/12/26 09:40 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: ISS**
+--------------------------------------------------
