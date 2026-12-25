@@ -26381,3 +26381,19 @@ Agência: ISS**
 --------------------------------------------------
 [25/12/2026 03:00:52] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7febf3aaf290>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[25/12/2026 04:30:23] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: PACIFIC PROSPERITY
+Manobra: Desatracação
+Data/Hora: 25/12/26 01:55
+De: PIER 1
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[25/12/2026 04:30:23] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: TEAL ARROW
+Manobra: Desatracação
+Data/Hora: 25/12/26 02:25
+De: 101/SUL
+Para/Berço: ILHA DO MEDO
+Agência: ROCHAMAR**
+--------------------------------------------------
