@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "26/12/2026 10:00:25",
+  "atualizado_em": "26/12/2026 10:30:22",
   "base": {
     "lat": -2.66098123540369,
     "lon": -44.356990008636686,
@@ -16,7 +16,7 @@
       "lon": -44.108667,
       "data_fundeio": "04/12/26",
       "hora_fundeio": "10:36",
-      "tempo_fundeado_horas": 527.4,
+      "tempo_fundeado_horas": 527.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -30,7 +30,7 @@
       "lon": null,
       "data_fundeio": "16/12/26",
       "hora_fundeio": "11:10",
-      "tempo_fundeado_horas": 238.8,
+      "tempo_fundeado_horas": 239.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -44,7 +44,7 @@
       "lon": null,
       "data_fundeio": "19/12/26",
       "hora_fundeio": "03:30",
-      "tempo_fundeado_horas": 174.5,
+      "tempo_fundeado_horas": 175.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -58,7 +58,7 @@
       "lon": -44.186167,
       "data_fundeio": "22/12/26",
       "hora_fundeio": "13:10",
-      "tempo_fundeado_horas": 92.8,
+      "tempo_fundeado_horas": 93.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -72,7 +72,7 @@
       "lon": -44.187333,
       "data_fundeio": "25/12/26",
       "hora_fundeio": "23:51",
-      "tempo_fundeado_horas": 10.2,
+      "tempo_fundeado_horas": 10.7,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -86,7 +86,7 @@
       "lon": -44.1665,
       "data_fundeio": "26/12/26",
       "hora_fundeio": "01:20",
-      "tempo_fundeado_horas": 8.7,
+      "tempo_fundeado_horas": 9.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -100,7 +100,7 @@
       "lon": -44.1355,
       "data_fundeio": "26/12/26",
       "hora_fundeio": "08:57",
-      "tempo_fundeado_horas": 1.1,
+      "tempo_fundeado_horas": 1.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -114,7 +114,7 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 1323.0,
+      "tempo_fundeado_horas": 1323.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -128,7 +128,7 @@
       "lon": null,
       "data_fundeio": "09/12/26",
       "hora_fundeio": "18:41",
-      "tempo_fundeado_horas": 399.3,
+      "tempo_fundeado_horas": 399.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -142,7 +142,7 @@
       "lon": null,
       "data_fundeio": "12/12/26",
       "hora_fundeio": "16:01",
-      "tempo_fundeado_horas": 330.0,
+      "tempo_fundeado_horas": 330.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -156,7 +156,7 @@
       "lon": null,
       "data_fundeio": "13/12/26",
       "hora_fundeio": "15:05",
-      "tempo_fundeado_horas": 306.9,
+      "tempo_fundeado_horas": 307.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -170,7 +170,7 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "04:44",
-      "tempo_fundeado_horas": 269.3,
+      "tempo_fundeado_horas": 269.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -184,7 +184,7 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "09:00",
-      "tempo_fundeado_horas": 265.0,
+      "tempo_fundeado_horas": 265.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -198,7 +198,7 @@
       "lon": null,
       "data_fundeio": "21/12/26",
       "hora_fundeio": "01:30",
-      "tempo_fundeado_horas": 128.5,
+      "tempo_fundeado_horas": 129.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -212,7 +212,7 @@
       "lon": null,
       "data_fundeio": "22/12/26",
       "hora_fundeio": "12:14",
-      "tempo_fundeado_horas": 93.8,
+      "tempo_fundeado_horas": 94.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -226,7 +226,7 @@
       "lon": -44.2555,
       "data_fundeio": "25/12/26",
       "hora_fundeio": "05:07",
-      "tempo_fundeado_horas": 28.9,
+      "tempo_fundeado_horas": 29.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -240,7 +240,7 @@
       "lon": -44.259833,
       "data_fundeio": "25/12/26",
       "hora_fundeio": "17:48",
-      "tempo_fundeado_horas": 16.2,
+      "tempo_fundeado_horas": 16.7,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -254,7 +254,21 @@
       "lon": -44.295667,
       "data_fundeio": "26/12/26",
       "hora_fundeio": "08:24",
-      "tempo_fundeado_horas": 1.6,
+      "tempo_fundeado_horas": 2.1,
+      "previsao_atracacao": null,
+      "tempo_restante_horas": null
+    },
+    {
+      "area": "AREA 4",
+      "nome": "KEY OHANA",
+      "bandeira": "MARSHALL ISLANDS",
+      "imo": "9478585",
+      "agencia": "ORION RODOS**",
+      "lat": -2.395667,
+      "lon": -44.266,
+      "data_fundeio": "26/12/26",
+      "hora_fundeio": "10:05",
+      "tempo_fundeado_horas": 0.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -268,7 +282,7 @@
       "lon": null,
       "data_fundeio": "10/12/26",
       "hora_fundeio": "02:24",
-      "tempo_fundeado_horas": 391.6,
+      "tempo_fundeado_horas": 392.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -282,9 +296,9 @@
       "lon": null,
       "data_fundeio": "13/12/26",
       "hora_fundeio": "18:24",
-      "tempo_fundeado_horas": 303.6,
+      "tempo_fundeado_horas": 304.1,
       "previsao_atracacao": "26/12/2026 15:25",
-      "tempo_restante_horas": 5.4
+      "tempo_restante_horas": 4.9
     },
     {
       "area": "AREA 5",
@@ -296,21 +310,7 @@
       "lon": -44.340667,
       "data_fundeio": "25/12/26",
       "hora_fundeio": "23:33",
-      "tempo_fundeado_horas": 10.5,
-      "previsao_atracacao": null,
-      "tempo_restante_horas": null
-    },
-    {
-      "area": "ILHA DO MEDO",
-      "nome": "VIRGEN DEL QUINCHE",
-      "bandeira": "CYPRUS",
-      "imo": "9568031",
-      "agencia": "NORTH STAR**",
-      "lat": null,
-      "lon": null,
-      "data_fundeio": "26/12/26",
-      "hora_fundeio": "07:15",
-      "tempo_fundeado_horas": 2.8,
+      "tempo_fundeado_horas": 11.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     }
@@ -326,7 +326,7 @@
       "lon": -44.295667,
       "data_fundeio": "26/12/26",
       "hora_fundeio": "08:24",
-      "tempo_fundeado_horas": 1.6,
+      "tempo_fundeado_horas": 2.1,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 1,
@@ -342,7 +342,7 @@
       "lon": -44.259833,
       "data_fundeio": "25/12/26",
       "hora_fundeio": "17:48",
-      "tempo_fundeado_horas": 16.2,
+      "tempo_fundeado_horas": 16.7,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 2,
@@ -358,7 +358,7 @@
       "lon": -44.2555,
       "data_fundeio": "25/12/26",
       "hora_fundeio": "05:07",
-      "tempo_fundeado_horas": 28.9,
+      "tempo_fundeado_horas": 29.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 3,
@@ -374,11 +374,27 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 1323.0,
+      "tempo_fundeado_horas": 1323.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 4,
       "distancia_trecho_km": 1.4
+    },
+    {
+      "area": "AREA 4",
+      "nome": "KEY OHANA",
+      "bandeira": "MARSHALL ISLANDS",
+      "imo": "9478585",
+      "agencia": "ORION RODOS**",
+      "lat": -2.395667,
+      "lon": -44.266,
+      "data_fundeio": "26/12/26",
+      "hora_fundeio": "10:05",
+      "tempo_fundeado_horas": 0.4,
+      "previsao_atracacao": null,
+      "tempo_restante_horas": null,
+      "ordem": 5,
+      "distancia_trecho_km": 2.2
     },
     {
       "area": "AREA 5",
@@ -390,11 +406,11 @@
       "lon": -44.340667,
       "data_fundeio": "25/12/26",
       "hora_fundeio": "23:33",
-      "tempo_fundeado_horas": 10.5,
+      "tempo_fundeado_horas": 11.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 5,
-      "distancia_trecho_km": 10.9
+      "ordem": 6,
+      "distancia_trecho_km": 8.8
     },
     {
       "area": "AREA 3",
@@ -406,10 +422,10 @@
       "lon": -44.187333,
       "data_fundeio": "25/12/26",
       "hora_fundeio": "23:51",
-      "tempo_fundeado_horas": 10.2,
+      "tempo_fundeado_horas": 10.7,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 6,
+      "ordem": 7,
       "distancia_trecho_km": 23.7
     },
     {
@@ -422,10 +438,10 @@
       "lon": -44.186167,
       "data_fundeio": "22/12/26",
       "hora_fundeio": "13:10",
-      "tempo_fundeado_horas": 92.8,
+      "tempo_fundeado_horas": 93.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 7,
+      "ordem": 8,
       "distancia_trecho_km": 1.8
     },
     {
@@ -438,10 +454,10 @@
       "lon": -44.1665,
       "data_fundeio": "26/12/26",
       "hora_fundeio": "01:20",
-      "tempo_fundeado_horas": 8.7,
+      "tempo_fundeado_horas": 9.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 8,
+      "ordem": 9,
       "distancia_trecho_km": 3.3
     },
     {
@@ -454,10 +470,10 @@
       "lon": -44.1355,
       "data_fundeio": "26/12/26",
       "hora_fundeio": "08:57",
-      "tempo_fundeado_horas": 1.1,
+      "tempo_fundeado_horas": 1.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 9,
+      "ordem": 10,
       "distancia_trecho_km": 3.9
     },
     {
@@ -470,10 +486,10 @@
       "lon": -44.108667,
       "data_fundeio": "04/12/26",
       "hora_fundeio": "10:36",
-      "tempo_fundeado_horas": 527.4,
+      "tempo_fundeado_horas": 527.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
-      "ordem": 10,
+      "ordem": 11,
       "distancia_trecho_km": 8.7
     }
   ],

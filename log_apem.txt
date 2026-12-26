@@ -26633,3 +26633,27 @@ De: 102/CENTRO
 Para/Berço: ILHA DO MEDO
 Agência: LBH BRASIL**
 --------------------------------------------------
+[26/12/2026 10:30:21] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: VIRGEN DEL QUINCHE
+Manobra: Desatracação
+Data/Hora: 26/12/26 06:27
+De: 104
+Para/Berço: ILHA DO MEDO
+Agência: NORTH STAR**
+--------------------------------------------------
+[26/12/2026 10:30:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: ARCTOS
+Manobra: Atracação
+Data/Hora: 26/12/26 09:15 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 104
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[26/12/2026 10:30:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: CHINA SPIRIT
+Manobra: DF
+Data/Hora: 26/12/26 10:00 (horário real de atracação)
+De: AREA 9.1
+Para/Berço: AREA 8.1
+Agência: CREWLOG**
+--------------------------------------------------
