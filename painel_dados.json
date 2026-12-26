@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "25/12/2026 21:00:24",
+  "atualizado_em": "25/12/2026 22:00:29",
   "base": {
     "lat": -2.66098123540369,
     "lon": -44.356990008636686,
@@ -16,7 +16,7 @@
       "lon": -44.108667,
       "data_fundeio": "04/12/26",
       "hora_fundeio": "10:36",
-      "tempo_fundeado_horas": 514.4,
+      "tempo_fundeado_horas": 515.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -30,7 +30,7 @@
       "lon": null,
       "data_fundeio": "16/12/26",
       "hora_fundeio": "11:10",
-      "tempo_fundeado_horas": 225.8,
+      "tempo_fundeado_horas": 226.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -44,7 +44,7 @@
       "lon": null,
       "data_fundeio": "19/12/26",
       "hora_fundeio": "03:30",
-      "tempo_fundeado_horas": 161.5,
+      "tempo_fundeado_horas": 162.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -58,7 +58,7 @@
       "lon": null,
       "data_fundeio": "22/12/26",
       "hora_fundeio": "07:36",
-      "tempo_fundeado_horas": 85.4,
+      "tempo_fundeado_horas": 86.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -72,7 +72,7 @@
       "lon": -44.186167,
       "data_fundeio": "22/12/26",
       "hora_fundeio": "13:10",
-      "tempo_fundeado_horas": 79.8,
+      "tempo_fundeado_horas": 80.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -86,7 +86,7 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 1310.0,
+      "tempo_fundeado_horas": 1311.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -100,7 +100,7 @@
       "lon": null,
       "data_fundeio": "09/12/26",
       "hora_fundeio": "18:41",
-      "tempo_fundeado_horas": 386.3,
+      "tempo_fundeado_horas": 387.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -114,7 +114,7 @@
       "lon": null,
       "data_fundeio": "12/12/26",
       "hora_fundeio": "16:01",
-      "tempo_fundeado_horas": 317.0,
+      "tempo_fundeado_horas": 318.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -128,7 +128,7 @@
       "lon": null,
       "data_fundeio": "13/12/26",
       "hora_fundeio": "15:05",
-      "tempo_fundeado_horas": 293.9,
+      "tempo_fundeado_horas": 294.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -142,7 +142,7 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "04:44",
-      "tempo_fundeado_horas": 256.3,
+      "tempo_fundeado_horas": 257.3,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -156,23 +156,9 @@
       "lon": null,
       "data_fundeio": "15/12/26",
       "hora_fundeio": "09:00",
-      "tempo_fundeado_horas": 252.0,
+      "tempo_fundeado_horas": 253.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
-    },
-    {
-      "area": "AREA 4",
-      "nome": "FORTE DE SAO FELIPE",
-      "bandeira": "Brazil",
-      "imo": "9482263",
-      "agencia": "ORION RODOS**",
-      "lat": null,
-      "lon": null,
-      "data_fundeio": "16/12/26",
-      "hora_fundeio": "04:55",
-      "tempo_fundeado_horas": 232.1,
-      "previsao_atracacao": "25/12/2026 18:46",
-      "tempo_restante_horas": -2.2
     },
     {
       "area": "AREA 4",
@@ -184,7 +170,7 @@
       "lon": null,
       "data_fundeio": "21/12/26",
       "hora_fundeio": "01:30",
-      "tempo_fundeado_horas": 115.5,
+      "tempo_fundeado_horas": 116.5,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -198,7 +184,7 @@
       "lon": null,
       "data_fundeio": "22/12/26",
       "hora_fundeio": "12:14",
-      "tempo_fundeado_horas": 80.8,
+      "tempo_fundeado_horas": 81.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -212,9 +198,9 @@
       "lon": -44.278833,
       "data_fundeio": "24/12/26",
       "hora_fundeio": "19:06",
-      "tempo_fundeado_horas": 25.9,
+      "tempo_fundeado_horas": 26.9,
       "previsao_atracacao": "26/12/2026 06:57",
-      "tempo_restante_horas": 9.9
+      "tempo_restante_horas": 8.9
     },
     {
       "area": "AREA 4",
@@ -226,7 +212,7 @@
       "lon": -44.2555,
       "data_fundeio": "25/12/26",
       "hora_fundeio": "05:07",
-      "tempo_fundeado_horas": 15.9,
+      "tempo_fundeado_horas": 16.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -240,7 +226,7 @@
       "lon": -44.259833,
       "data_fundeio": "25/12/26",
       "hora_fundeio": "17:48",
-      "tempo_fundeado_horas": 3.2,
+      "tempo_fundeado_horas": 4.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -254,7 +240,7 @@
       "lon": null,
       "data_fundeio": "10/12/26",
       "hora_fundeio": "02:24",
-      "tempo_fundeado_horas": 378.6,
+      "tempo_fundeado_horas": 379.6,
       "previsao_atracacao": null,
       "tempo_restante_horas": null
     },
@@ -268,37 +254,9 @@
       "lon": null,
       "data_fundeio": "13/12/26",
       "hora_fundeio": "18:24",
-      "tempo_fundeado_horas": 290.6,
-      "previsao_atracacao": "26/12/2026 06:57",
-      "tempo_restante_horas": 9.9
-    },
-    {
-      "area": "ILHA DO MEDO",
-      "nome": "MERSEY",
-      "bandeira": "MARSHALL ISLANDS",
-      "imo": "9865752",
-      "agencia": "WILHELMSEN PORT**",
-      "lat": null,
-      "lon": null,
-      "data_fundeio": "25/12/26",
-      "hora_fundeio": "20:20",
-      "tempo_fundeado_horas": 0.7,
-      "previsao_atracacao": null,
-      "tempo_restante_horas": null
-    },
-    {
-      "area": "ILHA DO MEDO",
-      "nome": "GLORY TOM",
-      "bandeira": "HONG KONG",
-      "imo": "9701360",
-      "agencia": "WILSON SONS **",
-      "lat": null,
-      "lon": null,
-      "data_fundeio": "25/12/26",
-      "hora_fundeio": "20:27",
-      "tempo_fundeado_horas": 0.6,
-      "previsao_atracacao": null,
-      "tempo_restante_horas": null
+      "tempo_fundeado_horas": 291.6,
+      "previsao_atracacao": "26/12/2026 14:55",
+      "tempo_restante_horas": 16.9
     }
   ],
   "rota_sugerida": [
@@ -312,9 +270,9 @@
       "lon": -44.278833,
       "data_fundeio": "24/12/26",
       "hora_fundeio": "19:06",
-      "tempo_fundeado_horas": 25.9,
+      "tempo_fundeado_horas": 26.9,
       "previsao_atracacao": "26/12/2026 06:57",
-      "tempo_restante_horas": 9.9,
+      "tempo_restante_horas": 8.9,
       "ordem": 1,
       "distancia_trecho_km": 29.5
     },
@@ -328,7 +286,7 @@
       "lon": -44.259833,
       "data_fundeio": "25/12/26",
       "hora_fundeio": "17:48",
-      "tempo_fundeado_horas": 3.2,
+      "tempo_fundeado_horas": 4.2,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 2,
@@ -344,7 +302,7 @@
       "lon": -44.2555,
       "data_fundeio": "25/12/26",
       "hora_fundeio": "05:07",
-      "tempo_fundeado_horas": 15.9,
+      "tempo_fundeado_horas": 16.9,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 3,
@@ -360,7 +318,7 @@
       "lon": -44.246333,
       "data_fundeio": "01/11/26",
       "hora_fundeio": "07:00",
-      "tempo_fundeado_horas": 1310.0,
+      "tempo_fundeado_horas": 1311.0,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 4,
@@ -376,7 +334,7 @@
       "lon": -44.186167,
       "data_fundeio": "22/12/26",
       "hora_fundeio": "13:10",
-      "tempo_fundeado_horas": 79.8,
+      "tempo_fundeado_horas": 80.8,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 5,
@@ -392,27 +350,12 @@
       "lon": -44.108667,
       "data_fundeio": "04/12/26",
       "hora_fundeio": "10:36",
-      "tempo_fundeado_horas": 514.4,
+      "tempo_fundeado_horas": 515.4,
       "previsao_atracacao": null,
       "tempo_restante_horas": null,
       "ordem": 6,
       "distancia_trecho_km": 15.2
     }
   ],
-  "navios_atracando_em_breve": [
-    {
-      "area": "AREA 4",
-      "nome": "FORTE DE SAO FELIPE",
-      "bandeira": "Brazil",
-      "imo": "9482263",
-      "agencia": "ORION RODOS**",
-      "lat": null,
-      "lon": null,
-      "data_fundeio": "16/12/26",
-      "hora_fundeio": "04:55",
-      "tempo_fundeado_horas": 232.1,
-      "previsao_atracacao": "25/12/2026 18:46",
-      "tempo_restante_horas": -2.2
-    }
-  ]
+  "navios_atracando_em_breve": []
 }
