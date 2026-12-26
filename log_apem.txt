@@ -26685,3 +26685,11 @@ De: AREA 9.1
 Para/Berço: ILHA DO MEDO
 Agência: WAYPOINT (SÃO LUIS)*
 --------------------------------------------------
+[26/12/2026 15:00:37] NOVA MANOBRA:
+Navio: AREOPAGUS
+Manobra: EF
+Data/Hora: 26/12/26 21:38
+De: BOIA 19-24
+Para/Berço: AREA 9.1
+Agência: FERTIMPORT - S.L **
+--------------------------------------------------
