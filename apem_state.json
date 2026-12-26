@@ -3,6 +3,7 @@
   "ARCTOS | 26/12/26 | 06:57 | EA | 104": "Navio: ARCTOS\nManobra: Atracação\nData/Hora: 26/12/26 06:57\nDe: BOIA 19-24\nPara/Berço: 104\nAgência: WILHELMSEN PORT**",
   "CHINA SPIRIT | 26/12/26 | 08:42 | DF | AREA 8.1": "Navio: CHINA SPIRIT\nManobra: DF\nData/Hora: 26/12/26 08:42\nDe: AREA 9.1\nPara/Berço: AREA 8.1\nAgência: CREWLOG**",
   "GOOD HEART | 26/12/26 | 09:42 | SS | ILHA DO MEDO": "Navio: GOOD HEART\nManobra: SS\nData/Hora: 26/12/26 09:42\nDe: AREA 9.1\nPara/Berço: ILHA DO MEDO\nAgência: WAYPOINT (SÃO LUIS)*",
-  "OCEAN HARMONY | 26/12/26 | 15:25 | EA | 102/CENTRO": "Navio: OCEAN HARMONY\nManobra: Atracação\nData/Hora: 26/12/26 15:25\nDe: BOIA 19-24\nPara/Berço: 102/CENTRO\nAgência: WILSON SONS **",
-  "LANGLOIS FUJIMARU | 26/12/26 | 15:25 | EA | 105": "Navio: LANGLOIS FUJIMARU\nManobra: Atracação\nData/Hora: 26/12/26 15:25\nDe: BOIA 19-24\nPara/Berço: 105\nAgência: WILSON SONS **"
+  "LANGLOIS FUJIMARU | 26/12/26 | 15:25 | EA | 105": "Navio: LANGLOIS FUJIMARU\nManobra: Atracação\nData/Hora: 26/12/26 15:25\nDe: BOIA 19-24\nPara/Berço: 105\nAgência: WILSON SONS **",
+  "SSI IMPRESSIVE | 26/12/26 | 15:25 | DS | ILHA DO MEDO": "Navio: SSI IMPRESSIVE\nManobra: Desatracação\nData/Hora: 26/12/26 15:25\nDe: 105\nPara/Berço: ILHA DO MEDO\nAgência: FERTIMPORT - S.L **",
+  "OCEAN HARMONY | 26/12/26 | 15:25 | EA | 102/CENTRO": "Navio: OCEAN HARMONY\nManobra: Atracação\nData/Hora: 26/12/26 15:25\nDe: BOIA 19-24\nPara/Berço: 102/CENTRO\nAgência: WILSON SONS **"
 }
