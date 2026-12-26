@@ -26595,3 +26595,21 @@ De: 108
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[25/12/2026 23:00:23] NOVA MANOBRA:
+Navio: OCEAN HARMONY
+Manobra: Atracação
+Data/Hora: 26/12/26 15:25
+De: BOIA 19-24
+Para/Berço: 102/CENTRO
+Agência: WILSON SONS **
+--------------------------------------------------
+[25/12/2026 23:00:23] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: LANGLOIS FUJIMARU
+Manobra: Atracação
+Berço: 105
+Antes: 26/12/26 14:55
+Agora: 26/12/26 15:25
+Agência: WILSON SONS **
+--------------------------------------------------
