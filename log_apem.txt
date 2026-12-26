@@ -26657,3 +26657,31 @@ De: AREA 9.1
 Para/Berço: AREA 8.1
 Agência: CREWLOG**
 --------------------------------------------------
+[26/12/2026 11:00:23] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: CL SHA HE
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 26/12/26 15:25
+Agora: 26/12/26 18:38
+Agência: LBH BRASIL**
+--------------------------------------------------
+[26/12/2026 11:00:23] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: OCEAN HARMONY
+Manobra: Atracação
+Berço: 102/CENTRO
+Antes: 26/12/26 15:25
+Agora: 26/12/26 19:08
+Agência: WILSON SONS **
+--------------------------------------------------
+[26/12/2026 11:00:23] MANOBRA CANCELADA/SUMIU (não encontrado em Navios Atracados):
+Navio: GOOD HEART
+Manobra: SS
+Data/Hora: 26/12/26 09:42
+De: AREA 9.1
+Para/Berço: ILHA DO MEDO
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
