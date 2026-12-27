@@ -26975,3 +26975,27 @@ De: BOIA 19-24
 Para/Berço: ALUMAR 1
 Agência: GEM**
 --------------------------------------------------
+[27/12/2026 16:00:22] NOVA MANOBRA:
+Navio: PACIFIC FLOURISH
+Manobra: Atracação
+Data/Hora: 28/12/26 03:42
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[27/12/2026 16:00:22] NOVA MANOBRA:
+Navio: SEA INDONESIA
+Manobra: Desatracação
+Data/Hora: 28/12/26 03:42
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[27/12/2026 16:00:22] NOVA MANOBRA:
+Navio: SARONIC WIND
+Manobra: Atracação
+Data/Hora: 28/12/26 09:46
+De: PONTO ALPHA
+Para/Berço: 106
+Agência: WILSON SONS **
+--------------------------------------------------
