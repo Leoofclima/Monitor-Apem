@@ -26919,3 +26919,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 1
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[27/12/2026 09:00:22] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: TRITON WIND I
+Manobra: Desatracação
+Data/Hora: 27/12/26 07:16
+De: 101/SUL
+Para/Berço: ILHA DO MEDO
+Agência: AMART **
+--------------------------------------------------
