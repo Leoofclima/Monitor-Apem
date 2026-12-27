@@ -26877,3 +26877,29 @@ De: 106
 Para/Berço: ILHA DO MEDO
 Agência: NORTH STAR**
 --------------------------------------------------
+[27/12/2026 06:30:20] MANOBRA CONCLUÍDA (navio atracou):
+Navio: BERGE MULHACEN
+Manobra: Atracação
+Data/Hora: 27/12/26 06:05 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[27/12/2026 06:30:20] DESATRACAÇÃO ADIADA (navio ainda encontrado em Navios Atracados):
+Navio: VTC PHOENIX
+Manobra: Desatracação
+Data/Hora: 27/12/26 08:01
+De: ALUMAR 1
+Para/Berço: ILHA DO MEDO
+Agência: GEM**
+--------------------------------------------------
+[27/12/2026 06:30:20] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — FEDERAL SPRUCE permanece no fundeio
+
+Navio: FEDERAL SPRUCE
+Manobra: Atracação (cancelada)
+Previsão anterior: 27/12/26 08:31
+De: BOIA 19-24
+Para/Berço: ALUMAR 1
+Agência: GEM**
+--------------------------------------------------
