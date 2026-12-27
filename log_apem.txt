@@ -26911,3 +26911,11 @@ De: ALUMAR 1
 Para/Berço: ILHA DO MEDO
 Agência: GEM**
 --------------------------------------------------
+[27/12/2026 07:30:25] MANOBRA CONCLUÍDA (navio atracou):
+Navio: SAHAM MAX
+Manobra: Atracação
+Data/Hora: 27/12/26 07:02 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: LMA SHIPPING **
+--------------------------------------------------
