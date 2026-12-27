@@ -26951,3 +26951,11 @@ De: AREA 8.1
 Para/Berço: AREA 9.1
 Agência: CREWLOG**
 --------------------------------------------------
+[27/12/2026 12:00:25] MANOBRA CONCLUÍDA (navio atracou):
+Navio: ORE GUANGZHOU
+Manobra: Atracação
+Data/Hora: 27/12/26 10:57 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: LMA SHIPPING **
+--------------------------------------------------
