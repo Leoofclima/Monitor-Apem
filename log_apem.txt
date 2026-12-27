@@ -26775,3 +26775,19 @@ De: PIER 3 NORTE
 Para/Berço: ILHA DO MEDO
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[26/12/2026 22:00:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: OCEAN HARMONY
+Manobra: Atracação
+Data/Hora: 26/12/26 21:00 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 102/CENTRO
+Agência: WILSON SONS **
+--------------------------------------------------
+[26/12/2026 22:00:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: AREOPAGUS
+Manobra: EF
+Data/Hora: 26/12/26 21:45 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: AREA 9.1
+Agência: FERTIMPORT - S.L **
+--------------------------------------------------
