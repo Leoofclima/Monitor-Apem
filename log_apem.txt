@@ -26927,3 +26927,11 @@ De: 101/SUL
 Para/Berço: ILHA DO MEDO
 Agência: AMART **
 --------------------------------------------------
+[27/12/2026 10:00:24] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: STAR ASIA
+Manobra: Desatracação
+Data/Hora: 27/12/26 07:46
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
