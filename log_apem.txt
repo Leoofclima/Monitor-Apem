@@ -26735,3 +26735,11 @@ De: 102/CENTRO
 Para/Berço: ILHA DO MEDO
 Agência: LBH BRASIL**
 --------------------------------------------------
+[26/12/2026 21:00:23] NOVA MANOBRA:
+Navio: YUAN HAI LING HANG
+Manobra: Desatracação
+Data/Hora: 27/12/26 03:27
+De: PIER 1
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
