@@ -26999,3 +26999,19 @@ De: PONTO ALPHA
 Para/Berço: 106
 Agência: WILSON SONS **
 --------------------------------------------------
+[27/12/2026 19:00:21] NOVA MANOBRA:
+Navio: AREOPAGUS
+Manobra: SS
+Data/Hora: 27/12/26 22:46
+De: AREA 9.1
+Para/Berço: ILHA DO MEDO
+Agência: FERTIMPORT - S.L **
+--------------------------------------------------
+[27/12/2026 19:00:21] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: VTC PHOENIX
+Manobra: Desatracação
+Data/Hora: 27/12/26 16:31
+De: ALUMAR 1
+Para/Berço: ILHA DO MEDO
+Agência: GEM**
+--------------------------------------------------
