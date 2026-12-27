@@ -26959,3 +26959,11 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 NORTE
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[27/12/2026 14:30:23] NOVA MANOBRA:
+Navio: CHINA SPIRIT
+Manobra: DF
+Data/Hora: 27/12/26 21:46
+De: AREA 9.2
+Para/Berço: AREA 8.1
+Agência: CREWLOG**
+--------------------------------------------------
