@@ -26845,3 +26845,35 @@ Agência: LBH BRASIL**
 --------------------------------------------------
 [27/12/2026 04:30:54] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7f94fbd12db0>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[27/12/2026 06:00:27] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: YUAN HAI LING HANG
+Manobra: Desatracação
+Data/Hora: 27/12/26 03:27
+De: PIER 1
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[27/12/2026 06:00:27] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: ORE SALVADOR
+Manobra: Desatracação
+Data/Hora: 27/12/26 03:27
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[27/12/2026 06:00:27] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: MARAN TRANSPORTER
+Manobra: Desatracação
+Data/Hora: 27/12/26 03:27
+De: PIER 3 SUL
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[27/12/2026 06:00:27] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: SEAPIKE
+Manobra: Desatracação
+Data/Hora: 27/12/26 03:57
+De: 106
+Para/Berço: ILHA DO MEDO
+Agência: NORTH STAR**
+--------------------------------------------------
