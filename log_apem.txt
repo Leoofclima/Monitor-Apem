@@ -26935,3 +26935,19 @@ De: PIER 3 NORTE
 Para/Berço: ILHA DO MEDO
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[27/12/2026 11:00:26] MANOBRA CONCLUÍDA (navio atracou):
+Navio: CAPT G
+Manobra: Atracação
+Data/Hora: 27/12/26 10:03 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 NORTE
+Agência: LBH BRASIL**
+--------------------------------------------------
+[27/12/2026 11:00:26] MANOBRA CONCLUÍDA (navio atracou):
+Navio: CHINA SPIRIT
+Manobra: SA
+Data/Hora: 27/12/26 10:52 (horário real de atracação)
+De: AREA 8.1
+Para/Berço: AREA 9.1
+Agência: CREWLOG**
+--------------------------------------------------
