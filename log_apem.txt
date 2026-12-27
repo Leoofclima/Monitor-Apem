@@ -26967,3 +26967,11 @@ De: AREA 9.2
 Para/Berço: AREA 8.1
 Agência: CREWLOG**
 --------------------------------------------------
+[27/12/2026 15:30:24] NOVA MANOBRA:
+Navio: LOWLANDS FUTURE
+Manobra: Atracação
+Data/Hora: 27/12/26 20:46
+De: BOIA 19-24
+Para/Berço: ALUMAR 1
+Agência: GEM**
+--------------------------------------------------
