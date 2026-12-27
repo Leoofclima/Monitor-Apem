@@ -26823,3 +26823,11 @@ De: 101/SUL
 Para/Berço: ILHA DO MEDO
 Agência: AMART **
 --------------------------------------------------
+[27/12/2026 00:30:41] NOVA MANOBRA:
+Navio: ORE GUANGZHOU
+Manobra: Atracação
+Data/Hora: 27/12/26 07:31
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: LMA SHIPPING **
+--------------------------------------------------
