@@ -26799,3 +26799,19 @@ De: 106
 Para/Berço: ILHA DO MEDO
 Agência: NORTH STAR**
 --------------------------------------------------
+[26/12/2026 23:30:23] NOVA MANOBRA:
+Navio: VTC PHOENIX
+Manobra: Desatracação
+Data/Hora: 27/12/26 08:01
+De: ALUMAR 1
+Para/Berço: ILHA DO MEDO
+Agência: GEM**
+--------------------------------------------------
+[26/12/2026 23:30:23] NOVA MANOBRA:
+Navio: FEDERAL SPRUCE
+Manobra: Atracação
+Data/Hora: 27/12/26 08:31
+De: BOIA 19-24
+Para/Berço: ALUMAR 1
+Agência: GEM**
+--------------------------------------------------
