@@ -27237,3 +27237,11 @@ Agência: WAYPOINT (SÃO LUIS)*
 --------------------------------------------------
 [28/12/2026 16:00:55] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7f349b75fcb0>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[28/12/2026 17:30:23] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: COSCO SHIPPING VISION
+Manobra: Desatracação
+Data/Hora: 28/12/26 16:31
+De: 99
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
