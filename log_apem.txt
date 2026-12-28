@@ -27261,3 +27261,19 @@ De: BOIA 19-24
 Para/Berço: 105
 Agência: WAYPOINT (SÃO LUIS)*
 --------------------------------------------------
+[28/12/2026 19:00:25] NOVA MANOBRA:
+Navio: BUNGO CROWN
+Manobra: Atracação
+Data/Hora: 29/12/26 05:01
+De: PONTO ALPHA
+Para/Berço: 104
+Agência: GAC**
+--------------------------------------------------
+[28/12/2026 19:00:25] MANOBRA CONCLUÍDA (navio atracou):
+Navio: SOZON
+Manobra: Atracação
+Data/Hora: 28/12/26 18:44 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: 99
+Agência: ZYON
+--------------------------------------------------
