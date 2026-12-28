@@ -27195,3 +27195,35 @@ Agência: ALPHAMAR**
 --------------------------------------------------
 [28/12/2026 12:00:38] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7f7a1927fb00>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[28/12/2026 12:30:21] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: LANGLOIS FUJIMARU
+Manobra: Desatracação
+Data/Hora: 28/12/26 08:01
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: WILSON SONS **
+--------------------------------------------------
+[28/12/2026 12:30:21] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: FORTE DE SAO FELIPE
+Manobra: Desatracação
+Data/Hora: 28/12/26 08:46
+De: ALUMAR 2
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
+[28/12/2026 12:30:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: AMAZON COMMANDER
+Manobra: Atracação
+Data/Hora: 28/12/26 11:45 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: ALUMAR 2
+Agência: ORION RODOS**
+--------------------------------------------------
+[28/12/2026 12:30:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: SARONIC WIND
+Manobra: Atracação
+Data/Hora: 28/12/26 11:50 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: 106
+Agência: WILSON SONS **
+--------------------------------------------------
