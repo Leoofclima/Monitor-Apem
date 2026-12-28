@@ -27167,3 +27167,11 @@ De: 100
 Para/Berço: ILHA DO MEDO
 Agência: CARGONAVE**
 --------------------------------------------------
+[28/12/2026 09:30:19] NOVA MANOBRA:
+Navio: COSCO SHIPPING VISION
+Manobra: Desatracação
+Data/Hora: 28/12/26 16:31
+De: 99
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
