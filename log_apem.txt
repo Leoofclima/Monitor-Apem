@@ -27175,3 +27175,19 @@ De: 99
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[28/12/2026 11:00:25] MANOBRA CONCLUÍDA (navio atracou):
+Navio: PACIFIC FLOURISH
+Manobra: Atracação
+Data/Hora: 28/12/26 07:00 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[28/12/2026 11:00:25] MANOBRA CONCLUÍDA (navio atracou):
+Navio: YM COURAGE
+Manobra: Atracação
+Data/Hora: 28/12/26 06:45 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 100
+Agência: ALPHAMAR**
+--------------------------------------------------
