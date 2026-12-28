@@ -27227,3 +27227,11 @@ De: PONTO ALPHA
 Para/Berço: 106
 Agência: WILSON SONS **
 --------------------------------------------------
+[28/12/2026 13:00:24] NOVA MANOBRA:
+Navio: ARTEMIS E
+Manobra: Atracação
+Data/Hora: 28/12/26 16:31
+De: BOIA 19-24
+Para/Berço: 105
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
