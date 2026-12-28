@@ -27149,3 +27149,13 @@ De: PIER 4 SUL
 Para/Berço: ILHA DO MEDO
 Agência: ISS**
 --------------------------------------------------
+[28/12/2026 06:30:22] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — SAKURA L permanece no fundeio
+
+Navio: SAKURA L
+Manobra: Atracação (cancelada)
+Previsão anterior: 28/12/26 08:31
+De: BOIA 19-24
+Para/Berço: 105
+Agência: ALPHAMAR**
+--------------------------------------------------
