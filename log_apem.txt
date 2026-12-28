@@ -27031,3 +27031,35 @@ De: PONTO ALPHA
 Para/Berço: 99
 Agência: ZYON
 --------------------------------------------------
+[27/12/2026 23:30:23] NOVA MANOBRA:
+Navio: LANGLOIS FUJIMARU
+Manobra: Desatracação
+Data/Hora: 28/12/26 08:01
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: WILSON SONS **
+--------------------------------------------------
+[27/12/2026 23:30:23] MANOBRA CONCLUÍDA (navio atracou):
+Navio: LOWLANDS FUTURE
+Manobra: Atracação
+Data/Hora: 27/12/26 23:00 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: ALUMAR 1
+Agência: GEM**
+--------------------------------------------------
+[27/12/2026 23:30:23] MANOBRA CONCLUÍDA (navio atracou):
+Navio: CHINA SPIRIT
+Manobra: DF
+Data/Hora: 27/12/26 22:38 (horário real de atracação)
+De: AREA 9.2
+Para/Berço: AREA 8.1
+Agência: CREWLOG**
+--------------------------------------------------
+[27/12/2026 23:30:23] MANOBRA CANCELADA/SUMIU (não encontrado em Navios Atracados):
+Navio: AREOPAGUS
+Manobra: SS
+Data/Hora: 27/12/26 22:46
+De: AREA 9.1
+Para/Berço: ILHA DO MEDO
+Agência: FERTIMPORT - S.L **
+--------------------------------------------------
