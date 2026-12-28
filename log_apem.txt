@@ -27111,3 +27111,33 @@ De: PONTO ALPHA
 Para/Berço: PIER 3 SUL
 Agência: ISS**
 --------------------------------------------------
+[28/12/2026 05:45:41] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: SOZON
+Manobra: Atracação
+Berço: 99
+Antes: 28/12/26 09:46
+Agora: 28/12/26 15:31
+Agência: ZYON
+--------------------------------------------------
+[28/12/2026 05:45:41] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: GLOBAL GOLDEN
+Manobra: Atracação
+Berço: PIER 3 SUL
+Antes: 28/12/26 08:16
+Agora: 28/12/26 16:01
+Agência: ISS**
+--------------------------------------------------
+[28/12/2026 05:45:41] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: BERGE MULHACEN
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 28/12/26 08:31
+Agora: 28/12/26 16:31
+Agência: LMA SHIPPING **
+--------------------------------------------------
