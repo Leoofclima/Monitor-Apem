@@ -27023,3 +27023,11 @@ De: BOIA 19-24
 Para/Berço: 100
 Agência: ALPHAMAR**
 --------------------------------------------------
+[27/12/2026 22:29:19] NOVA MANOBRA:
+Navio: SOZON
+Manobra: Atracação
+Data/Hora: 28/12/26 09:46
+De: PONTO ALPHA
+Para/Berço: 99
+Agência: ZYON
+--------------------------------------------------
