@@ -27103,3 +27103,11 @@ De: PONTO ALPHA
 Para/Berço: ALUMAR 2
 Agência: ORION RODOS**
 --------------------------------------------------
+[28/12/2026 01:00:25] NOVA MANOBRA:
+Navio: GLOBAL GOLDEN
+Manobra: Atracação
+Data/Hora: 28/12/26 08:16
+De: PONTO ALPHA
+Para/Berço: PIER 3 SUL
+Agência: ISS**
+--------------------------------------------------
