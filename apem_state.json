@@ -1,9 +1,13 @@
 {
   "PACIFIC FLOURISH | 28/12/26 | 03:42 | EA | PIER 4 SUL": "Navio: PACIFIC FLOURISH\nManobra: Atracação\nData/Hora: 28/12/26 03:42\nDe: PONTO ALPHA\nPara/Berço: PIER 4 SUL\nAgência: LMA SHIPPING **",
   "SEA INDONESIA | 28/12/26 | 03:42 | DS | ILHA DO MEDO": "Navio: SEA INDONESIA\nManobra: Desatracação\nData/Hora: 28/12/26 03:42\nDe: PIER 4 SUL\nPara/Berço: ILHA DO MEDO\nAgência: ISS**",
+  "HOANH SON PACIFIC | 28/12/26 | 04:42 | DS | ILHA DO MEDO": "Navio: HOANH SON PACIFIC\nManobra: Desatracação\nData/Hora: 28/12/26 04:42\nDe: 100\nPara/Berço: ILHA DO MEDO\nAgência: CARGONAVE**",
   "YM COURAGE | 28/12/26 | 04:42 | EA | 100": "Navio: YM COURAGE\nManobra: Atracação\nData/Hora: 28/12/26 04:42\nDe: BOIA 19-24\nPara/Berço: 100\nAgência: ALPHAMAR**",
   "LANGLOIS FUJIMARU | 28/12/26 | 08:01 | DS | ILHA DO MEDO": "Navio: LANGLOIS FUJIMARU\nManobra: Desatracação\nData/Hora: 28/12/26 08:01\nDe: 105\nPara/Berço: ILHA DO MEDO\nAgência: WILSON SONS **",
+  "BERGE MULHACEN | 28/12/26 | 08:31 | DS | ILHA DO MEDO": "Navio: BERGE MULHACEN\nManobra: Desatracação\nData/Hora: 28/12/26 08:31\nDe: PIER 3 SUL\nPara/Berço: ILHA DO MEDO\nAgência: LMA SHIPPING **",
   "SAKURA L | 28/12/26 | 08:31 | EA | 105": "Navio: SAKURA L\nManobra: Atracação\nData/Hora: 28/12/26 08:31\nDe: BOIA 19-24\nPara/Berço: 105\nAgência: ALPHAMAR**",
+  "FORTE DE SAO FELIPE | 28/12/26 | 08:46 | DS | ILHA DO MEDO": "Navio: FORTE DE SAO FELIPE\nManobra: Desatracação\nData/Hora: 28/12/26 08:46\nDe: ALUMAR 2\nPara/Berço: ILHA DO MEDO\nAgência: ORION RODOS**",
+  "AMAZON COMMANDER | 28/12/26 | 09:01 | EA | ALUMAR 2": "Navio: AMAZON COMMANDER\nManobra: Atracação\nData/Hora: 28/12/26 09:01\nDe: PONTO ALPHA\nPara/Berço: ALUMAR 2\nAgência: ORION RODOS**",
   "SOZON | 28/12/26 | 09:46 | EA | 99": "Navio: SOZON\nManobra: Atracação\nData/Hora: 28/12/26 09:46\nDe: PONTO ALPHA\nPara/Berço: 99\nAgência: ZYON",
   "SARONIC WIND | 28/12/26 | 09:46 | EA | 106": "Navio: SARONIC WIND\nManobra: Atracação\nData/Hora: 28/12/26 09:46\nDe: PONTO ALPHA\nPara/Berço: 106\nAgência: WILSON SONS **"
 }
