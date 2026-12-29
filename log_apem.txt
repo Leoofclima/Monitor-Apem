@@ -27357,3 +27357,11 @@ De: PONTO ALPHA
 Para/Berço: 104
 Agência: GAC**
 --------------------------------------------------
+[29/12/2026 08:30:25] MANOBRA CONCLUÍDA (navio atracou):
+Navio: BERGE MAFADI
+Manobra: Atracação
+Data/Hora: 29/12/26 08:00 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
