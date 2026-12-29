@@ -27577,3 +27577,21 @@ De: BOIA 19-24
 Para/Berço: 105
 Agência: ALPHAMAR**
 --------------------------------------------------
+[29/12/2026 19:30:25] DESATRACAÇÃO ADIADA (navio ainda encontrado em Navios Atracados):
+Navio: ARTEMIS E
+Manobra: Desatracação
+Data/Hora: 29/12/26 21:08
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
+[29/12/2026 19:30:25] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — SAKURA L permanece no fundeio
+
+Navio: SAKURA L
+Manobra: Atracação (cancelada)
+Previsão anterior: 29/12/26 21:38
+De: BOIA 19-24
+Para/Berço: 105
+Agência: ALPHAMAR**
+--------------------------------------------------
