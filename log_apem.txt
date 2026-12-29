@@ -27391,3 +27391,11 @@ De: PIER 3 NORTE
 Para/Berço: ILHA DO MEDO
 Agência: LBH BRASIL**
 --------------------------------------------------
+[29/12/2026 11:30:29] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: ORE GUANGZHOU
+Manobra: Desatracação
+Data/Hora: 29/12/26 09:46
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
