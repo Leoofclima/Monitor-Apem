@@ -27333,3 +27333,19 @@ De: 104
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[29/12/2026 07:29:13] NOVA MANOBRA:
+Navio: LOWLANDS FUTURE
+Manobra: Desatracação
+Data/Hora: 29/12/26 10:31
+De: ALUMAR 1
+Para/Berço: ILHA DO MEDO
+Agência: GEM**
+--------------------------------------------------
+[29/12/2026 07:29:13] NOVA MANOBRA:
+Navio: FEDERAL SPRUCE
+Manobra: Atracação
+Data/Hora: 29/12/26 11:01
+De: BOIA 19-24
+Para/Berço: ALUMAR 1
+Agência: GEM**
+--------------------------------------------------
