@@ -27349,3 +27349,11 @@ De: BOIA 19-24
 Para/Berço: ALUMAR 1
 Agência: GEM**
 --------------------------------------------------
+[29/12/2026 08:00:38] MANOBRA CONCLUÍDA (navio atracou):
+Navio: BUNGO CROWN
+Manobra: Atracação
+Data/Hora: 29/12/26 07:30 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: 104
+Agência: GAC**
+--------------------------------------------------
