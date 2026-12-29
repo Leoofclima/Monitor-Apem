@@ -27365,3 +27365,13 @@ De: PONTO ALPHA
 Para/Berço: PIER 1
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[29/12/2026 09:00:26] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — FEDERAL SPRUCE permanece no fundeio
+
+Navio: FEDERAL SPRUCE
+Manobra: Atracação (cancelada)
+Previsão anterior: 29/12/26 11:01
+De: BOIA 19-24
+Para/Berço: ALUMAR 1
+Agência: GEM**
+--------------------------------------------------
