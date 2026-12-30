@@ -27695,3 +27695,11 @@ De: 106
 Para/Berço: ILHA DO MEDO
 Agência: WILSON SONS **
 --------------------------------------------------
+[30/12/2026 11:00:37] NOVA MANOBRA:
+Navio: EUROTRADER
+Manobra: Atracação
+Data/Hora: 30/12/26 17:40
+De: PONTO ALPHA
+Para/Berço: 106
+Agência: ISS**
+--------------------------------------------------
