@@ -27639,3 +27639,19 @@ Agência: LMA SHIPPING **
 --------------------------------------------------
 [29/12/2026 22:30:56] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7faf0d5550d0>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[29/12/2026 23:00:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: BO MAY
+Manobra: Atracação
+Data/Hora: 29/12/26 19:38 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 3 NORTE
+Agência: LBH BRASIL**
+--------------------------------------------------
+[29/12/2026 23:00:21] MANOBRA CONCLUÍDA (navio atracou):
+Navio: BAO FU
+Manobra: Atracação
+Data/Hora: 29/12/26 20:29 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: LMA SHIPPING **
+--------------------------------------------------
