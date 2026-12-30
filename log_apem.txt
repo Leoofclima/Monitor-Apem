@@ -27727,3 +27727,21 @@ De: 104
 Para/Berço: ILHA DO MEDO
 Agência: GAC**
 --------------------------------------------------
+[30/12/2026 12:30:21] NOVA MANOBRA:
+Navio: HL TUBARAO
+Manobra: Atracação
+Data/Hora: 30/12/26 17:40
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: ISS**
+--------------------------------------------------
+[30/12/2026 12:30:21] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — ORE SHANGHAI permanece no fundeio
+
+Navio: ORE SHANGHAI
+Manobra: Atracação (cancelada)
+Previsão anterior: 30/12/26 18:10
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: LMA SHIPPING **
+--------------------------------------------------
