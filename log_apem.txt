@@ -27781,3 +27781,21 @@ Antes: 30/12/26 22:46
 Agora: 30/12/26 23:46
 Agência: ORION RODOS**
 --------------------------------------------------
+[30/12/2026 15:30:21] NOVA MANOBRA:
+Navio: EAST BANGKOK
+Manobra: Atracação
+Data/Hora: 31/12/26 00:16
+De: BOIA 19-24
+Para/Berço: ALUMAR 2
+Agência: GEM**
+--------------------------------------------------
+[30/12/2026 15:30:21] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — EAST BANGKOK permanece no fundeio
+
+Navio: EAST BANGKOK
+Manobra: Atracação (cancelada)
+Previsão anterior: 31/12/26 00:16
+De: BOIA 19-24
+Para/Berço: ALUMAR 1
+Agência: GEM**
+--------------------------------------------------
