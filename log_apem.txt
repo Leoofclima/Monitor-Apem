@@ -27679,3 +27679,11 @@ De: PIER 4 SUL
 Para/Berço: ILHA DO MEDO
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[30/12/2026 09:00:27] MANOBRA CONCLUÍDA (navio atracou):
+Navio: CAPE CYNTHIA
+Manobra: Atracação
+Data/Hora: 30/12/26 08:00 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: ISS**
+--------------------------------------------------
