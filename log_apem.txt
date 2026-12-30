@@ -27799,3 +27799,23 @@ De: BOIA 19-24
 Para/Berço: ALUMAR 1
 Agência: GEM**
 --------------------------------------------------
+[30/12/2026 16:00:25] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: HL TUBARAO
+Manobra: Atracação
+Berço: PIER 1
+Antes: 30/12/26 17:40
+Agora: 30/12/26 22:16
+Agência: ISS**
+--------------------------------------------------
+[30/12/2026 16:00:25] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: BERGE MAFADI
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 30/12/26 18:10
+Agora: 30/12/26 22:31
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
