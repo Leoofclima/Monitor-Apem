@@ -4,7 +4,6 @@
   "BUNGO CROWN | 30/12/26 | 18:40 | DS | ILHA DO MEDO": "Navio: BUNGO CROWN\nManobra: Desatracação\nData/Hora: 30/12/26 18:40\nDe: 104\nPara/Berço: ILHA DO MEDO\nAgência: GAC**",
   "YM COURAGE | 30/12/26 | 22:01 | DS | ILHA DO MEDO": "Navio: YM COURAGE\nManobra: Desatracação\nData/Hora: 30/12/26 22:01\nDe: 100\nPara/Berço: ILHA DO MEDO\nAgência: ALPHAMAR**",
   "HL TUBARAO | 30/12/26 | 22:16 | EA | PIER 1": "Navio: HL TUBARAO\nManobra: Atracação\nData/Hora: 30/12/26 22:16\nDe: PONTO ALPHA\nPara/Berço: PIER 1\nAgência: ISS**",
-  "BERGE MAFADI | 30/12/26 | 22:31 | DS | ILHA DO MEDO": "Navio: BERGE MAFADI\nManobra: Desatracação\nData/Hora: 30/12/26 22:31\nDe: PIER 1\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**",
-  "AMAZON PIONEER | 30/12/26 | 23:46 | DS | ILHA DO MEDO": "Navio: AMAZON PIONEER\nManobra: Desatracação\nData/Hora: 30/12/26 23:46\nDe: ALUMAR 2\nPara/Berço: ILHA DO MEDO\nAgência: ORION RODOS**",
-  "EAST BANGKOK | 31/12/26 | 00:16 | EA | ALUMAR 2": "Navio: EAST BANGKOK\nManobra: Atracação\nData/Hora: 31/12/26 00:16\nDe: BOIA 19-24\nPara/Berço: ALUMAR 2\nAgência: GEM**"
+  "SEAHOPE | 30/12/26 | 22:31 | EA | 100": "Navio: SEAHOPE\nManobra: Atracação\nData/Hora: 30/12/26 22:31\nDe: BOIA 19-24\nPara/Berço: 100\nAgência: CARGONAVE**",
+  "BERGE MAFADI | 30/12/26 | 22:31 | DS | ILHA DO MEDO": "Navio: BERGE MAFADI\nManobra: Desatracação\nData/Hora: 30/12/26 22:31\nDe: PIER 1\nPara/Berço: ILHA DO MEDO\nAgência: WILHELMSEN PORT**"
 }
