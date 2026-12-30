@@ -27745,3 +27745,19 @@ De: PONTO ALPHA
 Para/Berço: PIER 1
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[30/12/2026 14:00:23] NOVA MANOBRA:
+Navio: AMAZON PIONEER
+Manobra: Desatracação
+Data/Hora: 30/12/26 22:46
+De: ALUMAR 2
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
+[30/12/2026 14:00:23] NOVA MANOBRA:
+Navio: EAST BANGKOK
+Manobra: Atracação
+Data/Hora: 31/12/26 00:16
+De: BOIA 19-24
+Para/Berço: ALUMAR 1
+Agência: GEM**
+--------------------------------------------------
