@@ -27869,3 +27869,37 @@ De: ALUMAR 2
 Para/Berço: ILHA DO MEDO
 Agência: ORION RODOS**
 --------------------------------------------------
+[30/12/2026 20:00:22] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: OCEAN HARMONY
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 30/12/26 22:01
+Agora: 31/12/26 07:12
+Agência: WILSON SONS **
+--------------------------------------------------
+[30/12/2026 20:00:22] MANOBRA CONCLUÍDA (navio atracou):
+Navio: EUROTRADER
+Manobra: Atracação
+Data/Hora: 30/12/26 19:25 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: 106
+Agência: ISS**
+--------------------------------------------------
+[30/12/2026 20:00:22] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: SARONIC WIND
+Manobra: Desatracação
+Data/Hora: 30/12/26 17:40
+De: 106
+Para/Berço: ILHA DO MEDO
+Agência: WILSON SONS **
+--------------------------------------------------
+[30/12/2026 20:00:22] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: BUNGO CROWN
+Manobra: Desatracação
+Data/Hora: 30/12/26 18:40
+De: 104
+Para/Berço: ILHA DO MEDO
+Agência: GAC**
+--------------------------------------------------
