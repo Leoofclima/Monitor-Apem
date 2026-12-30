@@ -27819,3 +27819,11 @@ Antes: 30/12/26 18:10
 Agora: 30/12/26 22:31
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[30/12/2026 17:22:46] NOVA MANOBRA:
+Navio: YM COURAGE
+Manobra: Desatracação
+Data/Hora: 30/12/26 22:01
+De: 100
+Para/Berço: ILHA DO MEDO
+Agência: ALPHAMAR**
+--------------------------------------------------
