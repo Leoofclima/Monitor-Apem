@@ -1,9 +1,11 @@
 {
-  "QUEEN ISLAND | 31/12/26 | 06:42 | EA | 102/CENTRO": "Navio: QUEEN ISLAND\nManobra: Atracação\nData/Hora: 31/12/26 06:42\nDe: BOIA 19-24\nPara/Berço: 102/CENTRO\nAgência: CARGONAVE**",
   "BO MAY | 31/12/26 | 06:42 | DS | ILHA DO MEDO": "Navio: BO MAY\nManobra: Desatracação\nData/Hora: 31/12/26 06:42\nDe: PIER 3 NORTE\nPara/Berço: ILHA DO MEDO\nAgência: LBH BRASIL**",
+  "QUEEN ISLAND | 31/12/26 | 06:42 | EA | 102/CENTRO": "Navio: QUEEN ISLAND\nManobra: Atracação\nData/Hora: 31/12/26 06:42\nDe: BOIA 19-24\nPara/Berço: 102/CENTRO\nAgência: CARGONAVE**",
   "BAO FU | 31/12/26 | 06:42 | DS | ILHA DO MEDO": "Navio: BAO FU\nManobra: Desatracação\nData/Hora: 31/12/26 06:42\nDe: PIER 4 NORTE\nPara/Berço: ILHA DO MEDO\nAgência: LMA SHIPPING **",
   "OCEAN HARMONY | 31/12/26 | 07:12 | DS | ILHA DO MEDO": "Navio: OCEAN HARMONY\nManobra: Desatracação\nData/Hora: 31/12/26 07:12\nDe: 102/CENTRO\nPara/Berço: ILHA DO MEDO\nAgência: WILSON SONS **",
   "AMAZON PIONEER | 31/12/26 | 07:27 | DS | ILHA DO MEDO": "Navio: AMAZON PIONEER\nManobra: Desatracação\nData/Hora: 31/12/26 07:27\nDe: ALUMAR 2\nPara/Berço: ILHA DO MEDO\nAgência: ORION RODOS**",
   "YUAN QIAN HAI | 31/12/26 | 10:49 | EA | PIER 4 SUL": "Navio: YUAN QIAN HAI\nManobra: Atracação\nData/Hora: 31/12/26 10:49\nDe: PONTO ALPHA\nPara/Berço: PIER 4 SUL\nAgência: LMA SHIPPING **",
-  "CAPE CYNTHIA | 31/12/26 | 11:04 | DS | ILHA DO MEDO": "Navio: CAPE CYNTHIA\nManobra: Desatracação\nData/Hora: 31/12/26 11:04\nDe: PIER 4 SUL\nPara/Berço: ILHA DO MEDO\nAgência: ISS**"
+  "CAPE CYNTHIA | 31/12/26 | 11:04 | DS | ILHA DO MEDO": "Navio: CAPE CYNTHIA\nManobra: Desatracação\nData/Hora: 31/12/26 11:04\nDe: PIER 4 SUL\nPara/Berço: ILHA DO MEDO\nAgência: ISS**",
+  "FEDERAL SPRUCE | 31/12/26 | 12:19 | DS | ILHA DO MEDO": "Navio: FEDERAL SPRUCE\nManobra: Desatracação\nData/Hora: 31/12/26 12:19\nDe: ALUMAR 1\nPara/Berço: ILHA DO MEDO\nAgência: GEM**",
+  "EAST BANGKOK | 31/12/26 | 12:49 | EA | ALUMAR 2": "Navio: EAST BANGKOK\nManobra: Atracação\nData/Hora: 31/12/26 12:49\nDe: BOIA 19-24\nPara/Berço: ALUMAR 2\nAgência: GEM**"
 }
