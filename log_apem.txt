@@ -28085,3 +28085,19 @@ De: BOIA 19-24
 Para/Berço: 102/CENTRO
 Agência: CARGONAVE**
 --------------------------------------------------
+[31/12/2026 11:30:21] NOVA MANOBRA:
+Navio: CLEAN JUSTICE
+Manobra: Atracação
+Data/Hora: 01/01/27 00:16
+De: BOIA 19-24
+Para/Berço: ALUMAR 1
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[31/12/2026 11:30:21] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: AMAZON PIONEER
+Manobra: Desatracação
+Data/Hora: 31/12/26 07:27
+De: ALUMAR 2
+Para/Berço: ILHA DO MEDO
+Agência: ORION RODOS**
+--------------------------------------------------
