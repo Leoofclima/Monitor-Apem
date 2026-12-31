@@ -28003,3 +28003,29 @@ De: PIER 3 SUL
 Para/Berço: ILHA DO MEDO
 Agência: ISS**
 --------------------------------------------------
+[31/12/2026 07:30:17] NOVA MANOBRA:
+Navio: ORE SHANGHAI
+Manobra: Atracação
+Data/Hora: 31/12/26 10:49
+De: PONTO ALPHA
+Para/Berço: PIER 4 NORTE
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[31/12/2026 07:30:17] MANOBRA CANCELADA (navio permanece no fundeio):
+🔄 MANOBRA CANCELADA — YUAN QIAN HAI permanece no fundeio
+
+Navio: YUAN QIAN HAI
+Manobra: Atracação (cancelada)
+Previsão anterior: 31/12/26 10:49
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[31/12/2026 07:30:17] DESATRACAÇÃO ADIADA (navio ainda encontrado em Navios Atracados):
+Navio: CAPE CYNTHIA
+Manobra: Desatracação
+Data/Hora: 31/12/26 11:04
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
