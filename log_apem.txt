@@ -28029,3 +28029,11 @@ De: PIER 4 SUL
 Para/Berço: ILHA DO MEDO
 Agência: ISS**
 --------------------------------------------------
+[31/12/2026 08:30:35] NOVA MANOBRA:
+Navio: MERSEY
+Manobra: Atracação
+Data/Hora: 31/12/26 18:40
+De: BOIA 19-24
+Para/Berço: 108
+Agência: WILHELMSEN PORT**
+--------------------------------------------------

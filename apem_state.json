@@ -7,5 +7,6 @@
   "ORE SHANGHAI | 31/12/26 | 10:49 | EA | PIER 4 NORTE": "Navio: ORE SHANGHAI\nManobra: Atracação\nData/Hora: 31/12/26 10:49\nDe: PONTO ALPHA\nPara/Berço: PIER 4 NORTE\nAgência: LMA SHIPPING **",
   "GLOBAL GOLDEN | 31/12/26 | 11:04 | DS | ILHA DO MEDO": "Navio: GLOBAL GOLDEN\nManobra: Desatracação\nData/Hora: 31/12/26 11:04\nDe: PIER 3 SUL\nPara/Berço: ILHA DO MEDO\nAgência: ISS**",
   "FEDERAL SPRUCE | 31/12/26 | 12:19 | DS | ILHA DO MEDO": "Navio: FEDERAL SPRUCE\nManobra: Desatracação\nData/Hora: 31/12/26 12:19\nDe: ALUMAR 1\nPara/Berço: ILHA DO MEDO\nAgência: GEM**",
-  "EAST BANGKOK | 31/12/26 | 12:49 | EA | ALUMAR 2": "Navio: EAST BANGKOK\nManobra: Atracação\nData/Hora: 31/12/26 12:49\nDe: BOIA 19-24\nPara/Berço: ALUMAR 2\nAgência: GEM**"
+  "EAST BANGKOK | 31/12/26 | 12:49 | EA | ALUMAR 2": "Navio: EAST BANGKOK\nManobra: Atracação\nData/Hora: 31/12/26 12:49\nDe: BOIA 19-24\nPara/Berço: ALUMAR 2\nAgência: GEM**",
+  "MERSEY | 31/12/26 | 18:40 | EA | 108": "Navio: MERSEY\nManobra: Atracação\nData/Hora: 31/12/26 18:40\nDe: BOIA 19-24\nPara/Berço: 108\nAgência: WILHELMSEN PORT**"
 }
