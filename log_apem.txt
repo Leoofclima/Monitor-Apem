@@ -27969,3 +27969,11 @@ De: BOIA 19-24
 Para/Berço: 100
 Agência: CARGONAVE**
 --------------------------------------------------
+[31/12/2026 03:00:24] MANOBRA CONCLUÍDA (navio atracou):
+Navio: HL TUBARAO
+Manobra: Atracação
+Data/Hora: 31/12/26 01:18 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: ISS**
+--------------------------------------------------
