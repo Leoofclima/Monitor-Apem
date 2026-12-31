@@ -28077,3 +28077,11 @@ De: 102/CENTRO
 Para/Berço: ILHA DO MEDO
 Agência: WILSON SONS **
 --------------------------------------------------
+[31/12/2026 10:00:32] MANOBRA CONCLUÍDA (navio atracou):
+Navio: QUEEN ISLAND
+Manobra: Atracação
+Data/Hora: 31/12/26 09:07 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 102/CENTRO
+Agência: CARGONAVE**
+--------------------------------------------------
