@@ -27929,3 +27929,43 @@ Agência: WILHELMSEN PORT**
 --------------------------------------------------
 [31/12/2026 01:00:57] ERRO: falha ao acessar o site - HTTPConnectionPool(host='www.apem-ma.com.br', port=80): Max retries exceeded with url: /?module=shipmaneuvering (Caused by ConnectTimeoutError(<HTTPConnection(host='www.apem-ma.com.br', port=80) at 0x7f26c90ff170>, 'Connection to www.apem-ma.com.br timed out. (connect timeout=20)'))
 --------------------------------------------------
+[31/12/2026 01:30:19] NOVA MANOBRA:
+Navio: BAO FU
+Manobra: Desatracação
+Data/Hora: 31/12/26 06:42
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[31/12/2026 01:30:19] NOVA MANOBRA:
+Navio: QUEEN ISLAND
+Manobra: Atracação
+Data/Hora: 31/12/26 06:42
+De: BOIA 19-24
+Para/Berço: 102/CENTRO
+Agência: CARGONAVE**
+--------------------------------------------------
+[31/12/2026 01:30:19] NOVA MANOBRA:
+Navio: YUAN QIAN HAI
+Manobra: Atracação
+Data/Hora: 31/12/26 10:49
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[31/12/2026 01:30:19] NOVA MANOBRA:
+Navio: CAPE CYNTHIA
+Manobra: Desatracação
+Data/Hora: 31/12/26 11:04
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[31/12/2026 01:30:19] MANOBRA CONCLUÍDA (navio atracou):
+Navio: SEAHOPE
+Manobra: Atracação
+Data/Hora: 31/12/26 00:33 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 100
+Agência: CARGONAVE**
+--------------------------------------------------

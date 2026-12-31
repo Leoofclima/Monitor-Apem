@@ -1,7 +1,10 @@
 {
   "HL TUBARAO | 30/12/26 | 22:16 | EA | PIER 1": "Navio: HL TUBARAO\nManobra: Atracação\nData/Hora: 30/12/26 22:16\nDe: PONTO ALPHA\nPara/Berço: PIER 1\nAgência: ISS**",
-  "SEAHOPE | 30/12/26 | 22:31 | EA | 100": "Navio: SEAHOPE\nManobra: Atracação\nData/Hora: 30/12/26 22:31\nDe: BOIA 19-24\nPara/Berço: 100\nAgência: CARGONAVE**",
   "BO MAY | 31/12/26 | 06:42 | DS | ILHA DO MEDO": "Navio: BO MAY\nManobra: Desatracação\nData/Hora: 31/12/26 06:42\nDe: PIER 3 NORTE\nPara/Berço: ILHA DO MEDO\nAgência: LBH BRASIL**",
+  "BAO FU | 31/12/26 | 06:42 | DS | ILHA DO MEDO": "Navio: BAO FU\nManobra: Desatracação\nData/Hora: 31/12/26 06:42\nDe: PIER 4 NORTE\nPara/Berço: ILHA DO MEDO\nAgência: LMA SHIPPING **",
+  "QUEEN ISLAND | 31/12/26 | 06:42 | EA | 102/CENTRO": "Navio: QUEEN ISLAND\nManobra: Atracação\nData/Hora: 31/12/26 06:42\nDe: BOIA 19-24\nPara/Berço: 102/CENTRO\nAgência: CARGONAVE**",
   "OCEAN HARMONY | 31/12/26 | 07:12 | DS | ILHA DO MEDO": "Navio: OCEAN HARMONY\nManobra: Desatracação\nData/Hora: 31/12/26 07:12\nDe: 102/CENTRO\nPara/Berço: ILHA DO MEDO\nAgência: WILSON SONS **",
-  "AMAZON PIONEER | 31/12/26 | 07:27 | DS | ILHA DO MEDO": "Navio: AMAZON PIONEER\nManobra: Desatracação\nData/Hora: 31/12/26 07:27\nDe: ALUMAR 2\nPara/Berço: ILHA DO MEDO\nAgência: ORION RODOS**"
+  "AMAZON PIONEER | 31/12/26 | 07:27 | DS | ILHA DO MEDO": "Navio: AMAZON PIONEER\nManobra: Desatracação\nData/Hora: 31/12/26 07:27\nDe: ALUMAR 2\nPara/Berço: ILHA DO MEDO\nAgência: ORION RODOS**",
+  "YUAN QIAN HAI | 31/12/26 | 10:49 | EA | PIER 4 SUL": "Navio: YUAN QIAN HAI\nManobra: Atracação\nData/Hora: 31/12/26 10:49\nDe: PONTO ALPHA\nPara/Berço: PIER 4 SUL\nAgência: LMA SHIPPING **",
+  "CAPE CYNTHIA | 31/12/26 | 11:04 | DS | ILHA DO MEDO": "Navio: CAPE CYNTHIA\nManobra: Desatracação\nData/Hora: 31/12/26 11:04\nDe: PIER 4 SUL\nPara/Berço: ILHA DO MEDO\nAgência: ISS**"
 }
