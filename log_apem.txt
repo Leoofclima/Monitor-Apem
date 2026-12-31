@@ -28037,3 +28037,43 @@ De: BOIA 19-24
 Para/Berço: 108
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[31/12/2026 09:00:27] NOVA MANOBRA:
+Navio: CAPE CYNTHIA
+Manobra: Desatracação
+Data/Hora: 31/12/26 18:40
+De: PIER 4 SUL
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
+[31/12/2026 09:00:27] NOVA MANOBRA:
+Navio: YUAN QIAN HAI
+Manobra: Atracação
+Data/Hora: 31/12/26 18:40
+De: PONTO ALPHA
+Para/Berço: PIER 4 SUL
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[31/12/2026 09:00:27] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: BO MAY
+Manobra: Desatracação
+Data/Hora: 31/12/26 06:42
+De: PIER 3 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: LBH BRASIL**
+--------------------------------------------------
+[31/12/2026 09:00:27] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: BAO FU
+Manobra: Desatracação
+Data/Hora: 31/12/26 06:42
+De: PIER 4 NORTE
+Para/Berço: ILHA DO MEDO
+Agência: LMA SHIPPING **
+--------------------------------------------------
+[31/12/2026 09:00:27] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: OCEAN HARMONY
+Manobra: Desatracação
+Data/Hora: 31/12/26 07:12
+De: 102/CENTRO
+Para/Berço: ILHA DO MEDO
+Agência: WILSON SONS **
+--------------------------------------------------
