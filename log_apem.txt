@@ -28125,3 +28125,11 @@ De: ALUMAR 1
 Para/Berço: ILHA DO MEDO
 Agência: GEM**
 --------------------------------------------------
+[31/12/2026 16:00:19] MANOBRA CONCLUÍDA (navio atracou):
+Navio: EAST BANGKOK
+Manobra: Atracação
+Data/Hora: 31/12/26 15:20 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: ALUMAR 2
+Agência: GEM**
+--------------------------------------------------
