@@ -28199,3 +28199,19 @@ De: BOIA 19-24
 Para/Berço: ALUMAR 1
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[01/01/2027 09:00:21] NOVA MANOBRA:
+Navio: EAST BANGKOK
+Manobra: Desatracação
+Data/Hora: 01/01/27 12:19
+De: ALUMAR 2
+Para/Berço: ILHA DO MEDO
+Agência: GEM**
+--------------------------------------------------
+[01/01/2027 09:00:21] NOVA MANOBRA:
+Navio: AMAZON PATHFINDER
+Manobra: Atracação
+Data/Hora: 01/01/27 12:34
+De: PONTO ALPHA
+Para/Berço: ALUMAR 2
+Agência: ORION RODOS**
+--------------------------------------------------
