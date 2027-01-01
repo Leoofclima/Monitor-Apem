@@ -28171,3 +28171,19 @@ De: PONTO ALPHA
 Para/Berço: PIER 4 SUL
 Agência: LMA SHIPPING **
 --------------------------------------------------
+[31/12/2026 23:30:18] NOVA MANOBRA:
+Navio: SAKURA L
+Manobra: Atracação
+Data/Hora: 01/01/27 07:42
+De: BOIA 19-24
+Para/Berço: 105
+Agência: ALPHAMAR**
+--------------------------------------------------
+[31/12/2026 23:30:18] NOVA MANOBRA:
+Navio: ARTEMIS E
+Manobra: Desatracação
+Data/Hora: 01/01/27 08:12
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------
