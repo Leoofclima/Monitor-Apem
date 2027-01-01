@@ -28255,3 +28255,19 @@ De: PONTO ALPHA
 Para/Berço: ALUMAR 2
 Agência: ORION RODOS**
 --------------------------------------------------
+[01/01/2027 19:30:18] NOVA MANOBRA:
+Navio: CLEAN JUSTICE
+Manobra: Desatracação
+Data/Hora: 02/01/27 00:55
+De: ALUMAR 1
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[01/01/2027 19:30:18] NOVA MANOBRA:
+Navio: MH HOTAKA
+Manobra: Atracação
+Data/Hora: 02/01/27 01:25
+De: PONTO ALPHA
+Para/Berço: ALUMAR 1
+Agência: HARMS**
+--------------------------------------------------
