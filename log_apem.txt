@@ -28215,3 +28215,27 @@ De: PONTO ALPHA
 Para/Berço: ALUMAR 2
 Agência: ORION RODOS**
 --------------------------------------------------
+[01/01/2027 11:00:14] MANOBRA CONCLUÍDA (navio atracou):
+Navio: SAKURA L
+Manobra: Atracação
+Data/Hora: 01/01/27 09:30 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 105
+Agência: ALPHAMAR**
+--------------------------------------------------
+[01/01/2027 11:00:14] MANOBRA CONCLUÍDA (navio atracou):
+Navio: HORIZON ARMONIA
+Manobra: Atracação
+Data/Hora: 01/01/27 10:00 (horário real de atracação)
+De: BOIA 19-24
+Para/Berço: 104
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[01/01/2027 11:00:14] MANOBRA CONCLUÍDA (navio desatracou):
+Navio: ARTEMIS E
+Manobra: Desatracação
+Data/Hora: 01/01/27 08:12
+De: 105
+Para/Berço: ILHA DO MEDO
+Agência: WAYPOINT (SÃO LUIS)*
+--------------------------------------------------

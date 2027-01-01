@@ -1,7 +1,4 @@
 {
-  "SAKURA L | 01/01/27 | 07:42 | EA | 105": "Navio: SAKURA L\nManobra: Atracação\nData/Hora: 01/01/27 07:42\nDe: BOIA 19-24\nPara/Berço: 105\nAgência: ALPHAMAR**",
-  "HORIZON ARMONIA | 01/01/27 | 07:42 | EA | 104": "Navio: HORIZON ARMONIA\nManobra: Atracação\nData/Hora: 01/01/27 07:42\nDe: BOIA 19-24\nPara/Berço: 104\nAgência: WILHELMSEN PORT**",
-  "ARTEMIS E | 01/01/27 | 08:12 | DS | ILHA DO MEDO": "Navio: ARTEMIS E\nManobra: Desatracação\nData/Hora: 01/01/27 08:12\nDe: 105\nPara/Berço: ILHA DO MEDO\nAgência: WAYPOINT (SÃO LUIS)*",
   "EAST BANGKOK | 01/01/27 | 12:19 | DS | ILHA DO MEDO": "Navio: EAST BANGKOK\nManobra: Desatracação\nData/Hora: 01/01/27 12:19\nDe: ALUMAR 2\nPara/Berço: ILHA DO MEDO\nAgência: GEM**",
   "AMAZON PATHFINDER | 01/01/27 | 12:34 | EA | ALUMAR 2": "Navio: AMAZON PATHFINDER\nManobra: Atracação\nData/Hora: 01/01/27 12:34\nDe: PONTO ALPHA\nPara/Berço: ALUMAR 2\nAgência: ORION RODOS**"
 }
