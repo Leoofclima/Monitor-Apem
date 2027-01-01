@@ -28147,3 +28147,11 @@ De: PIER 4 SUL
 Para/Berço: ILHA DO MEDO
 Agência: ISS**
 --------------------------------------------------
+[31/12/2026 21:30:20] NOVA MANOBRA:
+Navio: HORIZON ARMONIA
+Manobra: Atracação
+Data/Hora: 01/01/27 07:42
+De: BOIA 19-24
+Para/Berço: 104
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
