@@ -28321,3 +28321,23 @@ De: PIER 1
 Para/Berço: ILHA DO MEDO
 Agência: ISS**
 --------------------------------------------------
+[02/01/2027 07:30:19] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: SEAHOPE
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 02/01/27 09:19
+Agora: 02/01/27 12:38
+Agência: CARGONAVE**
+--------------------------------------------------
+[02/01/2027 07:30:19] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: AREOPAGUS
+Manobra: Atracação
+Berço: 100
+Antes: 02/01/27 09:19
+Agora: 02/01/27 13:08
+Agência: FERTIMPORT - S.L **
+--------------------------------------------------
