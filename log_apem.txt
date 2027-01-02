@@ -28305,3 +28305,19 @@ De: BOIA 19-24
 Para/Berço: 100
 Agência: FERTIMPORT - S.L **
 --------------------------------------------------
+[02/01/2027 06:30:18] NOVA MANOBRA:
+Navio: ORE AMAZONAS
+Manobra: Atracação
+Data/Hora: 02/01/27 12:53
+De: PONTO ALPHA
+Para/Berço: PIER 1
+Agência: ISS**
+--------------------------------------------------
+[02/01/2027 06:30:18] NOVA MANOBRA:
+Navio: HL TUBARAO
+Manobra: Desatracação
+Data/Hora: 02/01/27 13:08
+De: PIER 1
+Para/Berço: ILHA DO MEDO
+Agência: ISS**
+--------------------------------------------------
