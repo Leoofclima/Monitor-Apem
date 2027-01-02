@@ -28341,3 +28341,39 @@ Antes: 02/01/27 09:19
 Agora: 02/01/27 13:08
 Agência: FERTIMPORT - S.L **
 --------------------------------------------------
+[02/01/2027 09:00:21] NOVA MANOBRA:
+Navio: MERSEY
+Manobra: Desatracação
+Data/Hora: 02/01/27 14:08
+De: 108
+Para/Berço: ILHA DO MEDO
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[02/01/2027 09:00:21] NOVA MANOBRA:
+Navio: JOSE ALENCAR
+Manobra: Atracação
+Data/Hora: 02/01/27 14:23
+De: PONTO ALPHA
+Para/Berço: 108
+Agência: WILHELMSEN PORT**
+--------------------------------------------------
+[02/01/2027 09:00:21] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: SEAHOPE
+Manobra: Desatracação
+Berço: ILHA DO MEDO
+Antes: 02/01/27 12:38
+Agora: 02/01/27 21:51
+Agência: CARGONAVE**
+--------------------------------------------------
+[02/01/2027 09:00:21] REAGENDAMENTO:
+⏰ HORÁRIO ALTERADO (APEM)
+
+Navio: AREOPAGUS
+Manobra: Atracação
+Berço: 100
+Antes: 02/01/27 13:08
+Agora: 02/01/27 21:51
+Agência: FERTIMPORT - S.L **
+--------------------------------------------------
