@@ -28281,3 +28281,11 @@ De: ALUMAR 1
 Para/Berço: ILHA DO MEDO
 Agência: WILHELMSEN PORT**
 --------------------------------------------------
+[02/01/2027 04:30:16] MANOBRA CONCLUÍDA (navio atracou):
+Navio: MH HOTAKA
+Manobra: Atracação
+Data/Hora: 02/01/27 04:10 (horário real de atracação)
+De: PONTO ALPHA
+Para/Berço: ALUMAR 1
+Agência: HARMS**
+--------------------------------------------------
